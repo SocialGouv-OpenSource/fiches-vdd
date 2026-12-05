@@ -81,7 +81,7 @@
           "children": [
             {
               "type": "text",
-              "text": "modified 2026-11-23"
+              "text": "modified 2026-12-04"
             }
           ]
         },
@@ -2829,21 +2829,7 @@
                         },
                         {
                           "type": "text",
-                          "text": " janvier 2027 la région Occitanie étendra le VMRR aux communes de 5 autres ressorts territoriaux : Communauté d’Agglomération de l’Albigeois, Rodez Agglomération, Communauté d’Agglomération de Castres Mazamet, Communauté d’Agglomération du Grand Cahors, Communauté de Communes La Domitienne. La collectivité territoriale de Martinique a quant à elle décidé d’instaurer le VMRR au taux de "
-                        },
-                        {
-                          "type": "element",
-                          "name": "Valeur",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "0,15 %"
-                            }
-                          ]
-                        },
-                        {
-                          "type": "text",
-                          "text": " sur l’ensemble des communes de son territoire à compter de cette même date."
+                          "text": " janvier 2027 la région Occitanie étendra le VMRR aux communes de 5 autres ressorts territoriaux : Communauté d’Agglomération de l’Albigeois, Rodez Agglomération, Communauté d’Agglomération de Castres Mazamet, Communauté d’Agglomération du Grand Cahors, Communauté de Communes La Domitienne."
                         }
                       ]
                     }

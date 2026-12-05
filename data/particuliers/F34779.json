@@ -80,7 +80,7 @@
           "children": [
             {
               "type": "text",
-              "text": "modified 2025-10-01"
+              "text": "modified 2026-12-04"
             }
           ]
         },
@@ -716,7 +716,21 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "Vous devez fournir l’un des documents suivants :"
+                                          "text": "Vous devez fournir "
+                                        },
+                                        {
+                                          "type": "element",
+                                          "name": "MiseEnEvidence",
+                                          "children": [
+                                            {
+                                              "type": "text",
+                                              "text": "l’un des documents suivants"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "type": "text",
+                                          "text": " :"
                                         }
                                       ]
                                     },
@@ -817,7 +831,7 @@
                                               "children": [
                                                 {
                                                   "type": "text",
-                                                  "text": "Passeport français, valide ou périmée depuis moins de 5 ans au jour du dépôt de votre demande."
+                                                  "text": "Passeport français, valide ou périmé depuis moins de 5 ans au jour du dépôt de votre demande."
                                                 }
                                               ]
                                             }
@@ -998,7 +1012,21 @@
                                         },
                                         {
                                           "type": "text",
-                                          "text": ", vous pouvez fournir l’un des documents suivants :"
+                                          "text": ", vous pouvez fournir "
+                                        },
+                                        {
+                                          "type": "element",
+                                          "name": "MiseEnEvidence",
+                                          "children": [
+                                            {
+                                              "type": "text",
+                                              "text": "l’un des documents suivants"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "type": "text",
+                                          "text": " :"
                                         }
                                       ]
                                     },
@@ -1178,7 +1206,21 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "Vous devez fournir l’un des documents suivants :"
+                                          "text": "Vous devez fournir "
+                                        },
+                                        {
+                                          "type": "element",
+                                          "name": "MiseEnEvidence",
+                                          "children": [
+                                            {
+                                              "type": "text",
+                                              "text": "l’un des documents suivants"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "type": "text",
+                                          "text": " :"
                                         }
                                       ]
                                     },
@@ -1511,7 +1553,21 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Vous devez fournir l’un des documents suivants :"
+                                  "text": "Vous devez fournir "
+                                },
+                                {
+                                  "type": "element",
+                                  "name": "MiseEnEvidence",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "l’un des documents suivants"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "text": " :"
                                 }
                               ]
                             },
@@ -1724,7 +1780,35 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Si vous êtes français et que vous résidez à l'étranger, vous pouvez vous inscrire sur une liste électorale consulaire. Pour cela, vous devez fournir un document prouvant votre identité."
+                          "text": "Si vous êtes "
+                        },
+                        {
+                          "type": "element",
+                          "name": "MiseEnEvidence",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "français"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": " et que vous "
+                        },
+                        {
+                          "type": "element",
+                          "name": "MiseEnEvidence",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "résidez à l'étranger"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": ", vous pouvez vous inscrire sur une liste électorale consulaire. Pour cela, vous devez fournir un document prouvant votre identité."
                         }
                       ]
                     },
@@ -1755,7 +1839,21 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Vous devez fournir l’un des documents suivants :"
+                                  "text": "Vous devez fournir "
+                                },
+                                {
+                                  "type": "element",
+                                  "name": "MiseEnEvidence",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "l’un des documents suivants"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "text": " :"
                                 }
                               ]
                             },
@@ -1985,7 +2083,21 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Vous devez fournir l’un des documents suivants :"
+                                  "text": "Vous devez fournir "
+                                },
+                                {
+                                  "type": "element",
+                                  "name": "MiseEnEvidence",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "l’un des documents suivants"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "text": " :"
                                 }
                               ]
                             },
@@ -2077,7 +2189,21 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Vous devez fournir l’un des documents suivants :"
+                                  "text": "Vous devez fournir "
+                                },
+                                {
+                                  "type": "element",
+                                  "name": "MiseEnEvidence",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "l’un des documents suivants"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "text": " :"
                                 }
                               ]
                             },
@@ -2108,7 +2234,7 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "Il doit comporter vos nom, prénom, date et lieu de naissance, votre photo."
+                                          "text": "Il doit comporter vos nom, prénom, date et lieu de naissance et votre photo."
                                         }
                                       ]
                                     },
@@ -2210,7 +2336,7 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "Il doit comporter vos nom, prénom, date et lieu de naissance, votre photo (au format portrait)."
+                                          "text": "Il doit comporter vos nom, prénom, date et lieu de naissance et votre photo."
                                         }
                                       ]
                                     },

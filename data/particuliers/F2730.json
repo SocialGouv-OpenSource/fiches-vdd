@@ -79,7 +79,7 @@
           "children": [
             {
               "type": "text",
-              "text": "modified 2025-03-21"
+              "text": "modified 2026-12-04"
             }
           ]
         },
@@ -119,7 +119,7 @@
           "children": [
             {
               "type": "text",
-              "text": "https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006165530, https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006165772, https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000020616237, https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006070721/LEGISCTA000032007571/"
+              "text": "https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006165530, https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006165772, https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006439867, https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000020616237, https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006070721/LEGISCTA000032007571/"
             }
           ]
         },
@@ -538,7 +538,7 @@
                     },
                     {
                       "type": "text",
-                      "text": ". Si votre ex-époux a obtenu votre consentement par des manœuvres ou des mensonges, vous pouvez demander la "
+                      "text": ". Si votre ex-époux ou ex-épouse a obtenu votre consentement par des manœuvres ou des mensonges, vous pouvez demander la "
                     },
                     {
                       "type": "element",
@@ -611,7 +611,7 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Ex-époux lésé de plus d'1/4 des biens"
+                              "text": "Ex-époux ou ex-épouse lésé(e) de plus d'1/4 des biens"
                             }
                           ]
                         }
@@ -643,7 +643,7 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Dissimulation d'un bien par un époux"
+                              "text": "Dissimulation d'un bien par un époux ou une épouse"
                             }
                           ]
                         }
@@ -681,7 +681,7 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Ex-époux lésé de plus d'1/4 des biens"
+                              "text": "Ex-époux ou ex-épouse lésé(e) de plus d'1/4 des biens"
                             }
                           ]
                         }
@@ -693,17 +693,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Vous avez le droit de partager vos biens de manière inégale. Par exemple, vous avez pu recevoir 1/3 des biens et votre ex-époux 2/3."
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "Paragraphe",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "Cependant, si vous avez été lésé de plus d'1/4, vous pouvez demander un "
+                          "text": "Vous avez le droit de partager vos biens de manière inégale. Cependant, si vous avez été lésé de plus d'1/4 de la part qui devait vous revenir, vous pouvez demander un "
                         },
                         {
                           "type": "element",
@@ -717,7 +707,7 @@
                         },
                         {
                           "type": "text",
-                          "text": ". Par exemple, si un des biens partagés a été sous-évalué. La valeur dont vous avez été lésée peut vous être accordée en "
+                          "text": ". Par exemple, si un des biens partagés en votre faveur a été sous-évalué. La valeur dont vous avez été lésé peut vous être accordée en "
                         },
                         {
                           "type": "element",
@@ -745,7 +735,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Pour déterminer si vous avez été lésé, il faut examiner la valeur des biens "
+                          "text": "Pour déterminer si vous avez été lésé, il faut "
                         },
                         {
                           "type": "element",
@@ -753,13 +743,27 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "au moment du partage"
+                              "text": "examiner la valeur des biens au moment du partage"
                             }
                           ]
                         },
                         {
                           "type": "text",
-                          "text": ", et non pas leur valeur actuelle."
+                          "text": ", et non "
+                        },
+                        {
+                          "type": "element",
+                          "name": "MiseEnEvidence",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "pas leur valeur actuelle"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": "."
                         }
                       ]
                     },
@@ -783,7 +787,7 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Vous devez agir pour un complément de part dans un délai de"
+                              "text": "Vous avez un un délai de "
                             },
                             {
                               "type": "element",
@@ -791,13 +795,13 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": " 2 ans "
+                                  "text": "2 ans à compter du partage"
                                 }
                               ]
                             },
                             {
                               "type": "text",
-                              "text": "à compter du partage."
+                              "text": " pour faire une action en complément de part."
                             }
                           ]
                         }
@@ -896,7 +900,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Vous ou votre ex-époux avez pu oublier de faire figurer un bien dans l'acte de partage."
+                          "text": "Vous ou votre ex-époux ou ex-épouse avez pu oublier de faire figurer un bien dans l'acte de partage."
                         }
                       ]
                     },
@@ -948,7 +952,21 @@
                         },
                         {
                           "type": "text",
-                          "text": ". Elle peut être faite à tout moment."
+                          "text": ". Elle peut être faite "
+                        },
+                        {
+                          "type": "element",
+                          "name": "MiseEnEvidence",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "à tout moment"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": "."
                         }
                       ]
                     }
@@ -968,7 +986,7 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Dissimulation d'un bien par un époux"
+                              "text": "Dissimulation d'un bien par un époux ou une épouse"
                             }
                           ]
                         }
@@ -980,7 +998,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Si votre ex-époux a détourné ou dissimulé"
+                          "text": "Si votre ex-époux ou ex-épouse a "
                         },
                         {
                           "type": "element",
@@ -988,13 +1006,13 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": " intentionnellement"
+                              "text": "détourné ou dissimulé intentionnellement un bien"
                             }
                           ]
                         },
                         {
                           "type": "text",
-                          "text": " un bien afin de rompre l'égalité du partage, on parle de "
+                          "text": " afin de rompre l'égalité du partage, on parle de "
                         },
                         {
                           "type": "element",
@@ -1018,7 +1036,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Par exemple, votre ex-époux ne déclare pas des actions, vend un bien commun à un prix inférieur à sa valeur réelle et conserve la différence pour lui."
+                          "text": "Par exemple, votre ex-époux ou ex-épouse ne déclare pas des actions ou vend un bien commun à un prix inférieur à sa valeur réelle et conserve la différence pour elle ou lui."
                         }
                       ]
                     },
@@ -1065,6 +1083,20 @@
                         },
                         {
                           "type": "text",
+                          "text": " ou celui de la "
+                        },
+                        {
+                          "type": "element",
+                          "name": "Expression",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "communauté universelle"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
                           "text": "."
                         }
                       ]
@@ -1093,7 +1125,21 @@
                         },
                         {
                           "type": "text",
-                          "text": ". Tel est par exemple le cas si vous êtes mariés sous le régime de la séparation de biens dans lequel il n'y a pas de biens communs."
+                          "text": ". Tel est par exemple le cas si vous êtes mariés sous le régime de la "
+                        },
+                        {
+                          "type": "element",
+                          "name": "Expression",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "séparation de biens"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": " dans lequel il n'y a pas de biens communs."
                         }
                       ]
                     },
@@ -1132,7 +1178,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Le bien recélé par votre ex-époux auteur du fait lui est retiré et vous est attribué intégralement. Si le bien n'appartient plus à l'ex-époux auteur du recel, la restitution peut se faire en valeur."
+                          "text": "Le bien recélé par votre ex-époux ou ex-épouse lui est retiré et vous est attribué intégralement. Si le bien ne lui appartient plus, la restitution peut se faire en valeur."
                         }
                       ]
                     },
@@ -1160,7 +1206,7 @@
                         },
                         {
                           "type": "text",
-                          "text": " à votre ex-époux pour la réparation des préjudices supplémentaires causés par le recel."
+                          "text": " à votre ex-époux ou ex-épouse pour la réparation des préjudices supplémentaires causés par le recel."
                         }
                       ]
                     }
@@ -1192,7 +1238,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Un ex-époux peut invoquer la "
+                          "text": "La "
                         },
                         {
                           "type": "element",
@@ -1220,7 +1266,7 @@
                         },
                         {
                           "type": "text",
-                          "text": " pour cause de "
+                          "text": " peut être prononcée pour cause de "
                         },
                         {
                           "type": "element",
@@ -1290,6 +1336,35 @@
                     },
                     {
                       "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "L’époux ou l’épouse qui subit ce vice du consentement doit faire la "
+                        },
+                        {
+                          "type": "element",
+                          "name": "LienInterne",
+                          "attributes": {
+                            "LienPublication": "F1800",
+                            "type": "Fiche Question-réponse conditionnée",
+                            "audience": "Particuliers"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "preuve"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": " du dol, de la violence ou de l’erreur, pour obtenir la nullité du partage."
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
                       "name": "Attention",
                       "children": [
                         {
@@ -1341,7 +1416,7 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Il y a dol lorsqu'un ex-époux a obtenu le consentement de l'autre par des "
+                                  "text": "Il y a dol lorsqu'un ex-époux ou une ex-épouse a obtenu le consentement de l'autre par des "
                                 },
                                 {
                                   "type": "element",
@@ -1379,7 +1454,7 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Il y a également dol lorsqu'un ex-époux a "
+                                  "text": "Il y a également dol lorsque cette personne a "
                                 },
                                 {
                                   "type": "element",
@@ -1393,7 +1468,7 @@
                                 },
                                 {
                                   "type": "text",
-                                  "text": " pour l'autre ex-époux."
+                                  "text": " pour l'autre."
                                 }
                               ]
                             },
@@ -1403,7 +1478,7 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "L'ex-époux qui souhaite faire valoir ce vice du consentement doit agir dans un délai de"
+                                  "text": "L'ex-époux ou ex-épouse qui souhaite faire valoir ce vice du consentement doit agir dans un délai de"
                                 },
                                 {
                                   "type": "element",
@@ -1414,16 +1489,10 @@
                                       "text": " 5 ans."
                                     }
                                   ]
-                                }
-                              ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "Paragraphe",
-                              "children": [
+                                },
                                 {
                                   "type": "text",
-                                  "text": "La "
+                                  "text": " La "
                                 },
                                 {
                                   "type": "element",
@@ -1441,7 +1510,7 @@
                                 },
                                 {
                                   "type": "text",
-                                  "text": " court à compter du jour où l'ex-époux découvre le dol."
+                                  "text": " court à compter du jour où cette personne découvre le dol."
                                 }
                               ]
                             }
@@ -1485,7 +1554,7 @@
                                 },
                                 {
                                   "type": "text",
-                                  "text": " d'un ex-époux est un vice du consentement si l'acte a entraîné chez l'autre ex-époux un préjudice dans le partage des biens."
+                                  "text": " d'un ex-époux ou d’une ex-épouse est un vice du consentement si l'acte a entraîné chez l'autre un préjudice dans le partage des biens."
                                 }
                               ]
                             },
@@ -1503,13 +1572,13 @@
                                   "children": [
                                     {
                                       "type": "text",
-                                      "text": "un ex-époux a été amené à s'engager ou à renoncer à un droit"
+                                      "text": "un des deux a été amené à s'engager ou à renoncer à un droit"
                                     }
                                   ]
                                 },
                                 {
                                   "type": "text",
-                                  "text": " en raison du comportement menaçant de l'autre ex-époux."
+                                  "text": " en raison du comportement menaçant de l'autre."
                                 }
                               ]
                             },
@@ -1519,7 +1588,7 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "L'ex-époux qui souhaite faire valoir ce vice du consentement doit agir dans un délai de"
+                                  "text": "Pour faire valoir ce vice du consentement, l’ex-époux ou ex-épouse doit agir dans un délai de"
                                 },
                                 {
                                   "type": "element",
@@ -1533,17 +1602,7 @@
                                 },
                                 {
                                   "type": "text",
-                                  "text": "."
-                                }
-                              ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "Paragraphe",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "La "
+                                  "text": ". La "
                                 },
                                 {
                                   "type": "element",
@@ -1587,27 +1646,7 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Un ex-époux peut demander la nullité du partage en cas d'erreur portant sur l'existence ou la quote-part des droits des époux."
-                                }
-                              ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "Paragraphe",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "La nullité peut aussi être invoquée par un ex-époux en cas d'erreur sur la propriété des biens à partager (par exemple, un bien d'abord considéré comme propre s'avère être un bien commun)."
-                                }
-                              ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "Paragraphe",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "L'ex-époux qui souhaite faire valoir l'erreur doit agir dans un délai de"
+                                  "text": "Un des ex-époux peut demander la nullité du partage"
                                 },
                                 {
                                   "type": "element",
@@ -1615,7 +1654,7 @@
                                   "children": [
                                     {
                                       "type": "text",
-                                      "text": " 5 ans"
+                                      "text": " en cas d'erreur portant sur l'existence ou la quote-part des droits des époux"
                                     }
                                   ]
                                 },
@@ -1631,7 +1670,45 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "La "
+                                  "text": "La nullité peut aussi être invoquée par l’un des ex-époux en"
+                                },
+                                {
+                                  "type": "element",
+                                  "name": "MiseEnEvidence",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": " cas d'erreur sur la propriété des biens à partager"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "text": " (par exemple, un bien d'abord considéré comme propre s'avère être un bien commun)."
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Pour faire valoir l’erreur, l'ex-époux ou ex-épouse doit agir dans un délai de"
+                                },
+                                {
+                                  "type": "element",
+                                  "name": "MiseEnEvidence",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": " 5 ans"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "text": ". La "
                                 },
                                 {
                                   "type": "element",
@@ -1649,7 +1726,7 @@
                                 },
                                 {
                                   "type": "text",
-                                  "text": " court à compter du jour où l'époux découvre l'erreur."
+                                  "text": " court à compter du jour où l'époux ou l’épouse découvre l'erreur."
                                 }
                               ]
                             }
@@ -1687,7 +1764,35 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "Vous pouvez tenter une "
+                      "text": "Si vous êtes dans l’hypothèse d’une demande en "
+                    },
+                    {
+                      "type": "element",
+                      "name": "MiseEnEvidence",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "complément de part"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": " ou d’une demande de "
+                    },
+                    {
+                      "type": "element",
+                      "name": "MiseEnEvidence",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "partage complémentaire"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": ", vous pouvez tenter une "
                     },
                     {
                       "type": "element",
@@ -1715,17 +1820,7 @@
                     },
                     {
                       "type": "text",
-                      "text": ", en particulier si vous souhaitez demander un complément de part ou si un bien a été oublié lors du partage,"
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "En cas de "
+                      "text": ". En cas de "
                     },
                     {
                       "type": "element",
@@ -1739,7 +1834,7 @@
                     },
                     {
                       "type": "text",
-                      "text": ", en particulier lorsque le partage est affecté par un vice du consentement ou qu'il y a un recel de communauté, vous devez "
+                      "text": ", vous devez "
                     },
                     {
                       "type": "element",
@@ -1764,6 +1859,54 @@
                 },
                 {
                   "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Si vous êtes dans l’hypothèse où vous pouvez demander "
+                    },
+                    {
+                      "type": "element",
+                      "name": "MiseEnEvidence",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "l’annulation"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "MiseEnEvidence",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": " du partage"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": ", vous devez obligatoirement "
+                    },
+                    {
+                      "type": "element",
+                      "name": "MiseEnEvidence",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "saisir le juge judiciaire"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": ". Seul le juge peut annuler un partage."
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
                   "name": "ASavoir",
                   "children": [
                     {
@@ -1782,7 +1925,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "S'il apparaît que les conséquences de la violence, du dol ou de l'erreur peuvent être réparées autrement que par l'annulation du partage, le tribunal peut, à la demande de l'un des époux, ordonner un partage complémentaire ou rectificatif."
+                          "text": "Si les conséquences de la violence, du dol ou de l'erreur peuvent être réparées autrement que par l'annulation du partage, le tribunal peut, à la demande de l'un des ex-époux, ordonner un partage complémentaire ou rectificatif."
                         }
                       ]
                     }
@@ -2086,45 +2229,6 @@
               "type": "element",
               "name": "Fiche",
               "attributes": {
-                "ID": "F903",
-                "audience": "Particuliers"
-              },
-              "children": [
-                {
-                  "type": "element",
-                  "name": "Titre",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Divorce : procédure de partage des biens"
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Theme",
-                  "attributes": {
-                    "ID": "N19805"
-                  },
-                  "children": [
-                    {
-                      "type": "element",
-                      "name": "Titre",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "Famille - Scolarité"
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "element",
-              "name": "Fiche",
-              "attributes": {
                 "ID": "F20851",
                 "audience": "Particuliers"
               },
@@ -2153,6 +2257,54 @@
                         {
                           "type": "text",
                           "text": "Justice"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "VoirAussi",
+          "attributes": {
+            "important": "non"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Fiche",
+              "attributes": {
+                "ID": "F903",
+                "audience": "Particuliers"
+              },
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Titre",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Divorce : procédure de partage des biens"
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Theme",
+                  "attributes": {
+                    "ID": "N19805"
+                  },
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "Titre",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Famille - Scolarité"
                         }
                       ]
                     }
@@ -2260,6 +2412,37 @@
                 {
                   "type": "text",
                   "text": "Action en complément de part"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Reference",
+          "attributes": {
+            "type": "Texte de référence",
+            "URL": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006439867",
+            "ID": "R79839"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Code civil : article 1476"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Complement",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Règles applicables aux effets du partage"
                 }
               ]
             }

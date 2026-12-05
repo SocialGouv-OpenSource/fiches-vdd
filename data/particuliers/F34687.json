@@ -80,7 +80,7 @@
           "children": [
             {
               "type": "text",
-              "text": "modified 2025-10-08"
+              "text": "modified 2026-12-04"
             }
           ]
         },
@@ -589,7 +589,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Pour vérifier votre inscription, vous pouvez utiliser ce téléservice :"
+                  "text": "Pour vérifier votre inscription, vous pouvez utiliser ce service en ligne :"
                 }
               ]
             },
@@ -634,7 +634,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Ce téléservice vous permet de connaître :"
+                  "text": "Ce service en ligne vous permet de connaître :"
                 }
               ]
             },
@@ -655,7 +655,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "La liste électorale sur laquelle vous êtes inscrit (inscription d'office ou inscription volontaire)"
+                          "text": "la liste électorale sur laquelle vous êtes inscrit,"
                         }
                       ]
                     }
@@ -671,7 +671,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "L’adresse de votre bureau de vote"
+                          "text": "l’adresse de votre bureau de vote,"
                         }
                       ]
                     }
@@ -687,7 +687,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Votre numéro national d'électeur"
+                          "text": "votre numéro national d'électeur,"
                         }
                       ]
                     }
@@ -703,7 +703,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Les procurations en cours."
+                          "text": "les procurations en cours."
                         }
                       ]
                     }

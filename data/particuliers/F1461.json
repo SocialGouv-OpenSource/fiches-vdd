@@ -49,7 +49,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Elle permet de juger rapidement l'auteur d'une infraction reconnaissant sa culpabilité, qui accepte et exécute la mesure proposée, et évite un procès pénal."
+              "text": "Elle permet de juger l'auteur d'une infraction reconnaissant sa culpabilité, qui accepte et exécute la mesure proposée, et évite un procès pénal."
             }
           ]
         },
@@ -79,7 +79,7 @@
           "children": [
             {
               "type": "text",
-              "text": "modified 2025-03-24"
+              "text": "modified 2026-12-04"
             }
           ]
         },
@@ -714,7 +714,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "La composition pénale permet de sanctionner rapidement l'auteur d'une infraction reconnaissant sa culpabilité. L'auteur des faits accepte et exécute la mesure proposée, qui peut être une sanction pénale ou une mesure de réparation. Il évite ainsi un procès pénal. Nous vous expliquons comment la composition pénale se déroule."
+                      "text": "La composition pénale permet de sanctionner l'auteur d'une infraction reconnaissant sa culpabilité. L'auteur des faits accepte et exécute la mesure proposée, qui peut être une sanction pénale ou une mesure de réparation. Il évite ainsi un procès pénal. Nous vous expliquons comment la composition pénale se déroule."
                     }
                   ]
                 }
@@ -771,7 +771,7 @@
                     },
                     {
                       "type": "text",
-                      "text": ", permettant de condamner rapidement l'auteur de l'infraction, à condition qu'il "
+                      "text": ", permettant de sanctionner l'auteur de l'infraction, à condition qu'il "
                     },
                     {
                       "type": "element",
@@ -1060,13 +1060,13 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Si la mesure est acceptée"
+                          "text": "Si l’auteur de l’infraction accepte la mesure"
                         }
                       ]
                     },
                     {
                       "type": "text",
-                      "text": ", l'affaire est en principe transmise au président du tribunal pour validation."
+                      "text": ", l'affaire est transmise au président du tribunal pour validation."
                     }
                   ]
                 },
@@ -1252,17 +1252,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "."
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Il s'agit des délits punis d'une peine d'amende ou d'une peine d'emprisonnement d'une "
+                      "text": ". Il s'agit des délits punis d'une peine d'amende ou d'une peine d'emprisonnement d'une "
                     },
                     {
                       "type": "element",
@@ -1295,7 +1285,25 @@
                     },
                     {
                       "type": "text",
-                      "text": ", les violences sans ITT, "
+                      "text": ", les violences sans "
+                    },
+                    {
+                      "type": "element",
+                      "name": "LienInterne",
+                      "attributes": {
+                        "LienPublication": "R77530",
+                        "type": "Acronyme"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "ITT"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": ", "
                     },
                     {
                       "type": "element",
@@ -1352,7 +1360,7 @@
                         },
                         {
                           "type": "text",
-                          "text": " pour les délits de presse (par exemple, injure ou diffamation), ni aux homicides involontaires ou aux délits politiques."
+                          "text": " aux délits de presse (par exemple, injure ou diffamation), aux homicides involontaires ou aux délits politiques."
                         }
                       ]
                     }
@@ -1580,7 +1588,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "La mesure est proposée au mineur et aux "
+                          "text": "La mesure est proposée au mineur et à ses "
                         },
                         {
                           "type": "element",
@@ -1598,7 +1606,7 @@
                         },
                         {
                           "type": "text",
-                          "text": " (parents, tuteur)"
+                          "text": " (parents, tuteur)."
                         }
                       ]
                     },
@@ -1861,13 +1869,13 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "Dessaisissement "
+                                          "text": "Dessaisissement, "
                                         }
                                       ]
                                     },
                                     {
                                       "type": "text",
-                                      "text": "au profit de l'État "
+                                      "text": "au profit de l'État, "
                                     },
                                     {
                                       "type": "element",
@@ -2161,7 +2169,7 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "6 mois"
+                                          "text": "6 mois "
                                         }
                                       ]
                                     }
@@ -2261,7 +2269,7 @@
                                     },
                                     {
                                       "type": "text",
-                                      "text": " dans les lieux désignés par le procureur de la République (lieu de l'infraction, domicile de la victime...). L'interdiction peut concerner le lieu de résidence de l'auteur des faits. Cette mesure n'excédant pas"
+                                      "text": " dans les lieux désignés par le procureur de la République (lieu de l'infraction, domicile de la victime...). L'interdiction peut concerner le lieu de résidence de l'auteur des faits. Cette mesure ne peut pas excéder "
                                     },
                                     {
                                       "type": "element",
@@ -2269,7 +2277,7 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": " 6 mois."
+                                          "text": "6 mois."
                                         }
                                       ]
                                     }
@@ -2428,7 +2436,7 @@
                                     },
                                     {
                                       "type": "text",
-                                      "text": ", violences conjugales, achat d'acte sexuel, égalité homme-femme, responsabilité parentale). L'exécution de ce stage est aux frais du condamné."
+                                      "text": ", violences conjugales, achat d'acte sexuel, égalité hommes-femmes, responsabilité parentale). L'exécution de ce stage est aux frais de l’auteur des faits."
                                     }
                                   ]
                                 }
@@ -2506,7 +2514,7 @@
                                     },
                                     {
                                       "type": "text",
-                                      "text": " du prêt versé à la victime (aide financière d'urgence en cas de violences conjugales). Sans que ce remboursement puisse excéder"
+                                      "text": " du prêt versé à la victime (aide financière d'urgence en cas de violences conjugales), sans que ce remboursement puisse excéder"
                                     },
                                     {
                                       "type": "element",
@@ -2517,10 +2525,6 @@
                                           "text": " 5 000 €"
                                         }
                                       ]
-                                    },
-                                    {
-                                      "type": "text",
-                                      "text": "."
                                     }
                                   ]
                                 }
@@ -2765,13 +2769,13 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "ne s'appliquent pas"
+                                  "text": "ne sont pas applicables "
                                 }
                               ]
                             },
                             {
                               "type": "text",
-                              "text": " pour ces contraventions comme les suivantes :"
+                              "text": "pour ces contraventions, comme par exemple :"
                             }
                           ]
                         },
@@ -2796,13 +2800,13 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "L'interdiction de rentrer"
+                                          "text": "L’interdiction d’entrer"
                                         }
                                       ]
                                     },
                                     {
                                       "type": "text",
-                                      "text": " en contact avec la victime, l'auteur ou coauteur n'est pas une mesure applicable"
+                                      "text": " en contact avec la victime, l'auteur ou coauteur"
                                     }
                                   ]
                                 }
@@ -2828,7 +2832,7 @@
                                     },
                                     {
                                       "type": "text",
-                                      "text": " dans les lieux désignés par le procureur de la République n'est pas une mesure applicable"
+                                      "text": " dans les lieux désignés par le procureur de la République"
                                     }
                                   ]
                                 }
@@ -2854,7 +2858,7 @@
                                     },
                                     {
                                       "type": "text",
-                                      "text": " le territoire national avec l'obligation de remettre son passeport au greffe du tribunal n'est pas une mesure applicable."
+                                      "text": " le territoire national avec l'obligation de remettre son passeport au greffe du tribunal."
                                     }
                                   ]
                                 }
@@ -2991,7 +2995,7 @@
                                     },
                                     {
                                       "type": "text",
-                                      "text": " des chèques et de faire usage d'une carte bancaire dont la durée n'excède pas 3 mois. Cette mesure est applicable que si la contravention est punie de cette peine complémentaire."
+                                      "text": " des chèques et de faire usage d'une carte bancaire dont la durée n'excède pas 3 mois. Cette mesure est applicable uniquement si la contravention est punie de cette peine complémentaire."
                                     }
                                   ]
                                 }
@@ -3011,13 +3015,13 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "Dessaisissement"
+                                          "text": "Dessaisissement,"
                                         }
                                       ]
                                     },
                                     {
                                       "type": "text",
-                                      "text": " au profit de l'État "
+                                      "text": " au profit de l'État, "
                                     },
                                     {
                                       "type": "element",
@@ -3031,7 +3035,7 @@
                                     },
                                     {
                                       "type": "text",
-                                      "text": " ayant servi ou destiné à commettre l'infraction ou qui en est le produit. Cette mesure est applicable que si la contravention est punie de cette peine complémentaire."
+                                      "text": " ayant servi ou destiné à commettre l'infraction ou qui en est le produit. Cette mesure est applicable uniquement si la contravention est punie de cette peine complémentaire."
                                     }
                                   ]
                                 }
@@ -3061,7 +3065,7 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Lorsque que l'auteur des faits est âgé"
+                              "text": "Lorsque l'auteur des faits est âgé"
                             },
                             {
                               "type": "element",
@@ -3434,7 +3438,7 @@
                             },
                             {
                               "type": "text",
-                              "text": " le montant de l'amende encoure pour les personnes physiques."
+                              "text": " le montant de l'amende encourue pour les personnes physiques."
                             }
                           ]
                         },
@@ -3784,7 +3788,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Si vos revenus ne vous permettent pas de payer un avocat, vous pouvez demander à bénéficier de "
+                          "text": "Si les revenus de l’auteur des faits ne lui permettent pas de payer un avocat, il peut demander à bénéficier de "
                         },
                         {
                           "type": "element",
@@ -4259,7 +4263,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Lorsque l'auteur des faits est mineur c'est le "
+                          "text": "Lorsque l'auteur des faits est mineur, c'est le "
                         },
                         {
                           "type": "element",
@@ -4279,6 +4283,54 @@
                         {
                           "type": "text",
                           "text": " qui valide la composition pénale."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "La "
+                    },
+                    {
+                      "type": "element",
+                      "name": "MiseEnEvidence",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "validation"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": " de la composition pénale par le Président du tribunal judiciaire n’est "
+                    },
+                    {
+                      "type": "element",
+                      "name": "MiseEnEvidence",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "pas nécessaire"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": " pour les délits et les contraventions punis d’une peine d’emprisonnement inférieure ou égale à 3 ans, lorsque la mesure proposée porte sur une amende ne dépassant pas "
+                    },
+                    {
+                      "type": "element",
+                      "name": "Valeur",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "3 000 €"
                         }
                       ]
                     }
@@ -4597,7 +4649,7 @@
                     },
                     {
                       "type": "text",
-                      "text": " à l'auteur des faits et la partie civile."
+                      "text": " à l'auteur des faits et à la partie civile."
                     }
                   ]
                 },
@@ -5202,7 +5254,7 @@
                     },
                     {
                       "type": "text",
-                      "text": " la sanction prononcée ou que cette"
+                      "text": " la mesure convenue ou que cette"
                     },
                     {
                       "type": "element",
@@ -6391,6 +6443,42 @@
                     {
                       "type": "text",
                       "text": "Mise en application des mesures ou condamnations rendues par un juge dans une décision judiciaire"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Abreviation",
+          "attributes": {
+            "ID": "R77530",
+            "type": "Acronyme"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "ITT"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Texte",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Incapacité totale de travail"
                     }
                   ]
                 }
