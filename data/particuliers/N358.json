@@ -724,6 +724,76 @@
         },
         {
           "type": "element",
+          "name": "PourEnSavoirPlus",
+          "attributes": {
+            "type": "Information pratique",
+            "ID": "R79959",
+            "URL": "https://www.france-services.gouv.fr/recherche",
+            "audience": "Particuliers"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Annuaire des France Services"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Source",
+              "attributes": {
+                "ID": "R30801"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Agence nationale de la cohésion des territoires (ANCT)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "PourEnSavoirPlus",
+          "attributes": {
+            "type": "Information pratique",
+            "ID": "R79960",
+            "URL": "https://cartographie.societenumerique.gouv.fr/",
+            "audience": "Particuliers"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Annuaire des lieux d'inclusion numérique"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Source",
+              "attributes": {
+                "ID": "R30801"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Agence nationale de la cohésion des territoires (ANCT)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
           "name": "QuestionReponse",
           "attributes": {
             "ID": "F12567",
