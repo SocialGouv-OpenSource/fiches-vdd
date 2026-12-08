@@ -1024,6 +1024,9 @@
                     {
                       "type": "element",
                       "name": "Chapitre",
+                      "attributes": {
+                        "type": "important"
+                      },
                       "children": [
                         {
                           "type": "element",
@@ -2244,6 +2247,9 @@
                         {
                           "type": "element",
                           "name": "SousChapitre",
+                          "attributes": {
+                            "type": "important"
+                          },
                           "children": [
                             {
                               "type": "element",

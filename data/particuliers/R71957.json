@@ -50,7 +50,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Cet assistant au choix de la forme juridique pose des questions simples sur votre projet de création, vos objectifs et votre situation personnelle. Il vous permet de selectionner la forme juridique la mieux adaptée à votre situation. Il permet ainsi de comparer vos droits pour la retraite, vos prestations santé, votre couverture invalidité-décès,le coût des formalités de création."
+              "text": "Cet assistant au choix de la forme juridique pose des questions simples sur votre projet de création, vos objectifs et votre situation personnelle. Il vous permet de sélectionner la forme juridique la mieux adaptée à votre situation. Il permet ainsi de comparer vos droits pour la retraite, vos prestations santé, votre couverture invalidité-décès, le coût des formalités de création."
             }
           ]
         },
@@ -396,7 +396,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Il vous permet de selectionner la forme juridique la mieux adaptée à votre situation. Il permet ainsi de comparer vos droits pour la retraite, vos prestations santé, votre couverture invalidité-décès,le coût des formalités de création."
+                  "text": "Il vous permet de sélectionner la forme juridique la mieux adaptée à votre situation. Il permet ainsi de comparer vos droits pour la retraite, vos prestations santé, votre couverture invalidité-décès, le coût des formalités de création."
                 }
               ]
             }

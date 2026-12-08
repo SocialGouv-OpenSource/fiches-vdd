@@ -19,7 +19,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Déclaration sur l'honneur pour un électeur européen"
+              "text": "Modèle de déclaration sur l'honneur pour un électeur européen"
             }
           ]
         },
@@ -49,7 +49,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Ce simulateur vous permet de personnaliser le modèle de déclaration à fournir lors de votre inscription sur les listes électorales complémentaires pour voter en France. Rappel : vous pouvez vous inscrire pour voter aux élections municipales et/ou élections européennes."
+              "text": "Rappel : Vous pouvez vous inscrire pour voter aux élections municipales et/ou élections européennes."
             }
           ]
         },
@@ -79,7 +79,7 @@
           "children": [
             {
               "type": "text",
-              "text": "modified 2022-06-10"
+              "text": "modified 2026-12-07"
             }
           ]
         },
@@ -214,7 +214,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Déclaration sur l'honneur pour un électeur européen"
+                  "text": "Modèle de déclaration sur l'honneur pour un électeur européen"
                 }
               ]
             }
@@ -255,16 +255,6 @@
           "children": [
             {
               "type": "element",
-              "name": "Paragraphe",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Ce simulateur vous permet de personnaliser le modèle de déclaration à fournir lors de votre inscription sur les listes électorales complémentaires pour voter en France."
-                }
-              ]
-            },
-            {
-              "type": "element",
               "name": "Rappel",
               "children": [
                 {
@@ -283,7 +273,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "vous pouvez vous inscrire pour voter aux élections municipales et/ou élections européennes."
+                      "text": "Vous pouvez vous inscrire pour voter aux élections municipales et/ou élections européennes."
                     }
                   ]
                 }
@@ -296,19 +286,7 @@
           "name": "LienWeb",
           "attributes": {
             "URL": "https://www.service-public.gouv.fr/simulateur/calcul/DeclarationInscriptionEuropeen"
-          },
-          "children": [
-            {
-              "type": "element",
-              "name": "Source",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Ministère chargé de l'intérieur"
-                }
-              ]
-            }
-          ]
+          }
         },
         {
           "type": "element",

@@ -49,7 +49,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Une personne peut bénéficier d'une pension d'invalidité de veuf(ve) au décès de son époux(se) salarié(e), sous conditions d'âge et d'invalidité."
+              "text": "Une personne peut bénéficier d'une pension d'invalidité de veuf ou de veuve au décès de son époux ou de son épouse, sous conditions d'âge et d'invalidité."
             }
           ]
         },
@@ -79,7 +79,7 @@
           "children": [
             {
               "type": "text",
-              "text": "modified 2025-03-10"
+              "text": "modified 2026-12-07"
             }
           ]
         },
@@ -356,7 +356,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "Vous êtes veuf(ve), vous êtes atteint(e) d’une invalidité médicalement reconnue réduisant d'au moins 2 tiers votre capacité de travail et votre époux(se) décédé(e) bénéficiait ou aurait pu bénéficier d’une pension de retraite de la part de l'Assurance retraite ou d’un pension ou d'invalidité de la part de l’Assurance maladie ? Si vous avez "
+                      "text": "Vous êtes veuf ou veuve et atteint d’une invalidité médicalement reconnue réduisant d'au moins 2 tiers votre capacité de travail et votre époux ou épouse décédé bénéficiait ou aurait pu bénéficier d’une pension de retraite de la part de l'Assurance retraite ou d’une pension d'invalidité de la part de l’Assurance maladie ? Si vous avez "
                     },
                     {
                       "type": "element",
@@ -396,7 +396,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Quelles sont les conditions à remplir pour bénéficier d’une pension de veuf(ve) invalide de l’Assurance maladie ?"
+                          "text": "Quelles sont les conditions à remplir pour bénéficier d’une pension de veuf ou veuve invalide de l’Assurance maladie ?"
                         }
                       ]
                     }
@@ -408,7 +408,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "Au décès de votre époux(se), vous pouvez bénéficier d’une pension de veuf(ve) invalide de l’Assurance maladie si les 3 conditions suivantes sont remplies :"
+                      "text": "Au décès de votre époux ou de votre épouse, vous pouvez bénéficier d’une pension de veuf ou de veuve invalide de l’Assurance maladie si les 3 conditions suivantes sont remplies :"
                     }
                   ]
                 },
@@ -445,7 +445,7 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Votre époux(se) bénéficiait ou aurait pu bénéficier d’une pension de retraite ou d’une "
+                              "text": "Votre époux ou votre épouse bénéficiait ou aurait pu bénéficier d’une pension de retraite ou d’une "
                             },
                             {
                               "type": "element",
@@ -476,7 +476,7 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Vous êtes vous-même atteint d'une invalidité médicalement reconnue réduisant d'au moins 2 tiers votre capacité de travail."
+                              "text": "Vous êtes vous-même atteint d'une invalidité médicalement reconnue réduisant d'au moins 2 tiers votre capacité de travail."
                             }
                           ]
                         }
@@ -504,7 +504,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "La pension de veuf(ve) invalide de l’Assurance maladie n’est pas cumulable avec la "
+                          "text": "La pension de veuf ou veuve invalide de l’Assurance maladie n’est pas cumulable avec la "
                         },
                         {
                           "type": "element",
@@ -545,7 +545,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Comment faire la demande de pension de veuf(ve) invalide ?"
+                          "text": "Comment faire la demande de pension de veuf ou veuve invalide ?"
                         }
                       ]
                     }
@@ -557,7 +557,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "La demande de pension de veuf(ve) invalide s'effectue au moyen du formulaire suivant :"
+                      "text": "La demande de pension de veuf ou veuve invalide s'effectue au moyen du formulaire suivant :"
                     }
                   ]
                 },
@@ -566,11 +566,10 @@
                   "name": "ServiceEnLigne",
                   "attributes": {
                     "ID": "R1436",
-                    "URL": "http://www.ameli.fr/fileadmin/user_upload/formulaires/S4153.pdf",
+                    "URL": "https://www.ameli.fr/sites/default/files/formualires/99/s4153.pdf",
                     "audience": "Particuliers",
-                    "format": "application/pdf",
-                    "poids": "1.1 MB",
                     "numerocerfa": "11791*03",
+                    "autrenumero": "S4153",
                     "type": "Formulaire"
                   },
                   "children": [
@@ -626,7 +625,7 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Certificat de votre médecin traitant constatant votre incapacité"
+                              "text": "Un certificat médical établi par votre médecin traitant constatant votre incapacité"
                             }
                           ]
                         }
@@ -642,7 +641,7 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Photocopie de votre pièce d'identité ou de votre titre de séjour et celles de vos enfants à charge, ou qui ont été à votre charge ou à celle de votre époux(se) décédé(e)"
+                              "text": "Une photocopie de votre pièce d'identité et de celles de vos enfants à charge, ou qui ont été à votre charge ou à celle de votre époux ou épouse décédé(e)"
                             }
                           ]
                         }
@@ -658,7 +657,41 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Dernier avis d'impôt sur le revenu"
+                              "text": "Une copie de votre titre de séjour si vous êtes ressortissant étranger hors "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienIntra",
+                              "attributes": {
+                                "LienID": "R42218",
+                                "type": "Définition de glossaire"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "espace économique européen (EEE)"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " ou Suisse"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Item",
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Votre dernier avis d'impôt sur le revenu"
                             }
                           ]
                         }
@@ -692,7 +725,7 @@
                             },
                             {
                               "type": "text",
-                              "text": " d'attribution d'une pension d'invalidité, d'une rente pour accident du travail ou maladie professionnelle, ou d'une pension de retraite"
+                              "text": " d'attribution d'une pension d'invalidité, d'une rente pour accident du travail ou maladie professionnelle ou d'une pension de retraite"
                             }
                           ]
                         }
@@ -708,7 +741,7 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Carte vitale ou attestation de droit du défunt"
+                              "text": "Carte vitale ou attestation de droit de la personne décédée"
                             }
                           ]
                         }
@@ -724,7 +757,7 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Notification d'attribution au défunt d'une ou plusieurs pensions d'invalidité ou de retraite."
+                              "text": "Notification d'attribution à la personne décédée d'une ou plusieurs pensions d'invalidité ou de retraite."
                             }
                           ]
                         }
@@ -756,7 +789,7 @@
                     },
                     {
                       "type": "text",
-                      "text": " du dernier lieu de travail du défunt."
+                      "text": " dont relevait la personne décédée."
                     }
                   ]
                 },
@@ -837,7 +870,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Quel est le montant de la pension de veuf(ve) invalide de l’Assurance maladie ?"
+                          "text": "Quel est le montant de la pension de veuf ou de veuve invalide de l’Assurance maladie ?"
                         }
                       ]
                     }
@@ -849,21 +882,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "Selon l'âge du défunt, le montant annuel de la pension de veuf(ve) invalide est égal à "
-                    },
-                    {
-                      "type": "element",
-                      "name": "Valeur",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "54 %"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "text",
-                      "text": " :"
+                      "text": "Le montant de la pension de veuf ou de veuve invalide est calculé en fonction de l'âge de votre époux ou épouse décédé(e) :"
                     }
                   ]
                 },
@@ -883,8 +902,47 @@
                           "name": "Paragraphe",
                           "children": [
                             {
+                              "type": "element",
+                              "name": "MiseEnEvidence",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "si votre époux ou épouse est décédé(e) avant l'"
+                                },
+                                {
+                                  "type": "element",
+                                  "name": "LienInterne",
+                                  "attributes": {
+                                    "LienPublication": "F14043",
+                                    "type": "Fiche Question-réponse conditionnée",
+                                    "audience": "Particuliers"
+                                  },
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "âge légal de la retraite"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
                               "type": "text",
-                              "text": "De la "
+                              "text": " : la pension de veuf ou de veuve invalide est égale à "
+                            },
+                            {
+                              "type": "element",
+                              "name": "Valeur",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "54 %"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " de la "
                             },
                             {
                               "type": "element",
@@ -917,36 +975,7 @@
                             },
                             {
                               "type": "text",
-                              "text": " catégorie dont le défunt bénéficiait ou aurait bénéficié s'il avait été classé dans la 2"
-                            },
-                            {
-                              "type": "element",
-                              "name": "Exposant",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "e"
-                                }
-                              ]
-                            },
-                            {
-                              "type": "text",
-                              "text": " catégorie, s'il est décédé avant "
-                            },
-                            {
-                              "type": "element",
-                              "name": "LienInterne",
-                              "attributes": {
-                                "LienPublication": "F14043",
-                                "type": "Fiche Question-réponse conditionnée",
-                                "audience": "Particuliers"
-                              },
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "l'âge légal de la retraite"
-                                }
-                              ]
+                              "text": " catégorie dont il ou elle bénéficiait ou aurait bénéficié"
                             }
                           ]
                         }
@@ -961,8 +990,32 @@
                           "name": "Paragraphe",
                           "children": [
                             {
+                              "type": "element",
+                              "name": "MiseEnEvidence",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "si votre époux ou épouse est décédé(e) après l'âge légal de la retraite "
+                                }
+                              ]
+                            },
+                            {
                               "type": "text",
-                              "text": "De la pension de retraite dont le défunt bénéficiait ou aurait bénéficié."
+                              "text": " : la pension de veuf ou de veuve invalide est égale à "
+                            },
+                            {
+                              "type": "element",
+                              "name": "Valeur",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "54 %"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " de la pension de vieillesse dont il ou elle bénéficiait ou aurait bénéficié."
                             }
                           ]
                         }
@@ -976,7 +1029,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "Si votre époux(se) était retraité(e) et avait obtenu une nouvelle pension de retraite à la suite de la reprise ou de la poursuite d'une activité dans le cadre d’un "
+                      "text": "Si votre époux ou épouse était retraité(e) et avait obtenu une nouvelle pension de retraite à la suite de la reprise ou de la poursuite d'une activité dans le cadre d’un "
                     },
                     {
                       "type": "element",
@@ -995,7 +1048,7 @@
                     },
                     {
                       "type": "text",
-                      "text": ", cette nouvelle pension vous donne droit également à une pension de veuf(ve) invalide."
+                      "text": ", cette nouvelle pension vous donne droit également à une pension de veuf ou de veuve invalide."
                     }
                   ]
                 },
@@ -1005,7 +1058,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "Si vous avez eu au moins 3 enfants, le montant de votre pension de veuf(ve) invalide est majoré de "
+                      "text": "Si vous avez eu au moins 3 enfants, le montant de votre pension de veuf ou de veuve invalide est majoré de "
                     },
                     {
                       "type": "element",
@@ -1029,7 +1082,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "Les enfants que vous ou votre époux(se) avez élevés pendant au moins 9 ans avant leur 16"
+                      "text": "Les enfants que vous ou votre époux ou épouse avez élevés pendant au moins 9 ans avant leur 16"
                     },
                     {
                       "type": "element",
@@ -1063,7 +1116,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Comment est versée la pension de veuf(ve) invalide de l’Assurance maladie ?"
+                          "text": "Comment est versée la pension de veuf ou de veuve invalide de l’Assurance maladie ?"
                         }
                       ]
                     }
@@ -1075,7 +1128,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "La pension de veuf(ve) invalide est accordée :"
+                      "text": "La pension de veuf ou de veuve invalide est accordée "
                     }
                   ]
                 },
@@ -1096,7 +1149,7 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "À partir du 1"
+                              "text": "à partir du 1"
                             },
                             {
                               "type": "element",
@@ -1110,7 +1163,7 @@
                             },
                             {
                               "type": "text",
-                              "text": " jour du mois qui suit le décès de votre époux(se) si vous en faites la demande dans le délai d'un an suivant ce décès"
+                              "text": " jour du mois qui suit le décès de votre époux ou épouse si vous en faites la demande dans le délai d'un an suivant le décès,"
                             }
                           ]
                         }
@@ -1126,7 +1179,7 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Ou à partir du 1"
+                              "text": "ou à partir du 1"
                             },
                             {
                               "type": "element",
@@ -1140,21 +1193,46 @@
                             },
                             {
                               "type": "text",
-                              "text": " jour du mois suivant la date de réception de votre demande ou à partir du 1"
-                            },
+                              "text": " jour du mois suivant la date de réception de votre demande,"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Liste",
+                          "attributes": {
+                            "type": "puce"
+                          },
+                          "children": [
                             {
                               "type": "element",
-                              "name": "Exposant",
+                              "name": "Item",
                               "children": [
                                 {
-                                  "type": "text",
-                                  "text": "er"
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "ou à partir du 1"
+                                    },
+                                    {
+                                      "type": "element",
+                                      "name": "Exposant",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "text": "er"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "text": " jour du mois suivant la date à laquelle vous êtes reconnu invalide."
+                                    }
+                                  ]
                                 }
                               ]
-                            },
-                            {
-                              "type": "text",
-                              "text": " jour du mois suivant la date à laquelle vous êtes reconnu(e) invalide."
                             }
                           ]
                         }
@@ -1168,7 +1246,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "La pension de veuf(ve) invalide est supprimée en cas de remariage."
+                      "text": "La pension de veuf ou de veuve invalide est supprimée en cas de remariage."
                     }
                   ]
                 },
@@ -1178,7 +1256,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "En cas de divorce ou de nouveau veuvage, vous pouvez demander à bénéficier à nouveau de la pension de veuf(ve) invalide si vous avez moins de 55 ans."
+                      "text": "En cas de divorce ou de nouveau veuvage, vous pouvez demander à bénéficier à nouveau de la pension de veuf ou de veuve invalide si vous avez moins de 55 ans."
                     }
                   ]
                 },
@@ -1188,7 +1266,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "Le versement de la pension de veuf(ve) invalide reprend au 1"
+                      "text": "Le versement de la pension de veuf ou de veuve invalide reprend au 1"
                     },
                     {
                       "type": "element",
@@ -1202,7 +1280,7 @@
                     },
                     {
                       "type": "text",
-                      "text": " jour du mois qui suit la date de décès de votre second(e) époux(se) ou la date définitive de divorce."
+                      "text": " jour du mois qui suit la date de décès de votre second(e) époux(se) ou la date définitive de divorce."
                     }
                   ]
                 },
@@ -1222,7 +1300,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "Lorsque vous atteignez l’âge de 55 ans, la pension de veuf(ve) invalide est transformée en pension de réversion d'un montant égal."
+                      "text": "Lorsque vous atteignez l’âge de 55 ans, la pension de veuf ou de veuve invalide est transformée en pension de réversion d'un montant égal."
                     }
                   ]
                 },
@@ -1284,7 +1362,7 @@
                     },
                     {
                       "type": "text",
-                      "text": " jour du mois qui suit votre 55"
+                      "text": " jour du mois qui suit votre 55"
                     },
                     {
                       "type": "element",
@@ -1662,67 +1740,6 @@
         },
         {
           "type": "element",
-          "name": "QuiPeutMAider",
-          "attributes": {
-            "ID": "R39",
-            "sve": "non",
-            "type": "Local personnalisé sur SP"
-          },
-          "children": [
-            {
-              "type": "element",
-              "name": "Titre",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Mutualité sociale agricole (MSA)"
-                }
-              ]
-            },
-            {
-              "type": "element",
-              "name": "Complement",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Si vous dépendez du régime agricole (MSA)"
-                }
-              ]
-            },
-            {
-              "type": "element",
-              "name": "PivotLocal",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "msa"
-                }
-              ]
-            },
-            {
-              "type": "element",
-              "name": "RessourceWeb",
-              "attributes": {
-                "URL": "https://www.msa.fr/lfy/web/msa/contact/coordonnees-msa"
-              }
-            },
-            {
-              "type": "element",
-              "name": "Source",
-              "attributes": {
-                "ID": "R30660"
-              },
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Caisse centrale de la mutualité sociale agricole (MSA)"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "element",
           "name": "Reference",
           "attributes": {
             "type": "Texte de référence",
@@ -1737,6 +1754,16 @@
                 {
                   "type": "text",
                   "text": "Code de la sécurité sociale : articles L342-1 à L342-6"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Complement",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Assurance invalidité : droits du conjoint survivant"
                 }
               ]
             }
@@ -1811,11 +1838,10 @@
           "name": "ServiceEnLigne",
           "attributes": {
             "ID": "R1436",
-            "URL": "http://www.ameli.fr/fileadmin/user_upload/formulaires/S4153.pdf",
+            "URL": "https://www.ameli.fr/sites/default/files/formualires/99/s4153.pdf",
             "audience": "Particuliers",
-            "format": "application/pdf",
-            "poids": "1.1 MB",
             "numerocerfa": "11791*03",
+            "autrenumero": "S4153",
             "type": "Formulaire"
           },
           "children": [
@@ -1881,12 +1907,9 @@
         },
         {
           "type": "element",
-          "name": "PourEnSavoirPlus",
+          "name": "Definition",
           "attributes": {
-            "type": "Information pratique",
-            "ID": "R41813",
-            "URL": "https://www.lassuranceretraite.fr/portail-info/accueil",
-            "audience": "Particuliers"
+            "ID": "R42218"
           },
           "children": [
             {
@@ -1895,20 +1918,23 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Assurance Retraite : mes droits, mes démarches, ma retraite"
+                  "text": "Espace économique européen (EEE)"
                 }
               ]
             },
             {
               "type": "element",
-              "name": "Source",
-              "attributes": {
-                "ID": "R30670"
-              },
+              "name": "Texte",
               "children": [
                 {
-                  "type": "text",
-                  "text": "Caisse nationale d'assurance vieillesse"
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Allemagne, Autriche, Belgique, Bulgarie, Chypre, Croatie, Danemark, Espagne, Estonie, Finlande, France, Grèce, Hongrie, Irlande, Islande, Italie, Lettonie, Liechtenstein, Lituanie, Luxembourg, Malte, Norvège, Pays-Bas, Pologne, Portugal, République tchèque, Roumanie, Slovaquie, Slovénie, Suède"
+                    }
+                  ]
                 }
               ]
             }

@@ -49,7 +49,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Attention : Ce service en ligne ne peut pas être utilisé si la rupture conventionnelle concerne un salarié protégé. Le formulaire cerfa n°14599 doit être utilisé dans ce cas. En résumé :"
+              "text": "Attention : Ce service en ligne ne peut pas être utilisé si la rupture conventionnelle concerne un salarié protégé. Le formulaire cerfa n°14599 doit être utilisé dans ce cas."
             }
           ]
         },
@@ -79,7 +79,7 @@
           "children": [
             {
               "type": "text",
-              "text": "modified 2026-06-24"
+              "text": "modified 2026-12-07"
             }
           ]
         },
@@ -366,26 +366,6 @@
                       "text": " doit être utilisé dans ce cas."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "type": "element",
-              "name": "Paragraphe",
-              "children": [
-                {
-                  "type": "element",
-                  "name": "MiseEnEvidence",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "En résumé"
-                    }
-                  ]
-                },
-                {
-                  "type": "text",
-                  "text": " :"
                 }
               ]
             }

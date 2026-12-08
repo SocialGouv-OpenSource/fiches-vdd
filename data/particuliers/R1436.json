@@ -49,7 +49,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Ce formulaire vous permet de faire une demande de pension d'invalidité de veuf(ve) si vous êtes : - Veuf(ve) d'un(e) salarié(e) décédé(e), - Âgé(e) de moins de 55 ans - Atteint(e) d'invalidité. Le formulaire contient une notice explicative qui précise les justificatifs à fournir à l'appui de la demande."
+              "text": "Demande de pension d'invalidité de veuf(ve) - Formulaire"
             }
           ]
         },
@@ -79,7 +79,7 @@
           "children": [
             {
               "type": "text",
-              "text": "modified 2025-03-11"
+              "text": "modified 2026-12-07"
             }
           ]
         },
@@ -261,84 +261,11 @@
         },
         {
           "type": "element",
-          "name": "Texte",
+          "name": "AutreNumero",
           "children": [
             {
-              "type": "element",
-              "name": "Paragraphe",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Ce formulaire vous permet de faire une demande de pension d'invalidité de veuf(ve) si vous êtes :"
-                }
-              ]
-            },
-            {
-              "type": "element",
-              "name": "Liste",
-              "attributes": {
-                "type": "puce"
-              },
-              "children": [
-                {
-                  "type": "element",
-                  "name": "Item",
-                  "children": [
-                    {
-                      "type": "element",
-                      "name": "Paragraphe",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "Veuf(ve) d'un(e) salarié(e) décédé(e),"
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Item",
-                  "children": [
-                    {
-                      "type": "element",
-                      "name": "Paragraphe",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "Âgé(e) de moins de 55 ans"
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Item",
-                  "children": [
-                    {
-                      "type": "element",
-                      "name": "Paragraphe",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "Atteint(e) d'invalidité."
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "element",
-              "name": "Paragraphe",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Le formulaire contient une notice explicative qui précise les justificatifs à fournir à l'appui de la demande."
-                }
-              ]
+              "type": "text",
+              "text": "S4153"
             }
           ]
         },
@@ -346,22 +273,8 @@
           "type": "element",
           "name": "LienWeb",
           "attributes": {
-            "URL": "http://www.ameli.fr/fileadmin/user_upload/formulaires/S4153.pdf",
-            "format": "application/pdf",
-            "poids": "1.1 MB"
-          },
-          "children": [
-            {
-              "type": "element",
-              "name": "Source",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Caisse nationale d'assurance maladie (Cnam)"
-                }
-              ]
-            }
-          ]
+            "URL": "https://www.ameli.fr/sites/default/files/formualires/99/s4153.pdf"
+          }
         },
         {
           "type": "element",
@@ -443,56 +356,6 @@
                 {
                   "type": "text",
                   "text": "Caisse nationale d'assurance maladie (Cnam)"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "element",
-          "name": "OuSAdresserSupport",
-          "attributes": {
-            "ID": "R47054",
-            "type": "Support",
-            "audience": "Particuliers"
-          },
-          "children": [
-            {
-              "type": "element",
-              "name": "Titre",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Contact support Ameli Assurés"
-                }
-              ]
-            },
-            {
-              "type": "element",
-              "name": "Texte",
-              "children": [
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Accès aux "
-                    },
-                    {
-                      "type": "element",
-                      "name": "LienExterne",
-                      "attributes": {
-                        "URL": "https://www.ameli.fr/assure/adresses-et-contacts"
-                      },
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "formulaires de contact"
-                        }
-                      ]
-                    }
-                  ]
                 }
               ]
             }

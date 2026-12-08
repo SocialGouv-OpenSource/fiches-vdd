@@ -2812,42 +2812,6 @@
                         },
                         {
                           "type": "element",
-                          "name": "ANoter",
-                          "children": [
-                            {
-                              "type": "element",
-                              "name": "Titre",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "À noter"
-                                }
-                              ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "Paragraphe",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "Vous pouvez débuter la déclaration de cession avant le jour de la transaction et la finaliser le jour de la vente."
-                                }
-                              ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "Paragraphe",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "Vous retrouverez cette demande dans la rubrique « Mes démarches en cours » de votre espace ANTS."
-                                }
-                              ]
-                            }
-                          ]
-                        },
-                        {
-                          "type": "element",
                           "name": "Paragraphe",
                           "children": [
                             {

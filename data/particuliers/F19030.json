@@ -79,7 +79,7 @@
           "children": [
             {
               "type": "text",
-              "text": "modified 2026-06-26"
+              "text": "modified 2026-12-07"
             }
           ]
         },
@@ -552,7 +552,7 @@
                       "type": "element",
                       "name": "LienIntra",
                       "attributes": {
-                        "LienID": "R55691",
+                        "LienID": "R65033",
                         "type": "Définition de glossaire"
                       },
                       "children": [
@@ -1716,13 +1716,13 @@
                                               "children": [
                                                 {
                                                   "type": "text",
-                                                  "text": "Soit"
+                                                  "text": "soit"
                                                 }
                                               ]
                                             },
                                             {
                                               "type": "text",
-                                              "text": " par un autre salarié appartenant à l'entreprise"
+                                              "text": " par un autre salarié appartenant à l'entreprise,"
                                             }
                                           ]
                                         }
@@ -1742,7 +1742,7 @@
                                               "children": [
                                                 {
                                                   "type": "text",
-                                                  "text": "Soit "
+                                                  "text": "soit "
                                                 }
                                               ]
                                             },
@@ -1817,7 +1817,7 @@
                                   "children": [
                                     {
                                       "type": "text",
-                                      "text": "Le salarié qui choisit se faire assister doit en "
+                                      "text": "Le salarié qui choisit de se faire assister doit en "
                                     },
                                     {
                                       "type": "element",
@@ -1912,7 +1912,7 @@
                                   "children": [
                                     {
                                       "type": "text",
-                                      "text": "Le salarié qui choisit se faire assister doit en informer l'employeur avant la date prévue pour l'entretien (ou les entretiens)."
+                                      "text": "Le salarié qui choisit de se faire assister doit en informer l'employeur avant la date prévue pour l'entretien (ou les entretiens)."
                                     }
                                   ]
                                 },
@@ -2574,7 +2574,25 @@
                             },
                             {
                               "type": "text",
-                              "text": " de rupture conventionnelle d’un CDI et formulaire de demande d’homologation."
+                              "text": " de rupture conventionnelle d’un "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienInterne",
+                              "attributes": {
+                                "LienPublication": "R24389",
+                                "type": "Sigle"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "CDI"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " et formulaire de demande d’homologation."
                             }
                           ]
                         },
@@ -2605,7 +2623,21 @@
                                   "children": [
                                     {
                                       "type": "text",
-                                      "text": "Date de la fin du délai de rétractation (droit de changer d'avis sur sa décision)"
+                                      "text": "Date de la fin du délai de "
+                                    },
+                                    {
+                                      "type": "element",
+                                      "name": "LienIntra",
+                                      "attributes": {
+                                        "LienID": "R79354",
+                                        "type": "Définition de glossaire"
+                                      },
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "text": "rétractation"
+                                        }
+                                      ]
                                     }
                                   ]
                                 }
@@ -3100,9 +3132,13 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "conseil de prud'hommes."
+                              "text": "conseil de prud'hommes"
                             }
                           ]
+                        },
+                        {
+                          "type": "text",
+                          "text": "."
                         }
                       ]
                     }
@@ -3146,7 +3182,25 @@
                     },
                     {
                       "type": "text",
-                      "text": " L'employeur et le salarié bénéficient d'un droit de rétractation (droit de changer d'avis sur sa décision) de "
+                      "text": " L'employeur et le salarié bénéficient d'un droit de "
+                    },
+                    {
+                      "type": "element",
+                      "name": "LienIntra",
+                      "attributes": {
+                        "LienID": "R79354",
+                        "type": "Définition de glossaire"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "rétractation"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": " de "
                     },
                     {
                       "type": "element",
@@ -3324,7 +3378,25 @@
                     },
                     {
                       "type": "text",
-                      "text": " permet de déterminer la date de fin du délai de rétractation :"
+                      "text": " permet de déterminer la date de fin du délai de "
+                    },
+                    {
+                      "type": "element",
+                      "name": "LienIntra",
+                      "attributes": {
+                        "LienID": "R79354",
+                        "type": "Définition de glossaire"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "rétractation"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": " :"
                     }
                   ]
                 },
@@ -3445,7 +3517,25 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "date de rupture du contrat dans le respect du délai de rétractation et du délai d'instruction"
+                          "text": "date de rupture du contrat dans le respect du délai de "
+                        },
+                        {
+                          "type": "element",
+                          "name": "LienIntra",
+                          "attributes": {
+                            "LienID": "R79354",
+                            "type": "Définition de glossaire"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "rétractation"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": " et du délai d'instruction"
                         }
                       ]
                     },
@@ -3600,7 +3690,25 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "En l'absence de rétractation dans le délai prévu, la convention de rupture doit être adressée à la "
+                      "text": "En l'absence de "
+                    },
+                    {
+                      "type": "element",
+                      "name": "LienIntra",
+                      "attributes": {
+                        "LienID": "R79354",
+                        "type": "Définition de glossaire"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "rétractation"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": " dans le délai prévu, la convention de rupture doit être adressée à la "
                     },
                     {
                       "type": "element",
@@ -3755,7 +3863,25 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "à partir du lendemain de la fin du délai de rétractation."
+                                  "text": "à partir du lendemain de la fin du délai de "
+                                },
+                                {
+                                  "type": "element",
+                                  "name": "LienIntra",
+                                  "attributes": {
+                                    "LienID": "R79354",
+                                    "type": "Définition de glossaire"
+                                  },
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "rétractation"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "text": "."
                                 }
                               ]
                             }
@@ -4174,7 +4300,25 @@
                             },
                             {
                               "type": "text",
-                              "text": " de la fin du délai de rétractation."
+                              "text": " de la fin du délai de "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienIntra",
+                              "attributes": {
+                                "LienID": "R79354",
+                                "type": "Définition de glossaire"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "rétractation"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": "."
                             }
                           ]
                         },
@@ -5935,7 +6079,7 @@
           "type": "element",
           "name": "Definition",
           "attributes": {
-            "ID": "R55691"
+            "ID": "R65033"
           },
           "children": [
             {
@@ -5944,7 +6088,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Homologation"
+                  "text": "Homologation par la Dreets"
                 }
               ]
             },
@@ -5958,7 +6102,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "Approbation d'un acte ou d'une convention par le juge"
+                      "text": "Approbation d'un acte ou d'une convention par la direction régionale de l'économie, de l'emploi, du travail et des solidarités (Dreets)"
                     }
                   ]
                 }
@@ -6040,7 +6184,7 @@
           "type": "element",
           "name": "Definition",
           "attributes": {
-            "ID": "R65033"
+            "ID": "R79354"
           },
           "children": [
             {
@@ -6049,7 +6193,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Homologation par la Dreets"
+                  "text": "Rétractation (droit du travail)"
                 }
               ]
             },
@@ -6063,7 +6207,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "Approbation d'un acte ou d'une convention par la direction régionale de l'économie, de l'emploi, du travail et des solidarités (Dreets)"
+                      "text": "Droit de revenir sur sa décision"
                     }
                   ]
                 }
