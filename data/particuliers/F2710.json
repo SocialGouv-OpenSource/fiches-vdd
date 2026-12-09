@@ -10,7 +10,7 @@
         "ID": "F2710",
         "type": "Fiche d'information conditionnée",
         "xsi:noNamespaceSchemaLocation": "../Schemas/3.4/Publication.xsd",
-        "dateDerniereModificationImportante": "2026-05-01T00:00:00",
+        "dateDerniereModificationImportante": "2026-12-08T00:00:00",
         "spUrl": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2710"
       },
       "children": [
@@ -50,7 +50,7 @@
           "children": [
             {
               "type": "text",
-              "text": "L'étranger retraité de France, vivant à l'étranger peut obtenir un titre mention « retraité » qui lui permet d'entrer en France librement sans visa"
+              "text": "L'étranger retraité de France, vivant à l'étranger peut obtenir un titre mention « retraité » qui lui permet d'entrer en France librement sans visa."
             }
           ]
         },
@@ -80,7 +80,7 @@
           "children": [
             {
               "type": "text",
-              "text": "modified 2026-05-01"
+              "text": "modified 2026-12-08"
             }
           ]
         },
@@ -120,7 +120,7 @@
           "children": [
             {
               "type": "text",
-              "text": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006070158/LEGISCTA000042771862/, https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006070158/LEGISCTA000042772036/, https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006070158/LEGISCTA000049055586/, https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006070158/LEGISCTA000042801224/, https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006155967/, https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006070158/LEGISCTA000042801364/#LEGISCTA000042806948, https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006070158/LEGISCTA000042801362, https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006070158/LEGISCTA000042801402/, https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043472320"
+              "text": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006070158/LEGISCTA000049055586/, https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006070158/LEGISCTA000042771862/, https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006070158/LEGISCTA000042772036/, https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006070158/LEGISCTA000042801224/, https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006070158/LEGISCTA000042801362, https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006070158/LEGISCTA000042801402/, https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006155967/, https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043472320"
             }
           ]
         },
@@ -852,79 +852,6 @@
         },
         {
           "type": "element",
-          "name": "Avertissement",
-          "attributes": {
-            "ID": "R79387",
-            "date": "2026-10-30"
-          },
-          "children": [
-            {
-              "type": "element",
-              "name": "Titre",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Diverses modifications en matière de titres de séjour et d’autorisation de travail"
-                }
-              ]
-            },
-            {
-              "type": "element",
-              "name": "Texte",
-              "children": [
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Les délais de notification des décisions par le préfet, le délai de refus implicite, le refus de renouvellement ou le retrait d’une carte bleue européenne et les conditions de rémunérations des cartes de séjour salariés ICT/stagiaires ICT et mobile sont modifiés à compter du 30 octobre 2026."
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Le "
-                    },
-                    {
-                      "type": "element",
-                      "name": "LienExterne",
-                      "attributes": {
-                        "URL": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055023061"
-                      },
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "décret n°2026-1001 du 26 octobre 2026 "
-                        }
-                      ]
-                    },
-                    {
-                      "type": "text",
-                      "text": "a modifié certaines dispositions du code de l'entrée et du séjour des étrangers et du droit d'asile (CESEDA). Il a également modifié le code du travail en matière de renouvellement des autorisations de travail et de détachement de salariés d’entreprises implantées au Royaume-Uni."
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Cette page est en cours de mise à jour."
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "element",
           "name": "Introduction",
           "children": [
             {
@@ -1147,7 +1074,7 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "durée maximum d'1 an"
+                                  "text": "durée maximale d'1 an"
                                 }
                               ]
                             },
@@ -1299,7 +1226,7 @@
                                   "children": [
                                     {
                                       "type": "text",
-                                      "text": "Vous êtes étranger"
+                                      "text": "Être étranger"
                                     }
                                   ]
                                 }
@@ -1315,7 +1242,7 @@
                                   "children": [
                                     {
                                       "type": "text",
-                                      "text": "Vous avez résidé en France avec une carte de résident ("
+                                      "text": "Avoir résidé en France avec une carte de résident ("
                                     },
                                     {
                                       "type": "element",
@@ -1369,7 +1296,7 @@
                                   "children": [
                                     {
                                       "type": "text",
-                                      "text": "Vous avez établi (ou établissez) votre "
+                                      "text": "Avoir établi (ou établir) votre "
                                     },
                                     {
                                       "type": "element",
@@ -1395,7 +1322,7 @@
                                   "children": [
                                     {
                                       "type": "text",
-                                      "text": "Vous percevez une pension de retraite d'un régime de base français de sécurité sociale."
+                                      "text": "Percevoir une pension de retraite d'un régime de base français de sécurité sociale."
                                     }
                                   ]
                                 }
@@ -1473,7 +1400,7 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "durée maximum d'1 an"
+                                  "text": "durée maximale d'1 an"
                                 }
                               ]
                             },
@@ -2102,7 +2029,25 @@
                                             },
                                             {
                                               "type": "text",
-                                              "text": " : dernier avis de paiement émanant de la caisse de retraite (les retraites complémentaires type Arrco sont exclues)"
+                                              "text": " : dernier avis de paiement émanant de la caisse de retraite (les retraites complémentaires type "
+                                            },
+                                            {
+                                              "type": "element",
+                                              "name": "LienInterne",
+                                              "attributes": {
+                                                "LienPublication": "R40033",
+                                                "type": "Sigle"
+                                              },
+                                              "children": [
+                                                {
+                                                  "type": "text",
+                                                  "text": "Agirc-Arrco"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "type": "text",
+                                              "text": " sont exclues)"
                                             }
                                           ]
                                         }
@@ -2734,13 +2679,27 @@
                                               "children": [
                                                 {
                                                   "type": "text",
-                                                  "text": "4 mois"
+                                                  "text": "90 jours "
                                                 }
                                               ]
                                             },
                                             {
                                               "type": "text",
-                                              "text": "."
+                                              "text": "à compter de la réception d’un dossier complet, "
+                                            },
+                                            {
+                                              "type": "element",
+                                              "name": "MiseEnEvidence",
+                                              "children": [
+                                                {
+                                                  "type": "text",
+                                                  "text": "ou de 120 jours"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "type": "text",
+                                              "text": " si la préfecture a prolongé l’instruction de 30 jours du fait de la complexité de votre dossier."
                                             }
                                           ]
                                         }
@@ -2754,21 +2713,7 @@
                                   "children": [
                                     {
                                       "type": "text",
-                                      "text": "Vous pouvez alors former dans un délai de"
-                                    },
-                                    {
-                                      "type": "element",
-                                      "name": "MiseEnEvidence",
-                                      "children": [
-                                        {
-                                          "type": "text",
-                                          "text": " 2 mois à compter de ce refus"
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "type": "text",
-                                      "text": " :"
+                                      "text": "Vous pouvez alors former dans un délai de 2 mois à compter de ce refus les recours suivants :"
                                     }
                                   ]
                                 },
@@ -2788,10 +2733,6 @@
                                           "name": "Paragraphe",
                                           "children": [
                                             {
-                                              "type": "text",
-                                              "text": "Un "
-                                            },
-                                            {
                                               "type": "element",
                                               "name": "LienInterne",
                                               "attributes": {
@@ -2802,7 +2743,7 @@
                                               "children": [
                                                 {
                                                   "type": "text",
-                                                  "text": "recours administratif"
+                                                  "text": "Recours administratif"
                                                 }
                                               ]
                                             },
@@ -2836,7 +2777,7 @@
                                             },
                                             {
                                               "type": "text",
-                                              "text": " devant le ministre de l'intérieur)"
+                                              "text": " devant le ministre de l'intérieur),"
                                             }
                                           ]
                                         }
@@ -2852,7 +2793,7 @@
                                           "children": [
                                             {
                                               "type": "text",
-                                              "text": "Et/ou un"
+                                              "text": "Et/ou "
                                             },
                                             {
                                               "type": "element",
@@ -2865,13 +2806,13 @@
                                               "children": [
                                                 {
                                                   "type": "text",
-                                                  "text": " recours contentieux devant le tribunal administratif"
+                                                  "text": "recours contentieux devant le tribunal administratif"
                                                 }
                                               ]
                                             },
                                             {
                                               "type": "text",
-                                              "text": ". Faire appel à un avocat n'est pas obligatoire."
+                                              "text": "."
                                             }
                                           ]
                                         }
@@ -3015,7 +2956,7 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Voous devez fournir les documents suivants :"
+                                  "text": "Vous devez fournir les documents suivants :"
                                 }
                               ]
                             },
@@ -3203,7 +3144,7 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Vous devez déposer votre demande de carte dans les 2 mois avant la date de finde votre carte de "
+                                  "text": "Vous devez déposer votre demande de carte dans les 2 mois avant la date de fin de votre carte de "
                                 },
                                 {
                                   "type": "element",
@@ -3633,7 +3574,7 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "durée maximum d'1 an"
+                                  "text": "durée maximale d'1 an"
                                 }
                               ]
                             },
@@ -3771,7 +3712,7 @@
                                   "children": [
                                     {
                                       "type": "text",
-                                      "text": "Vous êtes étranger"
+                                      "text": "Être étranger"
                                     }
                                   ]
                                 }
@@ -3787,7 +3728,7 @@
                                   "children": [
                                     {
                                       "type": "text",
-                                      "text": "Vous avez résidé en France avec une carte de résident ("
+                                      "text": "Avoir résidé en France avec une carte de résident ("
                                     },
                                     {
                                       "type": "element",
@@ -3841,7 +3782,7 @@
                                   "children": [
                                     {
                                       "type": "text",
-                                      "text": "Vous avez établi (ou établissez) votre résidence habituelle à l'étranger"
+                                      "text": "Avoir établi (ou établir) votre résidence habituelle à l'étranger"
                                     }
                                   ]
                                 }
@@ -3857,7 +3798,7 @@
                                   "children": [
                                     {
                                       "type": "text",
-                                      "text": "Vous percevez une pension de retraite d'un régime de base français de sécurité sociale."
+                                      "text": "Percevoir une pension de retraite d'un régime de base français de sécurité sociale."
                                     }
                                   ]
                                 }
@@ -3935,7 +3876,7 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "durée maximum d'1 an"
+                                  "text": "durée maximale d'1 an"
                                 }
                               ]
                             },
@@ -4410,7 +4351,25 @@
                                             },
                                             {
                                               "type": "text",
-                                              "text": " : dernier avis de paiement émanant de la caisse de retraite (les retraites complémentaires type ARRCO sont exclues)"
+                                              "text": " : dernier avis de paiement émanant de la caisse de retraite (les retraites complémentaires type "
+                                            },
+                                            {
+                                              "type": "element",
+                                              "name": "LienInterne",
+                                              "attributes": {
+                                                "LienPublication": "R40033",
+                                                "type": "Sigle"
+                                              },
+                                              "children": [
+                                                {
+                                                  "type": "text",
+                                                  "text": "Agirc-Arrco"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "type": "text",
+                                              "text": " sont exclues)"
                                             }
                                           ]
                                         }
@@ -4963,7 +4922,7 @@
                                     },
                                     {
                                       "type": "text",
-                                      "text": " du préfet peut :"
+                                      "text": " de la préfecture peut résulter de l’une des situations suivantes :"
                                     }
                                   ]
                                 },
@@ -4984,7 +4943,7 @@
                                           "children": [
                                             {
                                               "type": "text",
-                                              "text": "Soit être écrite, par lettre argumentée qui vous est "
+                                              "text": "Réponse écrite et argumentée qui vous est "
                                             },
                                             {
                                               "type": "element",
@@ -5018,7 +4977,7 @@
                                           "children": [
                                             {
                                               "type": "text",
-                                              "text": "Soit résulter de l'absence de réponse de l'administration au bout de "
+                                              "text": "Absence de réponse de la préfecture au bout de "
                                             },
                                             {
                                               "type": "element",
@@ -5026,13 +4985,27 @@
                                               "children": [
                                                 {
                                                   "type": "text",
-                                                  "text": "4 mois"
+                                                  "text": "90 jours "
                                                 }
                                               ]
                                             },
                                             {
                                               "type": "text",
-                                              "text": "."
+                                              "text": "à compter de la réception d’un dossier complet, "
+                                            },
+                                            {
+                                              "type": "element",
+                                              "name": "MiseEnEvidence",
+                                              "children": [
+                                                {
+                                                  "type": "text",
+                                                  "text": "ou de 120 jours"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "type": "text",
+                                              "text": " si la préfecture a prolongé l’instruction de 30 jours du fait de la complexité de votre dossier."
                                             }
                                           ]
                                         }
@@ -5046,21 +5019,7 @@
                                   "children": [
                                     {
                                       "type": "text",
-                                      "text": "Vous pouvez alors former dans un délai de"
-                                    },
-                                    {
-                                      "type": "element",
-                                      "name": "MiseEnEvidence",
-                                      "children": [
-                                        {
-                                          "type": "text",
-                                          "text": " 2 mois à compter de ce refus"
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "type": "text",
-                                      "text": " :"
+                                      "text": "Vous pouvez alors former dans un délai de 2 mois à compter de ce refus les recours suivants :"
                                     }
                                   ]
                                 },
@@ -5080,10 +5039,6 @@
                                           "name": "Paragraphe",
                                           "children": [
                                             {
-                                              "type": "text",
-                                              "text": "Un "
-                                            },
-                                            {
                                               "type": "element",
                                               "name": "LienInterne",
                                               "attributes": {
@@ -5094,7 +5049,7 @@
                                               "children": [
                                                 {
                                                   "type": "text",
-                                                  "text": "recours administratif"
+                                                  "text": "Recours administratif"
                                                 }
                                               ]
                                             },
@@ -5128,7 +5083,7 @@
                                             },
                                             {
                                               "type": "text",
-                                              "text": " devant le ministre de l'intérieur)"
+                                              "text": " devant le ministre de l'intérieur),"
                                             }
                                           ]
                                         }
@@ -5144,7 +5099,7 @@
                                           "children": [
                                             {
                                               "type": "text",
-                                              "text": "Et/ou un"
+                                              "text": "Et/ou "
                                             },
                                             {
                                               "type": "element",
@@ -5157,13 +5112,13 @@
                                               "children": [
                                                 {
                                                   "type": "text",
-                                                  "text": " recours contentieux devant le tribunal administratif"
+                                                  "text": "recours contentieux devant le tribunal administratif"
                                                 }
                                               ]
                                             },
                                             {
                                               "type": "text",
-                                              "text": ". Faire appel à un avocat n'est pas obligatoire."
+                                              "text": "."
                                             }
                                           ]
                                         }
@@ -5622,6 +5577,37 @@
           "name": "Reference",
           "attributes": {
             "type": "Texte de référence",
+            "URL": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006070158/LEGISCTA000049055586/",
+            "ID": "R69446"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Code de l'entrée et du séjour des étrangers et du droit d'asile : articles L412-7 à L412-10"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Complement",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Contrat d'engagement à respecter les principes de la République"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Reference",
+          "attributes": {
+            "type": "Texte de référence",
             "URL": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006070158/LEGISCTA000042771862/",
             "ID": "R59080"
           },
@@ -5684,37 +5670,6 @@
           "name": "Reference",
           "attributes": {
             "type": "Texte de référence",
-            "URL": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006070158/LEGISCTA000049055586/",
-            "ID": "R69446"
-          },
-          "children": [
-            {
-              "type": "element",
-              "name": "Titre",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Code de l'entrée et du séjour des étrangers et du droit d'asile : articles L412-7 à L412-10"
-                }
-              ]
-            },
-            {
-              "type": "element",
-              "name": "Complement",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Contrat d'engagement à respecter les principes de la République"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "element",
-          "name": "Reference",
-          "attributes": {
-            "type": "Texte de référence",
             "URL": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006070158/LEGISCTA000042801224/",
             "ID": "R59082"
           },
@@ -5736,68 +5691,6 @@
                 {
                   "type": "text",
                   "text": "Dépôt de la demande de carte de séjour \"retraité\" et \"conjoint de retraité\""
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "element",
-          "name": "Reference",
-          "attributes": {
-            "type": "Texte de référence",
-            "URL": "https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006155967/",
-            "ID": "R19555"
-          },
-          "children": [
-            {
-              "type": "element",
-              "name": "Titre",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Code de la sécurité sociale : articles D254-1 à D254-6"
-                }
-              ]
-            },
-            {
-              "type": "element",
-              "name": "Complement",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Extrait d'inscription établissant les droits à pension de retraite (D254-4)"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "element",
-          "name": "Reference",
-          "attributes": {
-            "type": "Texte de référence",
-            "URL": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006070158/LEGISCTA000042801364/#LEGISCTA000042806948",
-            "ID": "R38770"
-          },
-          "children": [
-            {
-              "type": "element",
-              "name": "Titre",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Code de l'entrée et du séjour des étrangers et du droit d'asile : articles R432-1 à R432-2"
-                }
-              ]
-            },
-            {
-              "type": "element",
-              "name": "Complement",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Refus implicite en cas de silence gardé pendant plus de 4 mois sur une demande de titre de séjour (article R432-2)"
                 }
               ]
             }
@@ -5860,6 +5753,37 @@
                 {
                   "type": "text",
                   "text": "Renouvellement de la carte de séjour"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Reference",
+          "attributes": {
+            "type": "Texte de référence",
+            "URL": "https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006155967/",
+            "ID": "R19555"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Code de la sécurité sociale : articles D254-1 à D254-6"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Complement",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Extrait d'inscription établissant les droits à pension de retraite (D254-4)"
                 }
               ]
             }
@@ -6099,6 +6023,42 @@
                     {
                       "type": "text",
                       "text": "Événement exceptionnel, imprévisible et irrésistible justifiant de s'exonérer d'une obligation, d'un engagement ou d'une responsabilité (par exemple : catastrophe naturelle pour un contrat d'assurance, décès du salarié pour un contrat de travail)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Abreviation",
+          "attributes": {
+            "ID": "R40033",
+            "type": "Sigle"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Agirc-Arrco"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Texte",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Régime de retraite complémentaire obligatoire des salariés du secteur privé"
                     }
                   ]
                 }

@@ -964,6 +964,40 @@
           "type": "element",
           "name": "FicheLiee",
           "attributes": {
+            "ID": "F38525",
+            "audience": "Professionnels",
+            "type": "Fiche d'information conditionnée"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Connaître les bonnes pratiques pour éviter les difficultés"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Dossier",
+              "attributes": {
+                "ID": "N32600"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "text": "1- Se protéger et détecter les signaux d'alerte"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "FicheLiee",
+          "attributes": {
             "ID": "F32333",
             "audience": "Professionnels",
             "type": "Fiche d'information conditionnée"

@@ -1216,7 +1216,7 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Pour vérifier que vous n’êtes pas déjà en difficulté financière, la banque peut consulter le "
+                              "text": "Pour vérifier que vous n’êtes pas déjà en difficulté financière, la banque doit consulter le "
                             },
                             {
                               "type": "element",
@@ -1245,7 +1245,55 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Si votre demande de crédit est rejetée, la banque doit vous informer des critères qu’elle a retenu. Vous avez le droit d’obtenir une explication claire et compréhensible sur l’analyse de solvabilité effectuée. La banque peut vous orienter vers des "
+                              "text": "Cette consultation est facultative pour les découverts inférieurs à "
+                            },
+                            {
+                              "type": "element",
+                              "name": "Valeur",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "200 €"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " ou ceux remboursables dans les "
+                            },
+                            {
+                              "type": "element",
+                              "name": "MiseEnEvidence",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "90 jours"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " et assortis de frais et d’intérêts nuls ou négligeables."
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Vous avez le droit d’obtenir une explication claire et compréhensible sur l’analyse de solvabilité effectuée."
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Si votre demande de crédit est rejetée à la suite de la consultation du FICP, la banque doit vous en informer et vous communiquer sans délai et sans frais les informations figurant dans ce fichier. La banque peut vous orienter vers des "
                             },
                             {
                               "type": "element",

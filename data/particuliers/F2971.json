@@ -120,7 +120,7 @@
           "children": [
             {
               "type": "text",
-              "text": "https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006173055/, https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006173099/, https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006197369/, https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000190291/, https://www.legifrance.gouv.fr/loda/id/JORFTEXT000043805899/, https://www.legifrance.gouv.fr/loda/id/JORFTEXT000051168007/, https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053508155, https://www.legifrance.gouv.fr/loda/id/JORFTEXT000043548437, http://bofip.impots.gouv.fr/bofip/5658-PGP, https://legislation.lassuranceretraite.fr/Pdf/circulaire_cnav_2019_19_16042019.pdf, https://legislation.lassuranceretraite.fr/Pdf/circulaire_cnav_2025_35_23122025.pdf"
+              "text": "https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006173055/, https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006173099/, https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006197369/, https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000190291/, https://www.legifrance.gouv.fr/loda/id/JORFTEXT000043805899/, https://www.legifrance.gouv.fr/loda/id/JORFTEXT000051168007/, https://www.legifrance.gouv.fr/loda/id/JORFTEXT000053508155/, https://www.legifrance.gouv.fr/loda/id/JORFTEXT000043548437, http://bofip.impots.gouv.fr/bofip/5658-PGP, https://legislation.lassuranceretraite.fr/Pdf/circulaire_cnav_2019_19_16042019.pdf, https://legislation.lassuranceretraite.fr/Pdf/circulaire_cnav_2025_35_23122025.pdf"
             }
           ]
         },
@@ -12349,7 +12349,7 @@
           "name": "Reference",
           "attributes": {
             "type": "Texte de référence",
-            "URL": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053508155",
+            "URL": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000053508155/",
             "ID": "R75795"
           },
           "children": [

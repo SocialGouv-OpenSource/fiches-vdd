@@ -1164,7 +1164,7 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Ainsi, lorsque l’enfant est né ou a été adopté entre le 1"
+                                  "text": "Lorsque l’enfant est né ou a été adopté entre le 1"
                                 },
                                 {
                                   "type": "element",
@@ -1178,7 +1178,7 @@
                                 },
                                 {
                                   "type": "text",
-                                  "text": " janvier 2026 et le 30 juin 2026, la ou les périodes de congé doivent débuter avant le 1"
+                                  "text": " janvier 2026 et le 30 juin 2026, la ou les périodes de congé doivent débuter dans les 9 mois suivant le 1er juillet 2027, soit avant le 1"
                                 },
                                 {
                                   "type": "element",
@@ -1235,7 +1235,7 @@
                                 },
                                 {
                                   "type": "text",
-                                  "text": " (jusqu’à 4 semaines maximum après la date de l’accouchement), "
+                                  "text": " (jusqu’à 3 semaines maximum avant le début du congé prénatal et jusqu’à 4 semaines maximum après le congé postnatal), "
                                 },
                                 {
                                   "type": "element",
@@ -1378,72 +1378,6 @@
                                 {
                                   "type": "text",
                                   "text": " si le congé supplémentaire de naissance suit immédiatement le congé de paternité et d’accueil de l’enfant ou le congé d’adoption et si vous souhaitez débuter votre congé supplémentaire de naissance au cours du mois suivant la naissance ou l’arrivée de l’enfant à votre foyer."
-                                }
-                              ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "Paragraphe",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "Si vous êtes parent d’un enfant né ou adopté à partir du 1"
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "Exposant",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "er"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "text": " janvier 2026 ou d’un enfant né prématurément mais pour lequel la naissance était prévue à partir du 1"
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "Exposant",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "er"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "text": " janvier 2026, le bénéfice du congé supplémentaire de naissance est ouvert à partir du 1"
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "Exposant",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "er"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "text": " juillet 2026 et la demande peut en être faite à partir du 1"
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "Exposant",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "er"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "text": " juin 2026."
                                 }
                               ]
                             },
@@ -2711,7 +2645,7 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Ainsi, lorsque l’enfant est né ou a été adopté entre le 1"
+                                  "text": "Lorsque l’enfant est né ou a été adopté entre le 1"
                                 },
                                 {
                                   "type": "element",
@@ -2725,7 +2659,7 @@
                                 },
                                 {
                                   "type": "text",
-                                  "text": " janvier 2026 et le 30 juin 2026, la ou les périodes de congé doivent débuter avant le 1"
+                                  "text": " janvier 2026 et le 30 juin 2026, la ou les périodes de congé doivent débuter dans les 9 mois suivant le 1er juillet 2027, soit avant le 1"
                                 },
                                 {
                                   "type": "element",
@@ -2782,7 +2716,7 @@
                                 },
                                 {
                                   "type": "text",
-                                  "text": " (jusqu’à 4 semaines maximum après la date de l’accouchement), "
+                                  "text": " (jusqu’à 3 semaines maximum avant le début du congé prénatal et jusqu’à 4 semaines maximum après le congé postnatal), "
                                 },
                                 {
                                   "type": "element",
@@ -2925,72 +2859,6 @@
                                 {
                                   "type": "text",
                                   "text": " si le congé supplémentaire de naissance suit immédiatement le congé de paternité et d’accueil de l’enfant ou le congé d’adoption et si vous souhaitez débuter votre congé supplémentaire de naissance au cours du mois suivant la naissance ou l’arrivée de l’enfant à votre foyer."
-                                }
-                              ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "Paragraphe",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "Si vous êtes parent d’un enfant né ou adopté à partir du 1"
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "Exposant",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "er"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "text": " janvier 2026 ou d’un enfant né prématurément mais pour lequel la naissance était prévue à partir du 1"
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "Exposant",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "er"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "text": " janvier 2026, le bénéfice du congé supplémentaire de naissance est ouvert à partir du 1"
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "Exposant",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "er"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "text": " juillet 2026 et la demande peut en être faite à partir du 1"
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "Exposant",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "er"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "text": " juin 2026."
                                 }
                               ]
                             },
@@ -4129,7 +3997,7 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Ainsi, lorsque l’enfant est né ou a été adopté entre le 1"
+                                  "text": "Lorsque l’enfant est né ou a été adopté entre le 1"
                                 },
                                 {
                                   "type": "element",
@@ -4143,7 +4011,7 @@
                                 },
                                 {
                                   "type": "text",
-                                  "text": " janvier 2026 et le 30 juin 2026, la ou les périodes de congé doivent débuter avant le 1"
+                                  "text": " janvier 2026 et le 30 juin 2026, la ou les périodes de congé doivent débuter dans les 9 mois suivant le 1er juillet 2027, soit avant le 1"
                                 },
                                 {
                                   "type": "element",
@@ -4200,7 +4068,7 @@
                                 },
                                 {
                                   "type": "text",
-                                  "text": " (jusqu’à 4 semaines maximum après la date de l’accouchement), "
+                                  "text": " (jusqu’à 3 semaines maximum avant le début du congé prénatal et jusqu’à 4 semaines maximum après le congé postnatal), "
                                 },
                                 {
                                   "type": "element",
@@ -4343,72 +4211,6 @@
                                 {
                                   "type": "text",
                                   "text": " si le congé supplémentaire de naissance suit immédiatement le congé de paternité et d’accueil de l’enfant ou le congé d’adoption et si vous souhaitez débuter votre congé supplémentaire de naissance au cours du mois suivant la naissance ou l’arrivée de l’enfant à votre foyer."
-                                }
-                              ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "Paragraphe",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "Si vous êtes parent d’un enfant né ou adopté à partir du 1"
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "Exposant",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "er"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "text": " janvier 2026 ou d’un enfant né prématurément mais pour lequel la naissance était prévue à partir du 1"
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "Exposant",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "er"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "text": " janvier 2026, le bénéfice du congé supplémentaire de naissance est ouvert à partir du 1"
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "Exposant",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "er"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "text": " juillet 2026 et la demande peut en être faite à partir du 1"
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "Exposant",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "er"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "text": " juin 2026."
                                 }
                               ]
                             },
@@ -5676,7 +5478,7 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Ainsi, lorsque l’enfant est né ou a été adopté entre le 1"
+                                  "text": "Lorsque l’enfant est né ou a été adopté entre le 1"
                                 },
                                 {
                                   "type": "element",
@@ -5690,7 +5492,7 @@
                                 },
                                 {
                                   "type": "text",
-                                  "text": " janvier 2026 et le 30 juin 2026, la ou les périodes de congé doivent débuter avant le 1"
+                                  "text": " janvier 2026 et le 30 juin 2026, la ou les périodes de congé doivent débuter dans les 9 mois suivant le 1er juillet 2027, soit avant le 1"
                                 },
                                 {
                                   "type": "element",
@@ -5747,7 +5549,7 @@
                                 },
                                 {
                                   "type": "text",
-                                  "text": " (jusqu’à 4 semaines maximum après la date de l’accouchement), "
+                                  "text": " (jusqu’à 3 semaines maximum avant le début du congé prénatal et jusqu’à 4 semaines maximum après le congé postnatal), "
                                 },
                                 {
                                   "type": "element",
@@ -5890,72 +5692,6 @@
                                 {
                                   "type": "text",
                                   "text": " si le congé supplémentaire de naissance suit immédiatement le congé de paternité et d’accueil de l’enfant ou le congé d’adoption et si vous souhaitez débuter votre congé supplémentaire de naissance au cours du mois suivant la naissance ou l’arrivée de l’enfant à votre foyer."
-                                }
-                              ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "Paragraphe",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "Si vous êtes parent d’un enfant né ou adopté à partir du 1"
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "Exposant",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "er"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "text": " janvier 2026 ou d’un enfant né prématurément mais pour lequel la naissance était prévue à partir du 1"
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "Exposant",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "er"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "text": " janvier 2026, le bénéfice du congé supplémentaire de naissance est ouvert à partir du 1"
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "Exposant",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "er"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "text": " juillet 2026 et la demande peut en être faite à partir du 1"
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "Exposant",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "er"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "text": " juin 2026."
                                 }
                               ]
                             },
@@ -7094,7 +6830,7 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Ainsi, lorsque l’enfant est né ou a été adopté entre le 1"
+                                  "text": "Lorsque l’enfant est né ou a été adopté entre le 1"
                                 },
                                 {
                                   "type": "element",
@@ -7108,7 +6844,7 @@
                                 },
                                 {
                                   "type": "text",
-                                  "text": " janvier 2026 et le 30 juin 2026, la ou les périodes de congé doivent débuter avant le 1"
+                                  "text": " janvier 2026 et le 30 juin 2026, la ou les périodes de congé doivent débuter dans les 9 mois suivant le 1er juillet 2027, soit avant le 1"
                                 },
                                 {
                                   "type": "element",
@@ -7165,7 +6901,7 @@
                                 },
                                 {
                                   "type": "text",
-                                  "text": " (jusqu’à 4 semaines maximum après la date de l’accouchement), "
+                                  "text": " (jusqu’à 3 semaines maximum avant le début du congé prénatal et jusqu’à 4 semaines maximum après le congé postnatal), "
                                 },
                                 {
                                   "type": "element",
@@ -7308,72 +7044,6 @@
                                 {
                                   "type": "text",
                                   "text": " si le congé supplémentaire de naissance suit immédiatement le congé de paternité et d’accueil de l’enfant ou le congé d’adoption et si vous souhaitez débuter votre congé supplémentaire de naissance au cours du mois suivant la naissance ou l’arrivée de l’enfant à votre foyer."
-                                }
-                              ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "Paragraphe",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "Si vous êtes parent d’un enfant né ou adopté à partir du 1"
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "Exposant",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "er"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "text": " janvier 2026 ou d’un enfant né prématurément mais pour lequel la naissance était prévue à partir du 1"
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "Exposant",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "er"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "text": " janvier 2026, le bénéfice du congé supplémentaire de naissance est ouvert à partir du 1"
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "Exposant",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "er"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "text": " juillet 2026 et la demande peut en être faite à partir du 1"
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "Exposant",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "er"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "text": " juin 2026."
                                 }
                               ]
                             },
@@ -8585,7 +8255,7 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Ainsi, lorsque l’enfant est né ou a été adopté entre le 1"
+                                  "text": "Lorsque l’enfant est né ou a été adopté entre le 1"
                                 },
                                 {
                                   "type": "element",
@@ -8599,7 +8269,7 @@
                                 },
                                 {
                                   "type": "text",
-                                  "text": " janvier 2026 et le 30 juin 2026, la ou les périodes de congé doivent débuter avant le 1"
+                                  "text": " janvier 2026 et le 30 juin 2026, la ou les périodes de congé doivent débuter dans les 9 mois suivant le 1er juillet 2027, soit avant le 1"
                                 },
                                 {
                                   "type": "element",
@@ -8656,7 +8326,7 @@
                                 },
                                 {
                                   "type": "text",
-                                  "text": " (jusqu’à 4 semaines maximum après la date de l’accouchement), "
+                                  "text": " (jusqu’à 3 semaines maximum avant le début du congé prénatal et jusqu’à 4 semaines maximum après le congé postnatal), "
                                 },
                                 {
                                   "type": "element",
@@ -8799,72 +8469,6 @@
                                 {
                                   "type": "text",
                                   "text": " si le congé supplémentaire de naissance suit immédiatement le congé de paternité et d’accueil de l’enfant ou le congé d’adoption et si vous souhaitez débuter votre congé supplémentaire de naissance au cours du mois suivant la naissance ou l’arrivée de l’enfant à votre foyer."
-                                }
-                              ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "Paragraphe",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "Si vous êtes parent d’un enfant né ou adopté à partir du 1"
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "Exposant",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "er"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "text": " janvier 2026 ou d’un enfant né prématurément mais pour lequel la naissance était prévue à partir du 1"
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "Exposant",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "er"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "text": " janvier 2026, le bénéfice du congé supplémentaire de naissance est ouvert à partir du 1"
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "Exposant",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "er"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "text": " juillet 2026 et la demande peut en être faite à partir du 1"
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "Exposant",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "er"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "text": " juin 2026."
                                 }
                               ]
                             },

@@ -51,7 +51,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Les entreprises peuvent bénéficier d'un dégrèvement lorsque la somme de leur CFE et de leur CVAE est supérieure à 1,531 % de leur valeur ajoutée. On parle alors de plafonnement de la CET. La demande de dégrèvement pour 2025 doit être déposée au plus tard le 31 décembre 2026."
+              "text": "Les entreprises peuvent bénéficier d'un dégrèvement lorsque la somme de leur CFE et de leur CVAE est supérieure à 1,438 % de leur valeur ajoutée. On parle alors de plafonnement de la CET. La demande de dégrèvement pour 2025 doit être déposée au plus tard le 31 décembre 2026."
             }
           ]
         },
@@ -377,7 +377,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "1,531 %"
+                          "text": "1,438 %"
                         }
                       ]
                     },
@@ -449,7 +449,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "1,531 %"
+                      "text": "1,438 %"
                     }
                   ]
                 },
@@ -637,7 +637,7 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "1,531 %"
+                              "text": "1,438 %"
                             }
                           ]
                         },
@@ -877,7 +877,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "1,531 %"
+                          "text": "1,438 %"
                         }
                       ]
                     },
@@ -891,7 +891,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "1,531 %"
+                          "text": "1,438 %"
                         }
                       ]
                     },

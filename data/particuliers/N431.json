@@ -449,26 +449,6 @@
           "type": "element",
           "name": "QuestionReponse",
           "attributes": {
-            "ID": "F34536",
-            "audience": "Particuliers"
-          },
-          "children": [
-            {
-              "type": "element",
-              "name": "Titre",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Absences liées à la grossesse : quelles sont les règles ?"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "element",
-          "name": "QuestionReponse",
-          "attributes": {
             "ID": "F39471",
             "audience": "Particuliers"
           },

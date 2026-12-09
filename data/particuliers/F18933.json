@@ -2414,64 +2414,26 @@
                                   "children": [
                                     {
                                       "type": "text",
-                                      "text": "Vous avez droit également aux autorisations d’absence, notamment pour motif familial, dans les mêmes conditions qu'un fonctionnaire titulaire : pour "
+                                      "text": "Vous avez droit également aux "
                                     },
                                     {
                                       "type": "element",
                                       "name": "LienInterne",
                                       "attributes": {
-                                        "LienPublication": "F489",
+                                        "LienPublication": "F39774",
                                         "type": "Fiche d'information conditionnée",
                                         "audience": "Particuliers"
                                       },
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "garde d'enfant ou enfant malade"
+                                          "text": "autorisations spéciales d’absence et aux aménagements horaires"
                                         }
                                       ]
                                     },
                                     {
                                       "type": "text",
-                                      "text": ", si vous vous "
-                                    },
-                                    {
-                                      "type": "element",
-                                      "name": "LienInterne",
-                                      "attributes": {
-                                        "LienPublication": "F34544",
-                                        "type": "Fiche d'information conditionnée",
-                                        "audience": "Particuliers"
-                                      },
-                                      "children": [
-                                        {
-                                          "type": "text",
-                                          "text": "mariez ou vous pacsez"
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "type": "text",
-                                      "text": ", lors du "
-                                    },
-                                    {
-                                      "type": "element",
-                                      "name": "LienInterne",
-                                      "attributes": {
-                                        "LienPublication": "F34545",
-                                        "type": "Fiche d'information conditionnée",
-                                        "audience": "Particuliers"
-                                      },
-                                      "children": [
-                                        {
-                                          "type": "text",
-                                          "text": "décès d’un proche"
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "type": "text",
-                                      "text": "."
+                                      "text": " dans les mêmes conditions qu'un fonctionnaire titulaire."
                                     }
                                   ]
                                 },
@@ -5475,64 +5437,26 @@
                                   "children": [
                                     {
                                       "type": "text",
-                                      "text": "Vous avez droit également aux autorisations d’absence, notamment pour motif familial, dans les mêmes conditions qu'un fonctionnaire titulaire : pour "
+                                      "text": "Vous avez droit également aux "
                                     },
                                     {
                                       "type": "element",
                                       "name": "LienInterne",
                                       "attributes": {
-                                        "LienPublication": "F489",
+                                        "LienPublication": "F39774",
                                         "type": "Fiche d'information conditionnée",
                                         "audience": "Particuliers"
                                       },
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "garde d'enfant ou enfant malade"
+                                          "text": "autorisations spéciales d’absence et aux aménagements horaires"
                                         }
                                       ]
                                     },
                                     {
                                       "type": "text",
-                                      "text": ", si vous vous "
-                                    },
-                                    {
-                                      "type": "element",
-                                      "name": "LienInterne",
-                                      "attributes": {
-                                        "LienPublication": "F34544",
-                                        "type": "Fiche d'information conditionnée",
-                                        "audience": "Particuliers"
-                                      },
-                                      "children": [
-                                        {
-                                          "type": "text",
-                                          "text": "mariez ou vous pacsez"
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "type": "text",
-                                      "text": ", lors du "
-                                    },
-                                    {
-                                      "type": "element",
-                                      "name": "LienInterne",
-                                      "attributes": {
-                                        "LienPublication": "F34545",
-                                        "type": "Fiche d'information conditionnée",
-                                        "audience": "Particuliers"
-                                      },
-                                      "children": [
-                                        {
-                                          "type": "text",
-                                          "text": "décès d’un proche"
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "type": "text",
-                                      "text": "."
+                                      "text": " dans les mêmes conditions qu'un fonctionnaire titulaire."
                                     }
                                   ]
                                 },
@@ -8763,64 +8687,26 @@
                                   "children": [
                                     {
                                       "type": "text",
-                                      "text": "Vous avez droit également aux autorisations d’absence, notamment pour motif familial, dans les mêmes conditions qu'un fonctionnaire titulaire : pour "
+                                      "text": "Vous avez droit également aux "
                                     },
                                     {
                                       "type": "element",
                                       "name": "LienInterne",
                                       "attributes": {
-                                        "LienPublication": "F489",
+                                        "LienPublication": "F39774",
                                         "type": "Fiche d'information conditionnée",
                                         "audience": "Particuliers"
                                       },
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "garde d'enfant ou enfant malade"
+                                          "text": "autorisations spéciales d’absence et aux aménagements horaires"
                                         }
                                       ]
                                     },
                                     {
                                       "type": "text",
-                                      "text": ", si vous vous "
-                                    },
-                                    {
-                                      "type": "element",
-                                      "name": "LienInterne",
-                                      "attributes": {
-                                        "LienPublication": "F34544",
-                                        "type": "Fiche d'information conditionnée",
-                                        "audience": "Particuliers"
-                                      },
-                                      "children": [
-                                        {
-                                          "type": "text",
-                                          "text": "mariez ou vous pacsez"
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "type": "text",
-                                      "text": ", lors du "
-                                    },
-                                    {
-                                      "type": "element",
-                                      "name": "LienInterne",
-                                      "attributes": {
-                                        "LienPublication": "F34545",
-                                        "type": "Fiche d'information conditionnée",
-                                        "audience": "Particuliers"
-                                      },
-                                      "children": [
-                                        {
-                                          "type": "text",
-                                          "text": "décès d’un proche"
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "type": "text",
-                                      "text": "."
+                                      "text": " dans les mêmes conditions qu'un fonctionnaire titulaire."
                                     }
                                   ]
                                 },

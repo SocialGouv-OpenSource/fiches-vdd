@@ -2494,45 +2494,6 @@
                   ]
                 }
               ]
-            },
-            {
-              "type": "element",
-              "name": "Fiche",
-              "attributes": {
-                "ID": "F34536",
-                "audience": "Particuliers"
-              },
-              "children": [
-                {
-                  "type": "element",
-                  "name": "Titre",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "À quelles autorisations d’absence a droit un agent public en cas de grossesse ou d’assistance médicale à la procréation ?"
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Theme",
-                  "attributes": {
-                    "ID": "N19806"
-                  },
-                  "children": [
-                    {
-                      "type": "element",
-                      "name": "Titre",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "Travail - Formation"
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
             }
           ]
         },

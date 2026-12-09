@@ -3655,7 +3655,7 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Votre assiduité et le sérieux de votre participation aux formations prescrites dans le cadre du "
+                                  "text": "Assiduité et sérieux de votre participation aux formations prescrites dans le cadre du "
                                 },
                                 {
                                   "type": "element",
@@ -3695,7 +3695,7 @@
                                   "children": [
                                     {
                                       "type": "text",
-                                      "text": "Votre connaissance de la langue française à un niveau A2"
+                                      "text": "Connaissance de la langue française à un niveau A2"
                                     }
                                   ]
                                 },
@@ -3717,7 +3717,7 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "re"
+                                          "text": "ère"
                                         }
                                       ]
                                     }
@@ -3786,7 +3786,7 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "re"
+                                          "text": "ère"
                                         }
                                       ]
                                     }

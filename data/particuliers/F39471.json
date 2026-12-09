@@ -613,14 +613,14 @@
                   "type": "element",
                   "name": "LienInterne",
                   "attributes": {
-                    "LienPublication": "F34536",
-                    "type": "Fiche Question-réponse conditionnée",
+                    "LienPublication": "F39774",
+                    "type": "Fiche d'information conditionnée",
                     "audience": "Particuliers"
                   },
                   "children": [
                     {
                       "type": "text",
-                      "text": "d'autorisations d'absence"
+                      "text": "d'autorisations spéciales d'absence"
                     }
                   ]
                 },

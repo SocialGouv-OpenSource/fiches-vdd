@@ -709,7 +709,7 @@
                                   "type": "element",
                                   "name": "LienExterne",
                                   "attributes": {
-                                    "URL": "https://www.ameli.fr/assure/sante/themes/maladies-amiante/maladies-dues-amiante"
+                                    "URL": "https://www.ameli.fr/seine-saint-denis/assure/sante/themes/maladies-amiante"
                                   },
                                   "children": [
                                     {
@@ -2673,7 +2673,7 @@
                                   "type": "element",
                                   "name": "LienExterne",
                                   "attributes": {
-                                    "URL": "https://www.ameli.fr/assure/sante/themes/maladies-amiante/maladies-dues-amiante"
+                                    "URL": "https://www.ameli.fr/seine-saint-denis/assure/sante/themes/maladies-amiante"
                                   },
                                   "children": [
                                     {
@@ -4549,7 +4549,7 @@
           "attributes": {
             "type": "Information pratique",
             "ID": "R61891",
-            "URL": "https://www.ameli.fr/assure/sante/themes/maladies-amiante/maladies-dues-amiante",
+            "URL": "https://www.ameli.fr/seine-saint-denis/assure/sante/themes/maladies-amiante",
             "audience": "Particuliers"
           },
           "children": [
@@ -4559,7 +4559,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Maladies professionnelles provoquées par l'amiante"
+                  "text": "Maladies dues à l'amiante"
                 }
               ]
             },

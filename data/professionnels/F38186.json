@@ -825,6 +825,51 @@
                           ]
                         }
                       ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "France Num propose un article sur les éléments à vérifier pour s’assurer de la solvabilité d’une entreprise."
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "PourEnSavoirPlus",
+                      "attributes": {
+                        "type": "Information pratique",
+                        "ID": "R80006",
+                        "URL": "https://www.francenum.gouv.fr/guides-et-conseils/developpement-commercial/veille-et-etudes-de-marche/comment-verifier-la#signaux",
+                        "audience": "Professionnels"
+                      },
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "Titre",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Comment vérifier la solvabilité d’une entreprise française ?"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Source",
+                          "attributes": {
+                            "ID": "R62099"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "France Num"
+                            }
+                          ]
+                        }
+                      ]
                     }
                   ]
                 }
@@ -2853,6 +2898,41 @@
                 {
                   "type": "text",
                   "text": "Banque de France"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "PourEnSavoirPlus",
+          "attributes": {
+            "type": "Information pratique",
+            "ID": "R80006",
+            "URL": "https://www.francenum.gouv.fr/guides-et-conseils/developpement-commercial/veille-et-etudes-de-marche/comment-verifier-la#signaux",
+            "audience": "Professionnels"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Comment vérifier la solvabilité d’une entreprise française ?"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Source",
+              "attributes": {
+                "ID": "R62099"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "text": "France Num"
                 }
               ]
             }

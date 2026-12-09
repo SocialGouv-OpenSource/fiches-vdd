@@ -80,7 +80,7 @@
           "children": [
             {
               "type": "text",
-              "text": "modified 2026-02-13"
+              "text": "modified 2026-02-26"
             }
           ]
         },
@@ -1415,7 +1415,7 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "12 "
+                                  "text": "12"
                                 }
                               ]
                             },
@@ -1988,7 +1988,7 @@
               "type": "element",
               "name": "Fiche",
               "attributes": {
-                "ID": "F34545",
+                "ID": "F39774",
                 "audience": "Particuliers"
               },
               "children": [
@@ -1998,7 +1998,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "Autorisation d'absence pour décès d'un enfant ou d'un proche dans la fonction publique"
+                      "text": "Autorisations d'absence et aménagements horaires liés à la parentalité et pour évènements familiaux dans la fonction publique"
                     }
                   ]
                 },

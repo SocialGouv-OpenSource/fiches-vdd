@@ -80,7 +80,7 @@
           "children": [
             {
               "type": "text",
-              "text": "modified 2026-04-01"
+              "text": "modified 2026-12-08"
             }
           ]
         },
@@ -120,7 +120,7 @@
           "children": [
             {
               "type": "text",
-              "text": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000044564657, https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044629469, https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006165318, https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050985231, https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006073189/LEGISCTA000042384268/#LEGISCTA000042385546"
+              "text": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000044564657, https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044629469, https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006165318, https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050985231, https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006073189/LEGISCTA000042384268/#LEGISCTA000042385546, https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006073189/LEGISCTA000006185969/#LEGISCTA000033713810"
             }
           ]
         },
@@ -649,7 +649,25 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "En cas de retard de paiement ou d’impayé, l’Aripa se charge du recouvrement amiable ou forcé de l’arriéré de pension alimentaire."
+                      "text": "En cas de retard de paiement ou d’impayé, l’Aripa se charge du recouvrement amiable ou "
+                    },
+                    {
+                      "type": "element",
+                      "name": "LienIntra",
+                      "attributes": {
+                        "LienID": "R56405",
+                        "type": "Définition de glossaire"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "forcé"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": " de l’arriéré de pension alimentaire."
                     }
                   ]
                 }
@@ -729,7 +747,63 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "L'Aripa n'intervient pas non plus pour les pensions dues entre les époux ou ex-époux au titre du devoir de secours, de la contribution aux charges du mariage ou d’une prestation compensatoire."
+                      "text": "L'Aripa n'intervient pas non plus pour les sommes dues entre les époux ou ex-époux au titre du "
+                    },
+                    {
+                      "type": "element",
+                      "name": "LienIntra",
+                      "attributes": {
+                        "LienID": "R45627",
+                        "type": "Définition de glossaire"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "devoir de secours"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": ", de la "
+                    },
+                    {
+                      "type": "element",
+                      "name": "LienInterne",
+                      "attributes": {
+                        "LienPublication": "F966",
+                        "type": "Fiche d'information conditionnée",
+                        "audience": "Particuliers"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "contribution aux charges du mariage"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": " ou d’une "
+                    },
+                    {
+                      "type": "element",
+                      "name": "LienInterne",
+                      "attributes": {
+                        "LienPublication": "F1760",
+                        "type": "Fiche d'information conditionnée",
+                        "audience": "Particuliers"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "prestation compensatoire"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": "."
                     }
                   ]
                 },
@@ -747,15 +821,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "un "
-                        },
-                        {
-                          "type": "element",
-                          "name": "MiseEnEvidence"
-                        },
-                        {
-                          "type": "text",
-                          "text": "titre exécutoire"
+                          "text": "un titre exécutoire"
                         }
                       ]
                     },
@@ -775,7 +841,7 @@
                     },
                     {
                       "type": "text",
-                      "text": " (jugement, ou convention homologuée par le juge) ou d'un"
+                      "text": " (jugement ou convention homologuée par le juge) ou d'un"
                     },
                     {
                       "type": "element",
@@ -796,14 +862,6 @@
                           ]
                         }
                       ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "LienIntra",
-                      "attributes": {
-                        "LienID": "R60996",
-                        "type": "Définition de glossaire"
-                      }
                     },
                     {
                       "type": "text",
@@ -1269,10 +1327,6 @@
                       ]
                     },
                     {
-                      "type": "element",
-                      "name": "MiseEnEvidence"
-                    },
-                    {
                       "type": "text",
                       "text": "."
                     }
@@ -1308,7 +1362,7 @@
                     },
                     {
                       "type": "text",
-                      "text": " sa mise en place. Les parents doivent exprimer ce refus au cours de la procédure judiciaire. Ils peuvent le faire par tout moyen : par oral à l'audience ou par écrit, personnellement ou par l'intermédiaire d'un avocat, ensemble ou séparément."
+                      "text": " sa mise en place. Les parents doivent exprimer ce refus au cours de la procédure judiciaire. Ils peuvent le faire par tout moyen : oralement à l'audience ou par écrit, personnellement ou par l'intermédiaire d'un avocat, ensemble ou séparément."
                     }
                   ]
                 },
@@ -1523,7 +1577,7 @@
                             },
                             {
                               "type": "text",
-                              "text": " quand le titre exécutoire est une décision de justice ("
+                              "text": " quand le titre exécutoire est une décision de justice "
                             },
                             {
                               "type": "element",
@@ -1537,7 +1591,7 @@
                             },
                             {
                               "type": "text",
-                              "text": " dans les autres cas)."
+                              "text": " dans les autres cas."
                             }
                           ]
                         },
@@ -1561,7 +1615,25 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Si la pension alimentaire est fixée ou homologuée par décision de justice,"
+                                  "text": "Si la pension alimentaire est fixée ou "
+                                },
+                                {
+                                  "type": "element",
+                                  "name": "LienIntra",
+                                  "attributes": {
+                                    "LienID": "R55691",
+                                    "type": "Définition de glossaire"
+                                  },
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "homologuée"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "text": " par décision de justice,"
                                 },
                                 {
                                   "type": "element",
@@ -1599,7 +1671,21 @@
                                 },
                                 {
                                   "type": "text",
-                                  "text": "du créancier doit transmettre tous ces éléments à l’Aripa."
+                                  "text": "du créancier doit transmettre tous ces éléments à l’Aripa dans un délai de "
+                                },
+                                {
+                                  "type": "element",
+                                  "name": "Valeur",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "7"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "text": " jours. La procédure est identique en cas de séparation de corps par consentement mutuel"
                                 }
                               ]
                             },
@@ -1609,7 +1695,25 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Si la pension alimentaire est fixée par acte notarié, "
+                                  "text": "Si la pension alimentaire est fixée par "
+                                },
+                                {
+                                  "type": "element",
+                                  "name": "LienIntra",
+                                  "attributes": {
+                                    "LienID": "R71001",
+                                    "type": "Définition de glossaire"
+                                  },
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "acte notarié"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "text": ", "
                                 },
                                 {
                                   "type": "element",
@@ -1623,7 +1727,21 @@
                                 },
                                 {
                                   "type": "text",
-                                  "text": " doit faire cette transmission."
+                                  "text": " doit faire cette transmission dans un délai de "
+                                },
+                                {
+                                  "type": "element",
+                                  "name": "Valeur",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "7"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "text": " jours."
                                 }
                               ]
                             },
@@ -1633,7 +1751,7 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "L’avocat du créancier ou le notaire informe les parties par tout moyen de cette transmission."
+                                  "text": "L’avocat du créancier ou le notaire informe les parties de cette transmission par tout moyen."
                                 }
                               ]
                             }
@@ -1807,7 +1925,7 @@
                                 },
                                 {
                                   "type": "text",
-                                  "text": " pour demander son rétablissement."
+                                  "text": " pour demander sa mise en place."
                                 }
                               ]
                             }
@@ -1845,7 +1963,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "Avant de pouvoir prélever ou encaisser et reverser les paiements, l'Aripa doit instruire votre dossier : le service va vous demander de fournir des informations et documents complémentaires."
+                      "text": "Avant de pouvoir prélever ou encaisser et reverser les paiements, l'Aripa doit instruire votre dossier : le service va vous demander de fournir des informations et documents complémentaires."
                     }
                   ]
                 },
@@ -1981,7 +2099,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Dans les autres cas, la pension alimentaire est prélevée sur le compte du parent débiteur, ou versée par lui à l'Aripa le "
+                          "text": "Dans les autres cas, la pension alimentaire est prélevée sur le compte du parent débiteur ou versée par lui à l'Aripa le "
                         },
                         {
                           "type": "element",
@@ -2354,13 +2472,9 @@
                                   "children": [
                                     {
                                       "type": "text",
-                                      "text": "l'indice des prix à la consommation ensemble des ménages"
+                                      "text": "l'indice des prix à la consommation ensemble des ménages."
                                     }
                                   ]
-                                },
-                                {
-                                  "type": "text",
-                                  "text": "."
                                 }
                               ]
                             }
@@ -2467,7 +2581,7 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "L'intervention de l'Aripa va jusqu'au "
+                              "text": "L’Aripa peut "
                             },
                             {
                               "type": "element",
@@ -2479,27 +2593,27 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "recouvrement"
+                                  "text": "recouvrer"
                                 }
                               ]
                             },
                             {
                               "type": "text",
-                              "text": " des arriérés des "
+                              "text": " jusqu’à "
                             },
                             {
                               "type": "element",
-                              "name": "MiseEnEvidence",
+                              "name": "Valeur",
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "5 ans "
+                                  "text": "5 ans"
                                 }
                               ]
                             },
                             {
                               "type": "text",
-                              "text": "qui précèdent la mise en place de l'intermédiation."
+                              "text": " d’impayés précédant la mise en place de l’intermédiation."
                             }
                           ]
                         },
@@ -2637,7 +2751,21 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "L'Aripa peut recouvrer des créances à l'étranger."
+                              "text": "L'Aripa peut recouvrer des "
+                            },
+                            {
+                              "type": "element",
+                              "name": "MiseEnEvidence",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "créances à l'étranger"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": "."
                             }
                           ]
                         },
@@ -2647,7 +2775,21 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Elle peut également recouvrer en France des pensions alimentaires ordonnées à l'étranger."
+                              "text": "Elle peut également recouvrer en France des "
+                            },
+                            {
+                              "type": "element",
+                              "name": "MiseEnEvidence",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "pensions alimentaires ordonnées à l'étranger"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": "."
                             }
                           ]
                         },
@@ -2700,7 +2842,7 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Si vous êtes un parent isolé avec un enfant de moins de 20 ans, l'Aripa vous versera, à votre demande si vous remplissez les conditions, "
+                                  "text": "Si vous êtes un parent isolé avec un enfant de moins de 20 ans, l'Aripa vous verse, à votre demande si vous remplissez les conditions, "
                                 },
                                 {
                                   "type": "element",
@@ -2838,7 +2980,7 @@
                             },
                             {
                               "type": "text",
-                              "text": " à l'encontre du parent créancier."
+                              "text": " au tribunal à l'encontre du parent créancier."
                             }
                           ]
                         }
@@ -2909,7 +3051,31 @@
                             },
                             {
                               "type": "text",
-                              "text": " de l'un ou l'autre des parents ou de l'enfant"
+                              "text": " de l'un ou l'autre des "
+                            },
+                            {
+                              "type": "element",
+                              "name": "MiseEnEvidence",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "parents"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " ou de "
+                            },
+                            {
+                              "type": "element",
+                              "name": "MiseEnEvidence",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "l'enfant"
+                                }
+                              ]
                             }
                           ]
                         }
@@ -3192,7 +3358,25 @@
                     },
                     {
                       "type": "text",
-                      "text": " de l'arriéré pour un recouvrement forcé."
+                      "text": " de l'arriéré pour un "
+                    },
+                    {
+                      "type": "element",
+                      "name": "LienIntra",
+                      "attributes": {
+                        "LienID": "R56405",
+                        "type": "Définition de glossaire"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "recouvrement forcé"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": "."
                     }
                   ]
                 }
@@ -3568,6 +3752,37 @@
         },
         {
           "type": "element",
+          "name": "Reference",
+          "attributes": {
+            "type": "Texte de référence",
+            "URL": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006073189/LEGISCTA000006185969/#LEGISCTA000033713810",
+            "ID": "R79838"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Code de la sécurité sociale : articles L582-1 et L582-2"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Complement",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Conditions pour la mise en oeuvre de l’IFPA"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
           "name": "ServiceEnLigne",
           "attributes": {
             "ID": "R62156",
@@ -3734,6 +3949,76 @@
                     {
                       "type": "text",
                       "text": "Personne à qui l'on doit de l'argent ou la fourniture d'une prestation"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Definition",
+          "attributes": {
+            "ID": "R56405"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Recouvrement forcé"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Texte",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Récupération d'une dette par un commissaire de justice (anciennement huissier de justice et commissaire-priseur judiciaire) qui saisit les biens du débiteur"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Definition",
+          "attributes": {
+            "ID": "R45627"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Devoir de secours"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Texte",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Obligation entre époux prenant généralement la forme d'une aide financière versée par un époux à l'autre dans le besoin"
                     }
                   ]
                 }
@@ -4130,6 +4415,41 @@
           "type": "element",
           "name": "Definition",
           "attributes": {
+            "ID": "R71001"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Acte notarié"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Texte",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Acte juridique ou contrat rédigé par un notaire. Ce document est ensuite signé par le notaire ainsi que par toutes les parties. Dans le cas d'une vente d'un bien immobilier par exemple, l'acte est signé par le notaire, le vendeur et l'acquéreur."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Definition",
+          "attributes": {
             "ID": "R1056"
           },
           "children": [
@@ -4245,41 +4565,6 @@
                     {
                       "type": "text",
                       "text": "Bofip-Impôts n°BOI-REC-PART relatif à la mise en recouvrement et au paiement des impôts des particuliers"
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "element",
-          "name": "Definition",
-          "attributes": {
-            "ID": "R56405"
-          },
-          "children": [
-            {
-              "type": "element",
-              "name": "Titre",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Recouvrement forcé"
-                }
-              ]
-            },
-            {
-              "type": "element",
-              "name": "Texte",
-              "children": [
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Récupération d'une dette par un commissaire de justice (anciennement huissier de justice et commissaire-priseur judiciaire) qui saisit les biens du débiteur"
                     }
                   ]
                 }

@@ -2242,6 +2242,62 @@
                         },
                         {
                           "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Le montant de l’Apa dépend notamment de votre "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienInterne",
+                              "attributes": {
+                                "LienPublication": "R42045",
+                                "type": "Acronyme"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Gir"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": ", et du coût des prestations et des aides prévues dans votre plan d’aide. Selon vos ressources, vous pouvez avoir à payer une partie de ce coût, appelé "
+                            },
+                            {
+                              "type": "element",
+                              "name": "Expression",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "participation financière"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " ou "
+                            },
+                            {
+                              "type": "element",
+                              "name": "Expression",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "reste à charge"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": "."
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
                           "name": "SousChapitre",
                           "children": [
                             {
@@ -3559,7 +3615,7 @@
                                           "children": [
                                             {
                                               "type": "text",
-                                              "text": "Part du reste à charge par mois, selon le montant total des ressources par mois"
+                                              "text": "En 2026 : part du reste à charge par mois, selon le montant total des ressources par mois"
                                             }
                                           ]
                                         },
@@ -3728,7 +3784,35 @@
                                                   "children": [
                                                     {
                                                       "type": "text",
-                                                      "text": "Le reste à charge varie progressivement de 0 % à 90 % du montant du plan d'aide accepté"
+                                                      "text": "Le reste à charge varie progressivement de"
+                                                    },
+                                                    {
+                                                      "type": "element",
+                                                      "name": "Valeur",
+                                                      "children": [
+                                                        {
+                                                          "type": "text",
+                                                          "text": " 0 %"
+                                                        }
+                                                      ]
+                                                    },
+                                                    {
+                                                      "type": "text",
+                                                      "text": " à "
+                                                    },
+                                                    {
+                                                      "type": "element",
+                                                      "name": "Valeur",
+                                                      "children": [
+                                                        {
+                                                          "type": "text",
+                                                          "text": "90 %"
+                                                        }
+                                                      ]
+                                                    },
+                                                    {
+                                                      "type": "text",
+                                                      "text": " du montant du plan d'aide accepté"
                                                     }
                                                   ]
                                                 }
@@ -3779,7 +3863,21 @@
                                                   "children": [
                                                     {
                                                       "type": "text",
-                                                      "text": "Le reste à charge est égal à 90 % du montant du plan d'aide accepté"
+                                                      "text": "Le reste à charge est égal à "
+                                                    },
+                                                    {
+                                                      "type": "element",
+                                                      "name": "Valeur",
+                                                      "children": [
+                                                        {
+                                                          "type": "text",
+                                                          "text": "90 %"
+                                                        }
+                                                      ]
+                                                    },
+                                                    {
+                                                      "type": "text",
+                                                      "text": " du montant du plan d'aide accepté"
                                                     }
                                                   ]
                                                 }
@@ -4492,7 +4590,7 @@
                                           "children": [
                                             {
                                               "type": "text",
-                                              "text": "Part du reste à charge par mois, selon le montant total des ressources par mois"
+                                              "text": "En 2026 : part du reste à charge par mois, selon le montant total des ressources par mois"
                                             }
                                           ]
                                         },
@@ -4661,7 +4759,35 @@
                                                   "children": [
                                                     {
                                                       "type": "text",
-                                                      "text": "Le reste à charge varie progressivement de 0 % à 90 % du montant du plan d'aide accepté"
+                                                      "text": "Le reste à charge varie progressivement de"
+                                                    },
+                                                    {
+                                                      "type": "element",
+                                                      "name": "Valeur",
+                                                      "children": [
+                                                        {
+                                                          "type": "text",
+                                                          "text": " 0 %"
+                                                        }
+                                                      ]
+                                                    },
+                                                    {
+                                                      "type": "text",
+                                                      "text": " à "
+                                                    },
+                                                    {
+                                                      "type": "element",
+                                                      "name": "Valeur",
+                                                      "children": [
+                                                        {
+                                                          "type": "text",
+                                                          "text": "90 %"
+                                                        }
+                                                      ]
+                                                    },
+                                                    {
+                                                      "type": "text",
+                                                      "text": " du montant du plan d'aide accepté"
                                                     }
                                                   ]
                                                 }
@@ -4712,7 +4838,21 @@
                                                   "children": [
                                                     {
                                                       "type": "text",
-                                                      "text": "Le reste à charge est égal à 90 % du montant du plan d'aide accepté"
+                                                      "text": "Le reste à charge est égal à "
+                                                    },
+                                                    {
+                                                      "type": "element",
+                                                      "name": "Valeur",
+                                                      "children": [
+                                                        {
+                                                          "type": "text",
+                                                          "text": "90 %"
+                                                        }
+                                                      ]
+                                                    },
+                                                    {
+                                                      "type": "text",
+                                                      "text": " du montant du plan d'aide accepté"
                                                     }
                                                   ]
                                                 }

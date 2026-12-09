@@ -1445,7 +1445,7 @@
                     },
                     {
                       "type": "text",
-                      "text": " . Les renseignements sur la solvabilité d'une entreprise permettent de vérifier que l'on ne s'expose pas à un risque élevé d'impayé. En effet, une entreprise en difficulté financière peut avoir du mal à tenir ses délais de paiement et ainsi mettre en danger la trésorerie de l'entreprise en attente de paiement."
+                      "text": ". Les renseignements sur la solvabilité d'une entreprise permettent de vérifier que l'on ne s'expose pas à un risque élevé d'impayé. En effet, une entreprise en difficulté financière peut avoir du mal à tenir ses délais de paiement et ainsi mettre en danger la trésorerie de l'entreprise en attente de paiement."
                     }
                   ]
                 },
@@ -1455,7 +1455,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "Pour obtenir ces informations, l'entreprise doit connaître le "
+                      "text": "Pour obtenir des informations sur la solvabilité d’un client ou d’un partenaire commercial, l'entreprise doit connaître son "
                     },
                     {
                       "type": "element",
@@ -1474,7 +1474,7 @@
                     },
                     {
                       "type": "text",
-                      "text": " de son client ou partenaire commercial. Ces numéros sont présents sur les "
+                      "text": ". Ces numéros sont présents sur les "
                     },
                     {
                       "type": "element",
@@ -1493,17 +1493,25 @@
                     },
                     {
                       "type": "text",
-                      "text": " (par exemple, facture, CGV, devis) de l'entreprise cliente."
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
+                      "text": " (par exemple, facture, "
+                    },
+                    {
+                      "type": "element",
+                      "name": "LienInterne",
+                      "attributes": {
+                        "LienPublication": "R24378",
+                        "type": "Sigle"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "CGV"
+                        }
+                      ]
+                    },
                     {
                       "type": "text",
-                      "text": "Ils peuvent aussi être retrouvés gratuitement sur le site de l'"
+                      "text": ", devis) de l'entreprise cliente. Ils peuvent aussi être retrouvés gratuitement sur le site de l'"
                     },
                     {
                       "type": "element",
@@ -1517,7 +1525,63 @@
                     },
                     {
                       "type": "text",
-                      "text": ". Ce site donne également accès aux données financières des entreprises : date de clôture des comptes, montant du chiffre d'affaires, etc."
+                      "text": "."
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "L'"
+                    },
+                    {
+                      "type": "element",
+                      "name": "MiseEnEvidence",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Annuaire des entreprises"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": " centralise les informations administratives, juridiques et financières des entreprises françaises. Pour apprécier une situation financière, ce site donne également accès, lorsqu'ils sont disponibles et publics, à "
+                    },
+                    {
+                      "type": "element",
+                      "name": "MiseEnEvidence",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "plusieurs indicateurs issus des comptes annuels"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": " : chiffre d'affaires, marge brute, "
+                    },
+                    {
+                      "type": "element",
+                      "name": "LienIntra",
+                      "attributes": {
+                        "LienID": "R58868",
+                        "type": "Définition de glossaire"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "excédent brut d’exploitation (EBE)"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": " et résultat net."
                     }
                   ]
                 },
@@ -1562,6 +1626,125 @@
                   "children": [
                     {
                       "type": "text",
+                      "text": "Le site du "
+                    },
+                    {
+                      "type": "element",
+                      "name": "LienInterne",
+                      "attributes": {
+                        "LienPublication": "R31617",
+                        "type": "Acronyme"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Bodacc"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": " publie les annonces légales relatives à la vie des entreprises. Il permet notamment de rechercher les annonces concernant une société à partir de son nom ou de son numéro SIREN. On y trouve aussi les "
+                    },
+                    {
+                      "type": "element",
+                      "name": "MiseEnEvidence",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "annonces relatives aux procédures collectives"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": "(sauvegarde, redressement judiciaire, liquidation judiciaire), aux "
+                    },
+                    {
+                      "type": "element",
+                      "name": "MiseEnEvidence",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "procédures de conciliation"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": ", aux "
+                    },
+                    {
+                      "type": "element",
+                      "name": "MiseEnEvidence",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "ventes et cessions de fonds de commerce"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": ", aux créations, modifications et radiations d'entreprises, ainsi qu'aux "
+                    },
+                    {
+                      "type": "element",
+                      "name": "MiseEnEvidence",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "dépôts des comptes annuels"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": "."
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "ServiceEnLigne",
+                  "attributes": {
+                    "ID": "R20462",
+                    "URL": "http://www.bodacc.fr/",
+                    "audience": "Professionnels",
+                    "type": "Téléservice"
+                  },
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "Titre",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Consulter le Bulletin officiel des annonces civiles et commerciales (bodacc.fr)"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Source",
+                      "attributes": {
+                        "ID": "R30608"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Direction de l'information légale et administrative (Dila) - Premier ministre"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
                       "text": "Le site "
                     },
                     {
@@ -1576,7 +1759,7 @@
                     },
                     {
                       "type": "text",
-                      "text": " met à disposition les comptes déposés ainsi que des études plus ou moins détaillées de la situation financière. L'accès à ces informations est généralement payant :"
+                      "text": " met à disposition les comptes déposés par l’entreprise et des études plus ou moins détaillées de la situation financière de l’entreprise. L'accès à ces informations est généralement payant ."
                     }
                   ]
                 },
@@ -1687,6 +1870,51 @@
                         {
                           "type": "text",
                           "text": "Conseil national des greffiers des tribunaux de commerce"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "France Num propose un article sur les éléments à vérifier pour s’assurer de la solvabilité d’une entreprise."
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "PourEnSavoirPlus",
+                  "attributes": {
+                    "type": "Information pratique",
+                    "ID": "R80006",
+                    "URL": "https://www.francenum.gouv.fr/guides-et-conseils/developpement-commercial/veille-et-etudes-de-marche/comment-verifier-la#signaux",
+                    "audience": "Professionnels"
+                  },
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "Titre",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Comment vérifier la solvabilité d’une entreprise française ?"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Source",
+                      "attributes": {
+                        "ID": "R62099"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "France Num"
                         }
                       ]
                     }
@@ -2300,6 +2528,41 @@
         },
         {
           "type": "element",
+          "name": "PourEnSavoirPlus",
+          "attributes": {
+            "type": "Information pratique",
+            "ID": "R80006",
+            "URL": "https://www.francenum.gouv.fr/guides-et-conseils/developpement-commercial/veille-et-etudes-de-marche/comment-verifier-la#signaux",
+            "audience": "Professionnels"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Comment vérifier la solvabilité d’une entreprise française ?"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Source",
+              "attributes": {
+                "ID": "R62099"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "text": "France Num"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
           "name": "Definition",
           "attributes": {
             "ID": "R15912"
@@ -2571,6 +2834,113 @@
                     {
                       "type": "text",
                       "text": "Clause qui permet de faire correspondre la date du transfert de propriété avec le paiement intégral du prix. Cela signifie que le vendeur demeure propriétaire du bien tant que l’acquéreur n’a pas versé l’intégralité du prix attendu."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Definition",
+          "attributes": {
+            "ID": "R58868"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Excédent brut d'exploitation (EBE)"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Texte",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Indicateur de la santé financière d'une entreprise. Il indique le niveau de richesse dégagé par l'entreprise grâce à son exploitation courante. Le calcul de l’EBE exclut les dépenses exceptionnelles, celles d'investissement ou d'amortissement."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Abreviation",
+          "attributes": {
+            "ID": "R24378",
+            "type": "Sigle"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "CGV"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Texte",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Conditions générales de vente"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Abreviation",
+          "attributes": {
+            "ID": "R31617",
+            "type": "Acronyme"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Bodacc"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Texte",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Bulletin officiel des annonces civiles et commerciales"
                     }
                   ]
                 }

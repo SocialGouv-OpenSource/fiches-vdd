@@ -940,7 +940,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Aide sociale à l'enfance (ASE)"
+                          "text": "Services départementaux (ASE ou CRIP)"
                         }
                       ]
                     }
@@ -952,7 +952,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "Les services du département (l’aide sociale à l'enfance - ASE - ou la cellule de recueil des informations préoccupantes - Crip) peuvent également être saisis."
+                      "text": "Les services du département (l’aide sociale à l'enfance - ASE- ou la cellule de recueil des informations préoccupantes - Crip) peuvent également être saisis."
                     }
                   ]
                 },
