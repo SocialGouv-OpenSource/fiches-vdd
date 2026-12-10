@@ -2,7 +2,7 @@
   "name": "@socialgouv/fiches-vdd",
   "description": "Fiches vos droits et démarches au format JSON",
   "version": "2.1937.0",
-  "repository": "https://github.com/SocialGouv/fiches-vdd.git",
+  "repository": "https://github.com/SocialGouv-OpenSource/fiches-vdd.git",
   "main": "index.js",
   "license": "MIT",
   "scripts": {

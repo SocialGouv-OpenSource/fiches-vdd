@@ -10,32 +10,23 @@ jobs:
   fetch:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
 
       - name: Set up Node.js
-        uses: actions/setup-node@v3
+        uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6.5.0
         with:
           node-version: "14"
           cache: yarn
 
       - name: Installing
-        run: yarn --frozen-lockfile --perfer-offline --link-duplicates
+        run: yarn --frozen-lockfile --prefer-offline --link-duplicates
 
       - name: Fetch data
         run: |
           yarn fetch
 
-      - name: Get metadata
-        id: metadata
-        shell: bash
-        run: |
-          echo "::set-output name=data_status::$(git status -s ./data)"
-          echo "::set-output name=now::$(date +"%Y%m%d_%H%M")"
-
-      - name: Print metadata
-        run: |
-          echo "Data status ${{ steps.metadata.outputs.now }}"
-          echo "${{ steps.metadata.outputs.data_status }}"
+      - name: Print data status
+        run: git status --short -- data
 
       - name: Check JSON
         run: |

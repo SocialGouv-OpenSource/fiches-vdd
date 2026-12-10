@@ -9,4 +9,7 @@ plugins:
         - CHANGELOG.md
         - package.json
       message: "chore(release): version ${nextRelease.version}\n\n${nextRelease.notes}"
-  - "@semantic-release/github"
+  - - "@semantic-release/github"
+    - successComment: false
+      failComment: false
+      releasedLabels: false
