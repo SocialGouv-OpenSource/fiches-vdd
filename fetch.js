@@ -78,5 +78,8 @@ if (require.main === module) {
       fs.writeFileSync("./data/index.json", JSON.stringify(index, null, 2));
       console.log(`Summary dumped to data/index.json`);
     })
-    .catch(console.log);
+    .catch((error) => {
+      console.error(error);
+      process.exit(1);
+    });
 }

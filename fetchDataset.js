@@ -7,9 +7,14 @@ const fetchDataset = async (name, url, entryCallback) => {
     `Downloading "${name}" fiches from ${url}`
   ).start();
 
-  const dataStream = await fetch(url, { responsename: "stream" }).then(
-    (r) => r.body
-  );
+  const response = await fetch(url);
+  if (!response.ok) {
+    downloadSpinner.fail(`Download of "${name}" files failed`);
+    throw new Error(
+      `Dataset "${name}" download failed: HTTP ${response.status} ${response.statusText} from ${url}`
+    );
+  }
+  const dataStream = response.body;
 
   let count = 0;
 
@@ -26,10 +31,10 @@ const fetchDataset = async (name, url, entryCallback) => {
     .on("finish", () => {
       downloadSpinner.succeed(`Download of ${count} files "${name}" succeeded`);
     })
-    .on("error", (e) => {
-      downloadSpinner.warn(`Download of "${name}" files failed`);
-      console.log("e", e);
-      throw e;
+    // A non-zip body (e.g. an HTML maintenance page served with HTTP 200) makes
+    // unzipper emit an error; promise() rejects with it.
+    .on("error", () => {
+      downloadSpinner.fail(`Download of "${name}" files failed (not a valid zip archive)`);
     })
     .promise();
 };
