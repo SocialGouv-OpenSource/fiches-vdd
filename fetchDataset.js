@@ -18,6 +18,8 @@ const fetchDataset = async (name, url, entryCallback) => {
 
   let count = 0;
 
+  // A non-zip body (e.g. an HTML maintenance page served with HTTP 200) makes
+  // unzipper emit an error; promise() rejects with it.
   return dataStream
     .pipe(unzip.Parse())
     .on("entry", function (entry) {
@@ -31,10 +33,10 @@ const fetchDataset = async (name, url, entryCallback) => {
     .on("finish", () => {
       downloadSpinner.succeed(`Download of ${count} files "${name}" succeeded`);
     })
-    // A non-zip body (e.g. an HTML maintenance page served with HTTP 200) makes
-    // unzipper emit an error; promise() rejects with it.
     .on("error", () => {
-      downloadSpinner.fail(`Download of "${name}" files failed (not a valid zip archive)`);
+      downloadSpinner.fail(
+        `Download of "${name}" files failed (not a valid zip archive)`
+      );
     })
     .promise();
 };
