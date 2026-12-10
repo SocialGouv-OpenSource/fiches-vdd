@@ -79,7 +79,7 @@
           "children": [
             {
               "type": "text",
-              "text": "modified 2026-08-17"
+              "text": "modified 2026-12-09"
             }
           ]
         },
@@ -456,7 +456,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Vous êtes célibataire ou divorcé"
+                          "text": "Vous êtes célibataire, divorcé, veuf ou en concubinage"
                         }
                       ]
                     }
@@ -472,7 +472,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Vous êtes célibataire ou divorcé"
+                          "text": "Vous êtes célibataire, divorcé, veuf ou en concubinage"
                         }
                       ]
                     }

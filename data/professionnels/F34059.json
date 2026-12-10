@@ -3474,7 +3474,7 @@
                           "type": "element",
                           "name": "LienExterne",
                           "attributes": {
-                            "URL": "https://www.net-entreprises.fr/declaration/tableau-de-bord-dsn/",
+                            "URL": "https://www.net-entreprises.fr/media/documentation/DSN-le-tableau-de-bord.pdf",
                             "format": "application/pdf",
                             "poids": "1.4 MB"
                           },
@@ -6697,7 +6697,7 @@
           "attributes": {
             "type": "Information pratique",
             "ID": "R49033",
-            "URL": "https://www.net-entreprises.fr/declaration/tableau-de-bord-dsn/",
+            "URL": "https://www.net-entreprises.fr/media/documentation/DSN-le-tableau-de-bord.pdf",
             "audience": "Professionnels",
             "format": "application/pdf",
             "poids": "1.4 MB"

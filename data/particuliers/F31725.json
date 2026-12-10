@@ -2286,7 +2286,17 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "Les montants des revenus que vous avez obtenus via des plateformes sur internet (Blablacar, Leboncoin...) sont transmis à l'administration fiscale. La plateforme en est dispensée si vous avez réalisé moins de "
+                      "text": "Les montants des revenus que vous avez obtenus via des plateformes sur internet (Blablacar, Leboncoin...) sont transmis à l'administration fiscale. La plateforme en est dispensée si vous avez réalisé "
+                    },
+                    {
+                      "type": "element",
+                      "name": "MiseEnEvidence",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "moins de"
+                        }
+                      ]
                     },
                     {
                       "type": "element",
@@ -2300,7 +2310,21 @@
                     },
                     {
                       "type": "text",
-                      "text": " de recettes ou moins de 30 transactions dans l'année."
+                      "text": " de recettes ou "
+                    },
+                    {
+                      "type": "element",
+                      "name": "MiseEnEvidence",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "moins de 30 transactions"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": " dans l'année."
                     }
                   ]
                 }

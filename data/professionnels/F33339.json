@@ -3477,6 +3477,49 @@
                     },
                     {
                       "type": "element",
+                      "name": "ANoter",
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "Titre",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "À noter"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Pour être accompagné pour l'ajout d'une nouvelle activité à votre entreprise, vous pouvez utiliser le "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienExterne",
+                              "attributes": {
+                                "URL": "https://conseillers-entreprises.service-public.gouv.fr/aide-entreprise/accueil/demande/strategie?mtm_campaign=entreprendre&mtm_kwd=F23386-contenu-fiche"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Service Public Conseillers entreprises"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": ". Il permet d'être rappelé directement par les conseillers en mesure de vous aider, près de chez vous (CCI, CMA, Urssaf, DGFip, Banque de France)."
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
                       "name": "Lien",
                       "children": [
                         {

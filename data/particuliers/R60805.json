@@ -19,7 +19,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Trouver sa convention collective"
+              "text": "Trouver sa convention collective et son accord d'entreprise s'il existe"
             }
           ]
         },
@@ -49,7 +49,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Trouver sa convention collective - Outil de recherche"
+              "text": "Trouver sa convention collective et son accord d'entreprise s'il existe - Outil de recherche"
             }
           ]
         },
@@ -79,7 +79,7 @@
           "children": [
             {
               "type": "text",
-              "text": "modified 2026-11-20"
+              "text": "modified 2026-12-09"
             }
           ]
         },
@@ -224,7 +224,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Trouver sa convention collective"
+                  "text": "Trouver sa convention collective et son accord d'entreprise s'il existe"
                 }
               ]
             }

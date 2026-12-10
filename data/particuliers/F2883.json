@@ -79,7 +79,7 @@
           "children": [
             {
               "type": "text",
-              "text": "modified 2026-07-08"
+              "text": "modified 2026-12-09"
             }
           ]
         },
@@ -572,7 +572,7 @@
                     },
                     {
                       "type": "text",
-                      "text": ", travail temporaire (intérim), contrat d'apprentissage. Nous faisons un point sur la réglementation."
+                      "text": ", travail temporaire (intérim), contrat d'apprentissage. Nous faisons un point sur la réglementation qui diffère selon le type de contrat."
                     }
                   ]
                 }
@@ -1403,7 +1403,7 @@
                                   "children": [
                                     {
                                       "type": "text",
-                                      "text": "Trouver sa convention collective"
+                                      "text": "Trouver sa convention collective et son accord d'entreprise s'il existe"
                                     }
                                   ]
                                 },
@@ -1933,7 +1933,7 @@
                                     },
                                     {
                                       "type": "text",
-                                      "text": " a réaliser :"
+                                      "text": " à réaliser :"
                                     }
                                   ]
                                 },
@@ -2294,7 +2294,7 @@
                                   "children": [
                                     {
                                       "type": "text",
-                                      "text": "Trouver sa convention collective"
+                                      "text": "Trouver sa convention collective et son accord d'entreprise s'il existe"
                                     }
                                   ]
                                 },
@@ -2405,7 +2405,21 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Le salarié démissionnaire pour suivi de conjoint peut percevoir l’"
+                                  "text": "Le salarié démissionnaire pour "
+                                },
+                                {
+                                  "type": "element",
+                                  "name": "Expression",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "suivi de conjoint"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "text": " peut percevoir l’"
                                 },
                                 {
                                   "type": "element",
@@ -3305,7 +3319,7 @@
                                     },
                                     {
                                       "type": "text",
-                                      "text": " ou le "
+                                      "text": " ou du "
                                     },
                                     {
                                       "type": "element",
@@ -3632,21 +3646,7 @@
                             },
                             {
                               "type": "text",
-                              "text": " à l'employeur de la démission, c'est-à-dire le moment où il en a connaissance. Il dépend du "
-                            },
-                            {
-                              "type": "element",
-                              "name": "MiseEnEvidence",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "moyen utilisé"
-                                }
-                              ]
-                            },
-                            {
-                              "type": "text",
-                              "text": " pour démissionner."
+                              "text": " à l'employeur de la démission, c'est-à-dire le moment où il en a connaissance."
                             }
                           ]
                         },
@@ -3731,7 +3731,7 @@
                                           "children": [
                                             {
                                               "type": "text",
-                                              "text": "re"
+                                              "text": "ère"
                                             }
                                           ]
                                         },
@@ -3793,7 +3793,7 @@
                                           "children": [
                                             {
                                               "type": "text",
-                                              "text": "6 juillet 2026"
+                                              "text": "8 décembre 2026"
                                             }
                                           ]
                                         },
@@ -3807,7 +3807,7 @@
                                           "children": [
                                             {
                                               "type": "text",
-                                              "text": "8 juillet"
+                                              "text": "8 décembre"
                                             }
                                           ]
                                         },
@@ -3821,7 +3821,7 @@
                                           "children": [
                                             {
                                               "type": "text",
-                                              "text": "10 juillet"
+                                              "text": "10 décembre"
                                             }
                                           ]
                                         },
@@ -3859,7 +3859,7 @@
                                           "children": [
                                             {
                                               "type": "text",
-                                              "text": "8 juillet"
+                                              "text": "8 décembre"
                                             }
                                           ]
                                         },
@@ -3873,7 +3873,7 @@
                                           "children": [
                                             {
                                               "type": "text",
-                                              "text": "8 juillet au 7 août 2026 inclus"
+                                              "text": "8 décembre 2026 au 7 janvier 2027 inclus"
                                             }
                                           ]
                                         },
@@ -4005,7 +4005,7 @@
                                           "children": [
                                             {
                                               "type": "text",
-                                              "text": "7 juillet 2026"
+                                              "text": "8 décembre 2026"
                                             }
                                           ]
                                         },
@@ -4019,7 +4019,7 @@
                                           "children": [
                                             {
                                               "type": "text",
-                                              "text": "7 juillet"
+                                              "text": "8 décembre 2026"
                                             }
                                           ]
                                         },
@@ -4033,7 +4033,7 @@
                                           "children": [
                                             {
                                               "type": "text",
-                                              "text": "6 août 2026"
+                                              "text": "7 janvier 2027"
                                             }
                                           ]
                                         },
@@ -4253,7 +4253,7 @@
                                     },
                                     {
                                       "type": "text",
-                                      "text": " septembre 2026"
+                                      "text": " février 2027"
                                     }
                                   ]
                                 },
@@ -4281,7 +4281,7 @@
                                   "children": [
                                     {
                                       "type": "text",
-                                      "text": "15 juillet 2025"
+                                      "text": "15 décembre 2026"
                                     }
                                   ]
                                 },
@@ -4303,7 +4303,7 @@
                                   "children": [
                                     {
                                       "type": "text",
-                                      "text": "1 août 2026"
+                                      "text": "1 janvier 2027"
                                     }
                                   ]
                                 },
@@ -4317,7 +4317,51 @@
                         },
                         {
                           "type": "element",
-                          "name": "ASavoir",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Certaines "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienIntra",
+                              "attributes": {
+                                "LienID": "R59273",
+                                "type": "Définition de glossaire"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "conventions collectives"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " peuvent prévoir un point de départ du préavis différent."
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Un simulateur permet de rechercher la convention collective avec le nom de l'entreprise ou son numéro Siret :"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "ServiceEnLigne",
+                          "attributes": {
+                            "ID": "R60805",
+                            "URL": "https://code.travail.gouv.fr/outils/convention-collective?src_url=https://service-public.gouv.fr/particuliers/vosdroits/F78",
+                            "audience": "Particuliers",
+                            "type": "Outil de recherche"
+                          },
                           "children": [
                             {
                               "type": "element",
@@ -4325,80 +4369,20 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "À savoir"
+                                  "text": "Trouver sa convention collective et son accord d'entreprise s'il existe"
                                 }
                               ]
                             },
                             {
                               "type": "element",
-                              "name": "Paragraphe",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "Certaines "
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "LienIntra",
-                                  "attributes": {
-                                    "LienID": "R59273",
-                                    "type": "Définition de glossaire"
-                                  },
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "conventions collectives"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "text": " peuvent prévoir un point de départ du préavis différent."
-                                }
-                              ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "Paragraphe",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "Un simulateur permet de rechercher la convention collective avec le nom de l'entreprise ou son numéro Siret :"
-                                }
-                              ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "ServiceEnLigne",
+                              "name": "Source",
                               "attributes": {
-                                "ID": "R60805",
-                                "URL": "https://code.travail.gouv.fr/outils/convention-collective?src_url=https://service-public.gouv.fr/particuliers/vosdroits/F78",
-                                "audience": "Particuliers",
-                                "type": "Outil de recherche"
+                                "ID": "R30661"
                               },
                               "children": [
                                 {
-                                  "type": "element",
-                                  "name": "Titre",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "Trouver sa convention collective"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "Source",
-                                  "attributes": {
-                                    "ID": "R30661"
-                                  },
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "Ministère chargé du travail"
-                                    }
-                                  ]
+                                  "type": "text",
+                                  "text": "Ministère chargé du travail"
                                 }
                               ]
                             }
@@ -4764,7 +4748,7 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "24 août 2026"
+                                          "text": "22 décembre 2026"
                                         }
                                       ]
                                     },
@@ -4778,7 +4762,7 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "6 août"
+                                          "text": "8 décembre"
                                         }
                                       ]
                                     },
@@ -4810,7 +4794,7 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "9 août"
+                                          "text": "9 décembre"
                                         }
                                       ]
                                     },
@@ -4824,7 +4808,7 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "25 août"
+                                          "text": "23 décembre 2026"
                                         }
                                       ]
                                     },
@@ -4838,7 +4822,7 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "24 septembre 2026"
+                                          "text": "22 janvier 2027"
                                         }
                                       ]
                                     },
@@ -5086,7 +5070,7 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "6 juillet 2026"
+                                          "text": "8 décembre 2026"
                                         }
                                       ]
                                     },
@@ -5100,13 +5084,13 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "6 juillet"
+                                          "text": "8 décembre 2026 "
                                         }
                                       ]
                                     },
                                     {
                                       "type": "text",
-                                      "text": " au "
+                                      "text": "au "
                                     },
                                     {
                                       "type": "element",
@@ -5114,7 +5098,7 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "5 août 2026"
+                                          "text": "7 janvier 2027"
                                         }
                                       ]
                                     },
@@ -5128,7 +5112,7 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "21 Juillet"
+                                          "text": "21 décembre"
                                         }
                                       ]
                                     },
@@ -5142,7 +5126,7 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "13 août 2026"
+                                          "text": "15 février 2027"
                                         }
                                       ]
                                     },
@@ -5156,13 +5140,13 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "14 août"
+                                          "text": "14 février "
                                         }
                                       ]
                                     },
                                     {
                                       "type": "text",
-                                      "text": " au "
+                                      "text": "au "
                                     },
                                     {
                                       "type": "element",
@@ -5170,7 +5154,7 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "31 août 2026"
+                                          "text": "04 mars 2027"
                                         }
                                       ]
                                     },
@@ -5258,7 +5242,7 @@
                                   "children": [
                                     {
                                       "type": "text",
-                                      "text": "Trouver sa convention collective"
+                                      "text": "Trouver sa convention collective et son accord d'entreprise s'il existe"
                                     }
                                   ]
                                 },
@@ -7113,7 +7097,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Trouver sa convention collective"
+                  "text": "Trouver sa convention collective et son accord d'entreprise s'il existe"
                 }
               ]
             },

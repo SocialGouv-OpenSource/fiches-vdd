@@ -507,7 +507,7 @@
                         },
                         {
                           "type": "text",
-                          "text": " (appel gratuit et anonyme)"
+                          "text": " (appel gratuit et anonyme)."
                         }
                       ]
                     },
@@ -517,7 +517,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Ouvert de 8h à 2h, 7 jours/7"
+                          "text": "Ouvert de 8h à 23 h, 7 jours/7."
                         }
                       ]
                     },
@@ -593,24 +593,37 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Accès à "
+                          "text": "Accès à la rubrique "
                         },
                         {
                           "type": "element",
                           "name": "LienExterne",
                           "attributes": {
-                            "URL": "http://www.drogues-info-service.fr/?-Vos-questions-nos-reponses-"
-                          },
+                            "URL": "https://www.drogues-info-service.fr/questions/nouvelle"
+                          }
+                        },
+                        {
+                          "type": "element",
+                          "name": "Expression",
                           "children": [
                             {
-                              "type": "text",
-                              "text": "la rubrique Vos questions / Nos réponses"
+                              "type": "element",
+                              "name": "LienExterne",
+                              "attributes": {
+                                "URL": "https://www.drogues-info-service.fr/questions/nouvelle"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Vos questions / Nos réponses"
+                                }
+                              ]
                             }
                           ]
                         },
                         {
                           "type": "text",
-                          "text": " pour poser des questions aux professionnels du service"
+                          "text": " pour poser des questions aux professionnels du service."
                         }
                       ]
                     }
@@ -642,65 +655,24 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Ouvert :"
+                          "text": "Ouvert 7j/7, de 12h à 19h."
                         }
                       ]
                     },
                     {
                       "type": "element",
-                      "name": "Liste",
-                      "attributes": {
-                        "type": "puce"
-                      },
+                      "name": "Paragraphe",
                       "children": [
                         {
                           "type": "element",
-                          "name": "Item",
+                          "name": "LienExterne",
+                          "attributes": {
+                            "URL": "https://www.drogues-info-service.fr/Drogues/Chat"
+                          },
                           "children": [
                             {
-                              "type": "element",
-                              "name": "Paragraphe",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "De 14h à minuit du lundi au vendredi"
-                                }
-                              ]
-                            }
-                          ]
-                        },
-                        {
-                          "type": "element",
-                          "name": "Item",
-                          "children": [
-                            {
-                              "type": "element",
-                              "name": "Paragraphe",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "Et de 14h à 20h le samedi et le dimanche."
-                                }
-                              ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "Paragraphe",
-                              "children": [
-                                {
-                                  "type": "element",
-                                  "name": "LienExterne",
-                                  "attributes": {
-                                    "URL": "https://www.drogues-info-service.fr/Drogues/Chat"
-                                  },
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "https://www.drogues-info-service.fr/Drogues/Chat"
-                                    }
-                                  ]
-                                }
-                              ]
+                              "type": "text",
+                              "text": "https://www.drogues-info-service.fr/Drogues/Chat"
                             }
                           ]
                         }
@@ -824,7 +796,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Ouvert 7 jours/7, de 8h à 2h."
+                          "text": "Ouvert 7 jours/7, de 8h à 23 h."
                         }
                       ]
                     }
@@ -879,48 +851,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Ce service de chat individuel (en direct avec un écoutant) est ouvert :"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "Liste",
-                      "attributes": {
-                        "type": "puce"
-                      },
-                      "children": [
-                        {
-                          "type": "element",
-                          "name": "Item",
-                          "children": [
-                            {
-                              "type": "element",
-                              "name": "Paragraphe",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "Du lundi au vendredi de 14 h à minuit"
-                                }
-                              ]
-                            }
-                          ]
-                        },
-                        {
-                          "type": "element",
-                          "name": "Item",
-                          "children": [
-                            {
-                              "type": "element",
-                              "name": "Paragraphe",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "Le samedi et dimanche de 14 h à 20 h."
-                                }
-                              ]
-                            }
-                          ]
+                          "text": "Ce service de chat individuel (en direct avec un écoutant) est ouvert de 12 h à 19 h."
                         }
                       ]
                     },

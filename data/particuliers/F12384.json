@@ -10,7 +10,7 @@
         "ID": "F12384",
         "type": "Fiche Question-réponse conditionnée",
         "xsi:noNamespaceSchemaLocation": "../Schemas/3.4/Publication.xsd",
-        "dateDerniereModificationImportante": "2026-06-01T00:00:00",
+        "dateDerniereModificationImportante": "2026-12-09T00:00:00",
         "spUrl": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12384"
       },
       "children": [
@@ -50,7 +50,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Selon votre situation ou en fonction de votre âge, vous pouvez bénéficier d'exonérations de cotisations sociales ou d'une déduction forfaitaire."
+              "text": "Selon sa situation ou en fonction de son âge, un particulier employeur peut bénéficier d'exonérations de cotisations sociales ou d'une déduction forfaitaire."
             }
           ]
         },
@@ -80,7 +80,7 @@
           "children": [
             {
               "type": "text",
-              "text": "modified 2026-06-01"
+              "text": "modified 2026-12-09"
             }
           ]
         },
@@ -432,7 +432,7 @@
                     },
                     {
                       "type": "text",
-                      "text": ", selon votre situation ou votre âge, vous pouvez bénéficier de certaines exonérations partielles de charges sociales ou d'une déduction forfaitaire si vous employez une personne à votre domicile."
+                      "text": ", selon votre situation ou votre âge, vous pouvez bénéficier de certaines exonérations partielles de charges sociales ou d'une déduction forfaitaire si vous employez une personne à votre domicile. Nous faisons un point sur la réglementation."
                     }
                   ]
                 }
@@ -554,7 +554,7 @@
                                   "children": [
                                     {
                                       "type": "text",
-                                      "text": "248,42 €"
+                                      "text": "258,57 €"
                                     }
                                   ]
                                 },
@@ -584,7 +584,7 @@
                                   "children": [
                                     {
                                       "type": "text",
-                                      "text": "225,88 €"
+                                      "text": "235,08 €"
                                     }
                                   ]
                                 },
@@ -1030,7 +1030,7 @@
                                   "children": [
                                     {
                                       "type": "text",
-                                      "text": "248,42 €"
+                                      "text": "258,57 €"
                                     }
                                   ]
                                 },
@@ -1060,7 +1060,7 @@
                                   "children": [
                                     {
                                       "type": "text",
-                                      "text": "225,88 €"
+                                      "text": "235,08 €"
                                     }
                                   ]
                                 },

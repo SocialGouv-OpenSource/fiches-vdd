@@ -4571,7 +4571,7 @@
                       "type": "element",
                       "name": "LienExterne",
                       "attributes": {
-                        "URL": "https://www.net-entreprises.fr/declaration/tableau-de-bord-dsn/",
+                        "URL": "https://www.net-entreprises.fr/media/documentation/DSN-le-tableau-de-bord.pdf",
                         "format": "application/pdf",
                         "poids": "1.4 MB"
                       },

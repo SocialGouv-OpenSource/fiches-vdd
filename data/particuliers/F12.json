@@ -797,7 +797,7 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Vous avez eu recours à un emploi à domicile en 2023"
+                              "text": "Vous avez eu recours à un emploi à domicile en 2025"
                             }
                           ]
                         }
@@ -855,7 +855,7 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Vous avez recours à un emploi à domicile en 2024"
+                              "text": "Vous avez recours à un emploi à domicile en 2026"
                             }
                           ]
                         }
@@ -2944,7 +2944,17 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "Les aides reçues pour financer l'emploi du salarié à domicile doivent être déduites des dépenses. Par exemple, "
+                                          "text": "Les aides reçues pour financer l'emploi du salarié à domicile doivent être déduites des dépenses."
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "element",
+                                      "name": "Paragraphe",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "text": "Par exemple, "
                                         },
                                         {
                                           "type": "element",
@@ -3441,7 +3451,17 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "Les aides reçues pour financer l'emploi du salarié à domicile doivent être déduites des dépenses. Par exemple, "
+                                          "text": "Les aides reçues pour financer l'emploi du salarié à domicile doivent être déduites des dépenses."
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "element",
+                                      "name": "Paragraphe",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "text": "Par exemple, "
                                         },
                                         {
                                           "type": "element",
@@ -3858,7 +3878,17 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "Les aides reçues pour financer l'emploi du salarié à domicile doivent être déduites des dépenses. Par exemple, "
+                                          "text": "Les aides reçues pour financer l'emploi du salarié à domicile doivent être déduites des dépenses."
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "element",
+                                      "name": "Paragraphe",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "text": "Par exemple, "
                                         },
                                         {
                                           "type": "element",
@@ -8273,7 +8303,17 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "Les aides reçues pour financer l'emploi du salarié à domicile doivent être déduites des dépenses. Par exemple, "
+                                          "text": "Les aides reçues pour financer l'emploi du salarié à domicile doivent être déduites des dépenses."
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "element",
+                                      "name": "Paragraphe",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "text": "Par exemple, "
                                         },
                                         {
                                           "type": "element",
@@ -8770,7 +8810,17 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "Les aides reçues pour financer l'emploi du salarié à domicile doivent être déduites des dépenses. Par exemple, "
+                                          "text": "Les aides reçues pour financer l'emploi du salarié à domicile doivent être déduites des dépenses."
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "element",
+                                      "name": "Paragraphe",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "text": "Par exemple, "
                                         },
                                         {
                                           "type": "element",
@@ -9187,7 +9237,17 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "Les aides reçues pour financer l'emploi du salarié à domicile doivent être déduites des dépenses. Par exemple, "
+                                          "text": "Les aides reçues pour financer l'emploi du salarié à domicile doivent être déduites des dépenses."
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "element",
+                                      "name": "Paragraphe",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "text": "Par exemple, "
                                         },
                                         {
                                           "type": "element",

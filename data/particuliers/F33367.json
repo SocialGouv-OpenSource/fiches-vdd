@@ -6633,7 +6633,7 @@
           "name": "ServiceEnLigne",
           "attributes": {
             "ID": "R54517",
-            "URL": "",
+            "URL": "https://www.service-public.gouv.fr/simulateur/calcul/NominationTuteurOuCurateur",
             "audience": "Particuliers",
             "type": "Modèle de document"
           },
@@ -6644,7 +6644,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Modèle d'acceptation des membres de la famille acceptant l'habilitation ou la nomination du tuteur ou curateur"
+                  "text": "Modèle d'acceptation des membres de la famille acceptant l'habilitation familiale ou la nomination du tuteur ou curateur"
                 }
               ]
             },

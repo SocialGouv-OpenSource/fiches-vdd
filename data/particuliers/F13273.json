@@ -1380,7 +1380,7 @@
                         },
                         {
                           "type": "text",
-                          "text": " (de votre médecin traitant) doit établir votre "
+                          "text": " (de votre médecin traitant) doit établir "
                         },
                         {
                           "type": "element",
@@ -1388,7 +1388,7 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "non contre-indication"
+                              "text": "l’absence de contre-indication"
                             }
                           ]
                         },
@@ -1418,7 +1418,7 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Si votre mission se déroule en Outre-Mer ou à l’étranger, vous devez être à jour de vos vaccins."
+                              "text": "Si votre mission se déroule en Outre-Mer, vous devez être à jour de vos vaccins."
                             }
                           ]
                         }

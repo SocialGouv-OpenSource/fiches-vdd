@@ -10,6 +10,7 @@
         "ID": "F21131",
         "type": "Fiche d'information conditionnée",
         "xsi:noNamespaceSchemaLocation": "../Schemas/3.4/Publication.xsd",
+        "dateDerniereModificationImportante": "2026-12-09T00:00:00",
         "spUrl": "https://www.service-public.gouv.fr/particuliers/vosdroits/F21131"
       },
       "children": [
@@ -79,7 +80,7 @@
           "children": [
             {
               "type": "text",
-              "text": "modified 2026-07-21"
+              "text": "modified 2026-12-09"
             }
           ]
         },

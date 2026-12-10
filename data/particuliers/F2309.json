@@ -477,7 +477,7 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Papier (carnet de chèques)"
+                              "text": "Papier (Chèque‑Vacances Classic)"
                             }
                           ]
                         }
@@ -493,7 +493,7 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Dématérialisé (chèques-vacances connect ou e-chèques-vacances)."
+                              "text": "Dématérialisé (Chèque‑Vacances Connect)"
                             }
                           ]
                         }
@@ -1017,7 +1017,7 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Demande d'échange de chèques-vacances ou de mise en recherche de titres perdus ou volés"
+                                  "text": "Demande d'échange de chèques-vacances ou de mise en recherche en cas de perte ou vol"
                                 }
                               ]
                             },
@@ -1130,7 +1130,7 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Demande d'échange de chèques-vacances ou de mise en recherche de titres perdus ou volés"
+                                  "text": "Demande d'échange de chèques-vacances ou de mise en recherche en cas de perte ou vol"
                                 }
                               ]
                             },
@@ -1923,7 +1923,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Demande d'échange de chèques-vacances ou de mise en recherche de titres perdus ou volés"
+                          "text": "Demande d'échange de chèques-vacances ou de mise en recherche en cas de perte ou vol"
                         }
                       ]
                     },
@@ -2332,19 +2332,19 @@
                         },
                         {
                           "type": "text",
-                          "text": ", en "
+                          "text": ", dans les "
                         },
                         {
                           "type": "element",
                           "name": "LienIntra",
                           "attributes": {
-                            "LienID": "R50364",
+                            "LienID": "R41207",
                             "type": "Définition de glossaire"
                           },
                           "children": [
                             {
                               "type": "text",
-                              "text": "outre-mer"
+                              "text": "départements et régions d’outre-mer (Drom)"
                             }
                           ]
                         },
@@ -2378,7 +2378,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Les chèques-vacances dématérialisés sont acceptés par les sites de réservation en ligne conventionnés par l'ANCV."
+                          "text": "Ils sont acceptés par les sites de réservation en ligne conventionnés par l'ANCV."
                         }
                       ]
                     },
@@ -2388,7 +2388,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Les chèques dématérialisés peuvent être utilisés pour faire des achats à distance, 24h/24, mais aussi sur place."
+                          "text": "Les chèques-vacances dématérialisés peuvent être utilisés pour faire des achats à distance, 24h/24, mais aussi sur place."
                         }
                       ]
                     },
@@ -2408,7 +2408,7 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Utiliser vos e-chèques-vacances sur l'application Chèque-vacances connect"
+                              "text": "Utiliser vos chèques-vacances dématérialisés sur l'application Chèque-vacances connect"
                             }
                           ]
                         },
@@ -2447,7 +2447,7 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "L'utilisation frauduleuse des chèques-vacances notamment par des personnes autres que les bénéficiaires, ou pour d'autres dépenses que celles autorisées, peut être sanctionné d'une amende d'au maximum "
+                              "text": "L'utilisation frauduleuse des chèques-vacances notamment par des personnes autres que les bénéficiaires, ou pour d'autres dépenses que celles autorisées, peut être sanctionnée d'une amende d'au maximum "
                             },
                             {
                               "type": "element",
@@ -2563,7 +2563,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Demande d'échange de chèques-vacances ou de mise en recherche de titres perdus ou volés"
+                          "text": "Demande d'échange de chèques-vacances ou de mise en recherche en cas de perte ou vol"
                         }
                       ]
                     },
@@ -2984,7 +2984,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Utiliser vos e-chèques-vacances sur l'application Chèque-vacances connect"
+                  "text": "Utiliser vos chèques-vacances dématérialisés sur l'application Chèque-vacances connect"
                 }
               ]
             },
@@ -3019,7 +3019,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Demande d'échange de chèques-vacances ou de mise en recherche de titres perdus ou volés"
+                  "text": "Demande d'échange de chèques-vacances ou de mise en recherche en cas de perte ou vol"
                 }
               ]
             },
@@ -3206,6 +3206,41 @@
                     {
                       "type": "text",
                       "text": "Guadeloupe, Guyane, Martinique, Réunion, Mayotte, Nouvelle-Calédonie, Polynésie française, Saint-Barthélemy, Saint-Martin, Saint-Pierre-et-Miquelon, Terres Australes et Antarctiques Françaises, Îles de Wallis-et-Futuna"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Definition",
+          "attributes": {
+            "ID": "R41207"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Départements et régions d'outre-mer (Drom)"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Texte",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Guadeloupe, Guyane, Martinique, Mayotte, La Réunion"
                     }
                   ]
                 }

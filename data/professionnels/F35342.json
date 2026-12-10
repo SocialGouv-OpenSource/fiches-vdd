@@ -2051,7 +2051,46 @@
                 },
                 {
                   "type": "element",
-                  "name": "ASavoir",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "L’immatriculation d’un nouvel établissement entraîne l’attribution d’un "
+                    },
+                    {
+                      "type": "element",
+                      "name": "MiseEnEvidence",
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "LienInterne",
+                          "attributes": {
+                            "LienPublication": "F32135",
+                            "type": "Fiche Question-réponse conditionnée",
+                            "audience": "Professionnels"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "numéro SIRET"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": " distinct"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": ", en complément de celui de l’établissement principal. Vous disposez alors de 2 numéros SIRET, l'un pour l’établissement principal et l'autre pour l’établissement secondaire (ou complémentaire)."
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "ANoter",
                   "children": [
                     {
                       "type": "element",
@@ -2059,7 +2098,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "À savoir"
+                          "text": "À noter"
                         }
                       ]
                     },
@@ -2069,36 +2108,24 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "L’immatriculation d’un nouvel établissement entraîne l’attribution d’un "
+                          "text": "Pour être accompagné dans le développement d'une nouvelle activité, vous pouvez utiliser le "
                         },
                         {
                           "type": "element",
-                          "name": "MiseEnEvidence",
+                          "name": "LienExterne",
+                          "attributes": {
+                            "URL": "https://conseillers-entreprises.service-public.gouv.fr/aide-entreprise/accueil/demande/nouvelle-offre-produit-service?mtm_campaign=entreprendre&mtm_kwd=F35342-fiche-contenu"
+                          },
                           "children": [
                             {
-                              "type": "element",
-                              "name": "LienInterne",
-                              "attributes": {
-                                "LienPublication": "F32135",
-                                "type": "Fiche Question-réponse conditionnée",
-                                "audience": "Professionnels"
-                              },
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "numéro SIRET"
-                                }
-                              ]
-                            },
-                            {
                               "type": "text",
-                              "text": " distinct"
+                              "text": "Service Public Conseillers entreprises"
                             }
                           ]
                         },
                         {
                           "type": "text",
-                          "text": ", en complément de celui de l’établissement principal. Vous disposez alors de 2 numéros SIRET, l'un pour l’établissement principal et l'autre pour l’établissement secondaire (ou complémentaire)."
+                          "text": ". Il permet d'être rappelé directement par les conseillers en mesure de vous aider, près de chez vous (CCI, CMA, Maison des professions libérales)."
                         }
                       ]
                     }

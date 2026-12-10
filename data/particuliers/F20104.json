@@ -1740,7 +1740,7 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Ouvert 7 jours/7, de 8h à 2h."
+                                  "text": "Ouvert 7 jours/7, de 8h à 23 h."
                                 }
                               ]
                             }
@@ -1795,48 +1795,7 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Ce service de chat individuel (en direct avec un écoutant) est ouvert :"
-                                }
-                              ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "Liste",
-                              "attributes": {
-                                "type": "puce"
-                              },
-                              "children": [
-                                {
-                                  "type": "element",
-                                  "name": "Item",
-                                  "children": [
-                                    {
-                                      "type": "element",
-                                      "name": "Paragraphe",
-                                      "children": [
-                                        {
-                                          "type": "text",
-                                          "text": "Du lundi au vendredi de 14 h à minuit"
-                                        }
-                                      ]
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "Item",
-                                  "children": [
-                                    {
-                                      "type": "element",
-                                      "name": "Paragraphe",
-                                      "children": [
-                                        {
-                                          "type": "text",
-                                          "text": "Le samedi et dimanche de 14 h à 20 h."
-                                        }
-                                      ]
-                                    }
-                                  ]
+                                  "text": "Ce service de chat individuel (en direct avec un écoutant) est ouvert de 12 h à 19 h."
                                 }
                               ]
                             },

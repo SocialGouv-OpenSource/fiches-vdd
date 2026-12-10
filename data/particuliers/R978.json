@@ -19,7 +19,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Demande d'échange de chèques-vacances ou de mise en recherche de titres perdus ou volés"
+              "text": "Demande d'échange de chèques-vacances ou de mise en recherche en cas de perte ou vol"
             }
           ]
         },
@@ -214,7 +214,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Demande d'échange de chèques-vacances ou de mise en recherche de titres perdus ou volés"
+                  "text": "Demande d'échange de chèques-vacances ou de mise en recherche en cas de perte ou vol"
                 }
               ]
             }
