@@ -1,3 +1,15 @@
+# [2.1938.0](https://github.com/SocialGouv-OpenSource/fiches-vdd/compare/v2.1937.0...v2.1938.0) (2026-12-10)
+
+
+### Bug Fixes
+
+* **fetch:** fail when a dataset download or parse fails ([f6fc3a0](https://github.com/SocialGouv-OpenSource/fiches-vdd/commit/f6fc3a058d1edd00adc6d79a0670aa944dfa60ea))
+
+
+### Features
+
+* **data:** 20261210_0912 update ([58764ea](https://github.com/SocialGouv-OpenSource/fiches-vdd/commit/58764ea8aca182e7ad656435f974769675c08e39))
+
 # [2.1937.0](https://github.com/SocialGouv/fiches-vdd/compare/v2.1936.0...v2.1937.0) (2026-12-09)
 
 
