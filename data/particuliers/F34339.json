@@ -79,7 +79,7 @@
           "children": [
             {
               "type": "text",
-              "text": "modified 2025-04-30"
+              "text": "modified 2026-12-11"
             }
           ]
         },
@@ -425,7 +425,25 @@
                     },
                     {
                       "type": "text",
-                      "text": ", il est recommandé de vérifier ses caractéristiques (constructibilité, "
+                      "text": ", il est recommandé de vérifier les règles d’urbanisme générales ("
+                    },
+                    {
+                      "type": "element",
+                      "name": "LienIntra",
+                      "attributes": {
+                        "LienID": "R57067",
+                        "type": "Définition de glossaire"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "plan local d’urbanisme"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": ", plan d’occupation des sols etc.), les règles propres au lotissement (règlement, cahier des charges etc.) et les caractéristiques techniques du terrain (constructibilité, "
                     },
                     {
                       "type": "element",
@@ -443,25 +461,7 @@
                     },
                     {
                       "type": "text",
-                      "text": ", délimitation). Vous devez aussi vous assurer que le lotissement a bien été autorisé par une "
-                    },
-                    {
-                      "type": "element",
-                      "name": "LienIntra",
-                      "attributes": {
-                        "LienID": "R62754",
-                        "type": "Définition de glossaire"
-                      },
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "autorisation d'urbanisme"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "text",
-                      "text": ". Nous vous présentons les précautions à prendre."
+                      "text": ", délimitation). Nous vous présentons les précautions à prendre."
                     }
                   ]
                 }
@@ -473,6 +473,492 @@
           "type": "element",
           "name": "Texte",
           "children": [
+            {
+              "type": "element",
+              "name": "Chapitre",
+              "attributes": {
+                "numerote": "true"
+              },
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Titre",
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Vérifier la régularité du lotissement et les autorisations d’urbanisme"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Avant tout engagement, il est indispensable de s’assurer que le terrain dépend bien d’un lotissement autorisé conformément aux règles d’urbanisme."
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "L’acquéreur doit, en effet, s’assurer que le lotisseur a obtenu l'une des 2 "
+                    },
+                    {
+                      "type": "element",
+                      "name": "LienIntra",
+                      "attributes": {
+                        "LienID": "R62754",
+                        "type": "Définition de glossaire"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "autorisations d'urbanisme"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": " suivantes :"
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Liste",
+                  "attributes": {
+                    "type": "puce"
+                  },
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "Item",
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "LienInterne",
+                              "attributes": {
+                                "LienPublication": "F17665",
+                                "type": "Fiche d'information conditionnée",
+                                "audience": "Particuliers"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Permis d'aménager"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " quand il y a création ou aménagement de voies, d'espaces ou d'équipements communs à plusieurs lots ou lorsque le lotissement est situé dans le périmètre d'un "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienIntra",
+                              "attributes": {
+                                "LienID": "R54682",
+                                "type": "Définition de glossaire"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "site patrimonial remarquable"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": ", dans les "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienIntra",
+                              "attributes": {
+                                "LienID": "R64970",
+                                "type": "Définition de glossaire"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "abords des monuments historiques"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": ", dans un "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienIntra",
+                              "attributes": {
+                                "LienID": "R54681",
+                                "type": "Définition de glossaire"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "site classé"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " ou en instance de classement"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Item",
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "LienInterne",
+                              "attributes": {
+                                "LienPublication": "F17578",
+                                "type": "Fiche d'information conditionnée",
+                                "audience": "Particuliers"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Déclaration préalable de travaux"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " pour toutes les autres situations."
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "La copie du permis d’aménager ou de la décision de non-opposition à déclaration préalable sont à demander au vendeur ou au "
+                    },
+                    {
+                      "type": "element",
+                      "name": "LienInterne",
+                      "attributes": {
+                        "LienPublication": "F2164",
+                        "type": "Fiche d'information conditionnée",
+                        "audience": "Particuliers"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "notaire"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": "."
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "ASavoir",
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "Titre",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "À savoir"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Une "
+                        },
+                        {
+                          "type": "element",
+                          "name": "LienInterne",
+                          "attributes": {
+                            "LienPublication": "F16455",
+                            "type": "Fiche d'information conditionnée",
+                            "audience": "Particuliers"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "promesse de vente d’un terrain situé dans un lotissement"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": " ne peut pas être signée avant la délivrance du permis d’aménager et l’exécution des travaux imposés au lotisseur dans ce permis. Toute vente conclue en violation de cette obligation peut faire l’objet d’une action en "
+                        },
+                        {
+                          "type": "element",
+                          "name": "LienIntra",
+                          "attributes": {
+                            "LienID": "R64354",
+                            "type": "Définition de glossaire"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "nullité"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": " à l’initiative de l’acquéreur, du maire ou du préfet. L’avocat est obligatoire pour cette procédure."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Chapitre",
+              "attributes": {
+                "numerote": "true"
+              },
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Titre",
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Vérifier les règles d’urbanisme générales"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Il est nécessaire de vérifier l’ensemble des règles d’urbanisme générales applicables au terrain situé dans un lotissement, à savoir :"
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Liste",
+                  "attributes": {
+                    "type": "puce"
+                  },
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "Item",
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Les règles du "
+                            },
+                            {
+                              "type": "element",
+                              "name": "MiseEnEvidence",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "plan local d’urbanisme (PLU)"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": ". Ce document donne des précisions sur les règles d’occupation et d’utilisation du sol (zonage, "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienIntra",
+                              "attributes": {
+                                "LienID": "R60877",
+                                "type": "Définition de glossaire"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "destination"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " des constructions, emprise au sol, hauteur, gabarit, stationnement, espaces verts, etc.), les délimitations des zones à risques naturels ou technologiques ainsi que sur les futurs projets d’aménagement. Le PLU est consultable auprès du service urbanisme de la mairie et, en général, sur son site internet."
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Liste",
+                  "attributes": {
+                    "type": "puce"
+                  },
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "Item",
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Les "
+                            },
+                            {
+                              "type": "element",
+                              "name": "MiseEnEvidence",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "servitudes d’utilité publique"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " (risques naturels, inondations, carrières, canalisations, etc.) qui peuvent limiter fortement la constructibilité ou imposer des travaux particuliers"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Item",
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Les "
+                            },
+                            {
+                              "type": "element",
+                              "name": "MiseEnEvidence",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "règles spécifiques aux communes littorales ou de montagne"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": ", qui peuvent rendre certains terrains inconstructibles."
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "ASavoir",
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "Titre",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "À savoir"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Il existe 2 outils pratiques permettant de vérifier les règles d’urbanisme avant l’achat : "
+                        },
+                        {
+                          "type": "element",
+                          "name": "LienInterne",
+                          "attributes": {
+                            "LienPublication": "F1633",
+                            "type": "Fiche d'information conditionnée",
+                            "audience": "Particuliers"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "le certificat d’urbanisme d’information et le certificat d’urbanisme opérationnel"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": "."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
             {
               "type": "element",
               "name": "Chapitre",
@@ -502,7 +988,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "Vous devez vous assurer que le terrain vendu remplit les 3 caractéristiques suivantes :"
+                      "text": "Il est également important de s’assurer que le terrain vendu remplit les 3 caractéristiques suivantes :"
                     }
                   ]
                 },
@@ -667,7 +1153,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Si vous n'avez pas effectué ces vérifications avant l'achat et que vous constatez que la parcelle est inconstructible ou n'est pas viabilisée ou délimitée, vous pouvez exercer un "
+                          "text": "Si l’acquéreur n’a pas effectué ces vérifications avant l'achat et qu’il constate que la parcelle est inconstructible ou n'est pas viabilisée ou délimitée, il est possible d’exercer un "
                         },
                         {
                           "type": "element",
@@ -689,47 +1175,6 @@
                           "text": " pour demander la nullité de la vente. L'avocat est obligatoire."
                         }
                       ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "OuSAdresser",
-                      "attributes": {
-                        "ID": "R30",
-                        "sve": "non",
-                        "type": "Local"
-                      },
-                      "children": [
-                        {
-                          "type": "element",
-                          "name": "Titre",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "Tribunal judiciaire ou tribunal de proximité"
-                            }
-                          ]
-                        },
-                        {
-                          "type": "element",
-                          "name": "RessourceWeb",
-                          "attributes": {
-                            "URL": "https://www.justice.fr/recherche/annuaires"
-                          }
-                        },
-                        {
-                          "type": "element",
-                          "name": "Source",
-                          "attributes": {
-                            "ID": "R30663"
-                          },
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "Ministère chargé de la justice"
-                            }
-                          ]
-                        }
-                      ]
                     }
                   ]
                 }
@@ -752,7 +1197,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Savoir si le lotisseur a obtenu une autorisation d'urbanisme"
+                          "text": "Vérifier les documents concernant le lotissement"
                         }
                       ]
                     }
@@ -764,247 +1209,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "Vous devez vous assurer que le lotisseur a bien obtenu l'une des 2 "
-                    },
-                    {
-                      "type": "element",
-                      "name": "LienIntra",
-                      "attributes": {
-                        "LienID": "R62754",
-                        "type": "Définition de glossaire"
-                      },
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "autorisations d'urbanisme"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "text",
-                      "text": " suivantes pour créer le"
-                    },
-                    {
-                      "type": "element",
-                      "name": "LienIntra",
-                      "attributes": {
-                        "LienID": "R62828",
-                        "type": "Définition de glossaire"
-                      },
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": " lotissement"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "text",
-                      "text": " :"
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Liste",
-                  "attributes": {
-                    "type": "puce"
-                  },
-                  "children": [
-                    {
-                      "type": "element",
-                      "name": "Item",
-                      "children": [
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "element",
-                              "name": "LienInterne",
-                              "attributes": {
-                                "LienPublication": "F17665",
-                                "type": "Fiche d'information conditionnée",
-                                "audience": "Particuliers"
-                              },
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "Permis d'aménager"
-                                }
-                              ]
-                            },
-                            {
-                              "type": "text",
-                              "text": " quand il y a création ou aménagement de voies, d'espaces ou d'équipements communs"
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "Item",
-                      "children": [
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "element",
-                              "name": "LienInterne",
-                              "attributes": {
-                                "LienPublication": "F17578",
-                                "type": "Fiche d'information conditionnée",
-                                "audience": "Particuliers"
-                              },
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "Déclaration préalable de travaux"
-                                }
-                              ]
-                            },
-                            {
-                              "type": "text",
-                              "text": " quand il n'y a pas création ou aménagement de voies, d'espaces ou d'équipements communs."
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "ASavoir",
-                  "children": [
-                    {
-                      "type": "element",
-                      "name": "Titre",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "À savoir"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "Paragraphe",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "Tous les lotissements situés dans le périmètre d'un "
-                        },
-                        {
-                          "type": "element",
-                          "name": "LienIntra",
-                          "attributes": {
-                            "LienID": "R54682",
-                            "type": "Définition de glossaire"
-                          },
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "site patrimonial remarquable"
-                            }
-                          ]
-                        },
-                        {
-                          "type": "text",
-                          "text": ", dans les "
-                        },
-                        {
-                          "type": "element",
-                          "name": "LienIntra",
-                          "attributes": {
-                            "LienID": "R64970",
-                            "type": "Définition de glossaire"
-                          },
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "abords des monuments historiques"
-                            }
-                          ]
-                        },
-                        {
-                          "type": "text",
-                          "text": ", dans un "
-                        },
-                        {
-                          "type": "element",
-                          "name": "LienIntra",
-                          "attributes": {
-                            "LienID": "R54681",
-                            "type": "Définition de glossaire"
-                          },
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "site classé"
-                            }
-                          ]
-                        },
-                        {
-                          "type": "text",
-                          "text": " ou en instance de classement font l'objet d'un permis d'aménager."
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "element",
-              "name": "Chapitre",
-              "attributes": {
-                "numerote": "true"
-              },
-              "children": [
-                {
-                  "type": "element",
-                  "name": "Titre",
-                  "children": [
-                    {
-                      "type": "element",
-                      "name": "Paragraphe",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "Connaître les règles du PLU"
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Le "
-                    },
-                    {
-                      "type": "element",
-                      "name": "LienInterne",
-                      "attributes": {
-                        "LienPublication": "R60418",
-                        "type": "Sigle"
-                      },
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "PLU"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "text",
-                      "text": " donne les précisions suivantes :"
+                      "text": "Avant l’achat d’un terrain situé dans un lotissement, l’acquéreur doit consulter :"
                     }
                   ]
                 },
@@ -1025,7 +1230,65 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Règles de construction"
+                              "text": "Le "
+                            },
+                            {
+                              "type": "element",
+                              "name": "MiseEnEvidence"
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienIntra",
+                              "attributes": {
+                                "LienID": "R51977",
+                                "type": "Définition de glossaire"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "règlement de lotissement"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": ". Ce document contient des règles d’urbanisme complémentaires au "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienIntra",
+                              "attributes": {
+                                "LienID": "R57067",
+                                "type": "Définition de glossaire"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "PLU"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " que doivent respecter les futures constructions à l'intérieur du lotissement ("
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienIntra",
+                              "attributes": {
+                                "LienID": "R53142",
+                                "type": "Définition de glossaire"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "destination des constructions"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": ", implantation des bâtiments, hauteurs, matériaux, couleurs etc.)"
                             }
                           ]
                         }
@@ -1041,216 +1304,69 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Délimitations des zones à risques naturels ou technologiques"
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "Item",
-                      "children": [
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
+                              "text": "Le "
+                            },
+                            {
+                              "type": "element",
+                              "name": "MiseEnEvidence"
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienIntra",
+                              "attributes": {
+                                "LienID": "R51976",
+                                "type": "Définition de glossaire"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "cahier des charges"
+                                }
+                              ]
+                            },
                             {
                               "type": "text",
-                              "text": "Futurs projets d'aménagement locaux."
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Le PLU est consultable auprès du service urbanisme de votre mairie et, en général, sur son site internet."
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "OuSAdresser",
-                  "attributes": {
-                    "ID": "R1",
-                    "sve": "non",
-                    "type": "Local personnalisé sur SP"
-                  },
-                  "children": [
-                    {
-                      "type": "element",
-                      "name": "Titre",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "Mairie"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "PivotLocal",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "mairie"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "RessourceWeb",
-                      "attributes": {
-                        "URL": "https://lannuaire.service-public.gouv.fr/navigation/mairie"
-                      }
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "element",
-              "name": "Chapitre",
-              "attributes": {
-                "numerote": "true"
-              },
-              "children": [
-                {
-                  "type": "element",
-                  "name": "Titre",
-                  "children": [
-                    {
-                      "type": "element",
-                      "name": "Paragraphe",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "Prendre connaissance du règlement de lotissement et du cahier des charges"
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "S'il est envisagé d'apporter des compléments aux règles du "
-                    },
-                    {
-                      "type": "element",
-                      "name": "LienInterne",
-                      "attributes": {
-                        "LienPublication": "R60418",
-                        "type": "Sigle"
-                      },
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "PLU"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "text",
-                      "text": ", un "
-                    },
-                    {
-                      "type": "element",
-                      "name": "LienIntra",
-                      "attributes": {
-                        "LienID": "R51977",
-                        "type": "Définition de glossaire"
-                      },
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "règlement de lotissement "
-                        }
-                      ]
-                    },
-                    {
-                      "type": "text",
-                      "text": "est établi. Il donne les règles d'urbanisme que doivent respecter les futures constructions à l'intérieur du lotissement ("
-                    },
-                    {
-                      "type": "element",
-                      "name": "LienIntra",
-                      "attributes": {
-                        "LienID": "R53142",
-                        "type": "Définition de glossaire"
-                      },
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "destination des constructions"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "text",
-                      "text": ", implantation des bâtiments, matériaux et couleurs...)."
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Pour connaître les droits et les obligations des "
-                    },
-                    {
-                      "type": "element",
-                      "name": "LienIntra",
-                      "attributes": {
-                        "LienID": "R72003",
-                        "type": "Définition de glossaire"
-                      },
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "colotis"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "text",
-                      "text": " entre eux, vous devez consulter le "
-                    },
-                    {
-                      "type": "element",
-                      "name": "MiseEnEvidence",
-                      "children": [
-                        {
-                          "type": "element",
-                          "name": "LienIntra",
-                          "attributes": {
-                            "LienID": "R51976",
-                            "type": "Définition de glossaire"
-                          },
-                          "children": [
+                              "text": ". Ce document, facultatif, fixe les droits et les obligations des "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienIntra",
+                              "attributes": {
+                                "LienID": "R72003",
+                                "type": "Définition de glossaire"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "colotis"
+                                }
+                              ]
+                            },
                             {
                               "type": "text",
-                              "text": "cahier des charges"
+                              "text": " entre eux. Il contient, par exemple, des renseignements sur les charges, les "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienIntra",
+                              "attributes": {
+                                "LienID": "R1069",
+                                "type": "Définition de glossaire"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "servitudes"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " privées, les obligations d'entretien extérieur ou les plantations."
                             }
                           ]
                         }
                       ]
-                    },
-                    {
-                      "type": "text",
-                      "text": " du lotissement, s'il en a été établi un. Vous trouverez des renseignements sur les charges, les servitudes privées, les obligations d'entretien extérieur, les plantations, le séchage du linge..."
                     }
                   ]
                 },
@@ -1301,31 +1417,6 @@
                       }
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "type": "element",
-              "name": "Chapitre",
-              "attributes": {
-                "numerote": "true"
-              },
-              "children": [
-                {
-                  "type": "element",
-                  "name": "Titre",
-                  "children": [
-                    {
-                      "type": "element",
-                      "name": "Paragraphe",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "Obtenir un certificat d'urbanisme opérationnel"
-                        }
-                      ]
-                    }
-                  ]
                 },
                 {
                   "type": "element",
@@ -1333,599 +1424,35 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "Le "
+                      "text": "Il est également conseillé de demander au vendeur la communication des "
                     },
                     {
                       "type": "element",
-                      "name": "LienInterne",
-                      "attributes": {
-                        "LienPublication": "F1633",
-                        "type": "Fiche d'information conditionnée",
-                        "audience": "Particuliers"
-                      },
+                      "name": "MiseEnEvidence",
                       "children": [
                         {
                           "type": "text",
-                          "text": "certificat d'urbanisme opérationnel"
+                          "text": "statuts de l’association syndicale libre (ASL)"
                         }
                       ]
                     },
                     {
                       "type": "text",
-                      "text": " vous renseignera sur la faisabilité de votre projet. Il vous indiquera aussi l'état des équipements publics existants ou prévus."
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
+                      "text": " et des éventuels"
+                    },
+                    {
+                      "type": "element",
+                      "name": "MiseEnEvidence",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": " statuts d’association des propriétaires"
+                        }
+                      ]
+                    },
                     {
                       "type": "text",
-                      "text": "Selon que votre projet se situe à Paris ou dans une autre commune, le dossier doit être déposé :"
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Liste",
-                  "attributes": {
-                    "type": "puce"
-                  },
-                  "children": [
-                    {
-                      "type": "element",
-                      "name": "Item",
-                      "children": [
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "Par voie dématérialisée selon les dispositions prises par la commune (consulter le site internet de la mairie ou se renseigner sur place)"
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "Item",
-                      "children": [
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "Par lettre "
-                            },
-                            {
-                              "type": "element",
-                              "name": "LienInterne",
-                              "attributes": {
-                                "LienPublication": "R46090",
-                                "type": "Acronyme"
-                              },
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "RAR"
-                                }
-                              ]
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "Item",
-                      "children": [
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "En main propre contre récépissé signé par la mairie."
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Renseignez-vous sur le site de la mairie ou sur place."
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "OuSAdresser",
-                  "attributes": {
-                    "ID": "R1",
-                    "sve": "non",
-                    "type": "Local personnalisé sur SP"
-                  },
-                  "children": [
-                    {
-                      "type": "element",
-                      "name": "Titre",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "Mairie"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "PivotLocal",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "mairie"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "RessourceWeb",
-                      "attributes": {
-                        "URL": "https://lannuaire.service-public.gouv.fr/navigation/mairie"
-                      }
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "BlocCas",
-                  "attributes": {
-                    "affichage": "radio"
-                  },
-                  "children": [
-                    {
-                      "type": "element",
-                      "name": "Cas",
-                      "children": [
-                        {
-                          "type": "element",
-                          "name": "Titre",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "\nCas général"
-                            }
-                          ]
-                        },
-                        {
-                          "type": "element",
-                          "name": "Introduction",
-                          "children": [
-                            {
-                              "type": "element",
-                              "name": "Paragraphe",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "Vous devez remplir et transmettre votre demande de certificat d'urbanisme par voie dématérialisée selon les dispositions prises par votre commune ou sur un formulaire papier."
-                                }
-                              ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "Paragraphe",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "Renseignez-vous sur le site de la mairie ou sur place."
-                                }
-                              ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "OuSAdresser",
-                              "attributes": {
-                                "ID": "R1",
-                                "sve": "non",
-                                "type": "Local personnalisé sur SP"
-                              },
-                              "children": [
-                                {
-                                  "type": "element",
-                                  "name": "Titre",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "Mairie"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "PivotLocal",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "mairie"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "RessourceWeb",
-                                  "attributes": {
-                                    "URL": "https://lannuaire.service-public.gouv.fr/navigation/mairie"
-                                  }
-                                }
-                              ]
-                            }
-                          ]
-                        },
-                        {
-                          "type": "element",
-                          "name": "BlocCas",
-                          "attributes": {
-                            "affichage": "radio"
-                          },
-                          "children": [
-                            {
-                              "type": "element",
-                              "name": "Cas",
-                              "children": [
-                                {
-                                  "type": "element",
-                                  "name": "Titre",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "\nSur internet"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "Paragraphe",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "Vous pouvez remplir et transmettre votre demande sur internet :"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "ServiceEnLigne",
-                                  "attributes": {
-                                    "ID": "R52221",
-                                    "URL": "https://demarches.service-public.gouv.fr/mademarche/demarcheGenerique/?codeDemarche=DAUA",
-                                    "audience": "Particuliers",
-                                    "type": "Téléservice"
-                                  },
-                                  "children": [
-                                    {
-                                      "type": "element",
-                                      "name": "Titre",
-                                      "children": [
-                                        {
-                                          "type": "text",
-                                          "text": "Assistance pour votre demande d'autorisation d'urbanisme"
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "type": "element",
-                                      "name": "Source",
-                                      "attributes": {
-                                        "ID": "R30659"
-                                      },
-                                      "children": [
-                                        {
-                                          "type": "text",
-                                          "text": "Ministère chargé de l'urbanisme"
-                                        }
-                                      ]
-                                    }
-                                  ]
-                                }
-                              ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "Cas",
-                              "children": [
-                                {
-                                  "type": "element",
-                                  "name": "Titre",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "\nFormulaire"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "Paragraphe",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "Vous pouvez remplir votre demande au moyen d'un formulaire :"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "ServiceEnLigne",
-                                  "attributes": {
-                                    "ID": "R1970",
-                                    "URL": "https://www.formulaires.service-public.gouv.fr/gf/cerfa_13410.do",
-                                    "audience": "Particuliers",
-                                    "numerocerfa": "13410*13",
-                                    "type": "Formulaire"
-                                  },
-                                  "children": [
-                                    {
-                                      "type": "element",
-                                      "name": "Titre",
-                                      "children": [
-                                        {
-                                          "type": "text",
-                                          "text": "Demande de certificat d'urbanisme"
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "type": "element",
-                                      "name": "Source",
-                                      "attributes": {
-                                        "ID": "R30659"
-                                      },
-                                      "children": [
-                                        {
-                                          "type": "text",
-                                          "text": "Ministère chargé de l'urbanisme"
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "type": "element",
-                                      "name": "ServiceEnLigneAnnexe",
-                                      "attributes": {
-                                        "audience": "Particuliers",
-                                        "ID": "R70997",
-                                        "type": "Formulaire",
-                                        "groupe": "facultatif"
-                                      },
-                                      "children": [
-                                        {
-                                          "type": "element",
-                                          "name": "Titre",
-                                          "children": [
-                                            {
-                                              "type": "text",
-                                              "text": "Annexe aux formulaires de demande d'autorisation d'urbanisme : Références cadastrales complémentaires"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "type": "element",
-                                          "name": "LienWeb",
-                                          "attributes": {
-                                            "URL": "https://www.formulaires.service-public.gouv.fr/cerfas/16700/annexe/4"
-                                          }
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "type": "element",
-                                      "name": "ServiceEnLigneAnnexe",
-                                      "attributes": {
-                                        "audience": "Particuliers",
-                                        "ID": "R55969",
-                                        "type": "Formulaire",
-                                        "groupe": "facultatif"
-                                      },
-                                      "children": [
-                                        {
-                                          "type": "element",
-                                          "name": "Titre",
-                                          "children": [
-                                            {
-                                              "type": "text",
-                                              "text": "Fiche complémentaire/autres demandeurs pour un même projet"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "type": "element",
-                                          "name": "LienWeb",
-                                          "attributes": {
-                                            "URL": "https://www.formulaires.service-public.gouv.fr/cerfas/16700/annexe/1"
-                                          }
-                                        }
-                                      ]
-                                    }
-                                  ]
-                                }
-                              ]
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "Cas",
-                      "children": [
-                        {
-                          "type": "element",
-                          "name": "Titre",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "\nÀ Paris"
-                            }
-                          ]
-                        },
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "Vous devez remplir et transmettre votre dossier au Bureau accueil et service à l'usager ("
-                            },
-                            {
-                              "type": "element",
-                              "name": "LienInterne",
-                              "attributes": {
-                                "LienPublication": "R65617",
-                                "type": "Acronyme"
-                              },
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "Basu"
-                                }
-                              ]
-                            },
-                            {
-                              "type": "text",
-                              "text": ") uniquement par voie dématérialisée :"
-                            }
-                          ]
-                        },
-                        {
-                          "type": "element",
-                          "name": "ServiceEnLigne",
-                          "attributes": {
-                            "ID": "R66455",
-                            "URL": "https://teleservices.paris.fr/demarchesurbanisme/jsp/site/Portal.jsp?page=accueil",
-                            "audience": "Particuliers",
-                            "type": "Téléservice"
-                          },
-                          "children": [
-                            {
-                              "type": "element",
-                              "name": "Titre",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "Bureau accueil et service à l'usager (Basu) de Paris : guichet électronique unique"
-                                }
-                              ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "Source",
-                              "attributes": {
-                                "ID": "R30894"
-                              },
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "Ville de Paris"
-                                }
-                              ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "Introduction",
-                              "children": [
-                                {
-                                  "type": "element",
-                                  "name": "Texte",
-                                  "children": [
-                                    {
-                                      "type": "element",
-                                      "name": "Paragraphe",
-                                      "children": [
-                                        {
-                                          "type": "text",
-                                          "text": "Guichet électronique unique pour toutes vos démarches d'urbanisme à Paris : préparer votre dossier, suivre vos demandes et déclarer vos chantiers."
-                                        }
-                                      ]
-                                    }
-                                  ]
-                                }
-                              ]
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "ASavoir",
-                  "children": [
-                    {
-                      "type": "element",
-                      "name": "Titre",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "À savoir"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "Paragraphe",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "Le certificat d'urbanisme vous indiquera les taxes et participations d'urbanisme applicables au terrain. Pour plus de renseignements, vous pouvez contacter votre centre départemental des impôts fonciers."
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "OuSAdresser",
-                      "attributes": {
-                        "ID": "R64402",
-                        "sve": "non",
-                        "type": "Local personnalisé sur SP"
-                      },
-                      "children": [
-                        {
-                          "type": "element",
-                          "name": "Titre",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "Centre départemental des impôts fonciers (CDIF)"
-                            }
-                          ]
-                        },
-                        {
-                          "type": "element",
-                          "name": "PivotLocal",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "centre_impots_fonciers"
-                            }
-                          ]
-                        },
-                        {
-                          "type": "element",
-                          "name": "RessourceWeb",
-                          "attributes": {
-                            "URL": "https://lannuaire.service-public.gouv.fr/navigation/centre_impots_fonciers"
-                          }
-                        }
-                      ]
+                      "text": ". Ces documents organisent la gestion et l’entretien des équipements communs du lotissement (voiries, espaces verts, réseaux etc.)."
                     }
                   ]
                 }
@@ -2210,7 +1737,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Pour des renseignements sur le PLU ou sur votre demande de certificat d'urbanisme à Paris"
+                  "text": "Pour des renseignements sur le PLU ou sur votre demande de certificat d'urbanisme"
                 }
               ]
             },
@@ -2431,7 +1958,6 @@
           "name": "ServiceEnLigne",
           "attributes": {
             "ID": "R52221",
-            "selfPrincipal": "true",
             "URL": "https://demarches.service-public.gouv.fr/mademarche/demarcheGenerique/?codeDemarche=DAUA",
             "audience": "Particuliers",
             "type": "Téléservice"
@@ -2616,6 +2142,41 @@
           "type": "element",
           "name": "Definition",
           "attributes": {
+            "ID": "R57067"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Plan local d'urbanisme (PLU)"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Texte",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Document communal d'urbanisme qui détermine les conditions d'aménagement et d'utilisation des sols. Il définit, pour chaque terrain, les règles d'urbanisme applicables."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Definition",
+          "attributes": {
             "ID": "R53764"
           },
           "children": [
@@ -2675,62 +2236,6 @@
                     {
                       "type": "text",
                       "text": "Document délivré par une autorité administrative pour valider qu'un projet soit bien conforme aux règles d'urbanisme en vigueur (permis de construire, permis d'aménager, permis de démolir et non opposition à déclaration préalable)"
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "element",
-          "name": "Definition",
-          "attributes": {
-            "ID": "R72000"
-          },
-          "children": [
-            {
-              "type": "element",
-              "name": "Titre",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Terrain constructible"
-                }
-              ]
-            },
-            {
-              "type": "element",
-              "name": "Texte",
-              "children": [
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Terrain apte à recevoir une ou plusieurs constructions neuves. Il est apte légalement c'est-à-dire que les constructions y sont autorisées par le PLU. Il est également apte physiquement c'est-à-dire que les réseaux sont situés à proximité immédiate et sont de dimensions adaptées, et que le sous-sol peut supporter le poids et les charges de la future construction."
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "element",
-              "name": "Reference",
-              "attributes": {
-                "type": "Texte de référence",
-                "URL": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000029733804",
-                "ID": "R72002"
-              },
-              "children": [
-                {
-                  "type": "element",
-                  "name": "Titre",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Code de l'expropriation pour cause d'utilité publique : article L322-3"
                     }
                   ]
                 }
@@ -2847,6 +2352,132 @@
           "type": "element",
           "name": "Definition",
           "attributes": {
+            "ID": "R64354"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Nullité"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Texte",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Annulation d'un acte ou d'une procédure"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Definition",
+          "attributes": {
+            "ID": "R60877"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Destination"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Texte",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Vocation d'un bien immobilier ou d'un local (commercial ou d'habitation). Exemple : vous achetez un appartement en rez-de-chaussée dont la destination est l'habitation, pour lui donner une destination professionnelle commerciale en créant un restaurant."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Definition",
+          "attributes": {
+            "ID": "R72000"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Terrain constructible"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Texte",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Terrain apte à recevoir une ou plusieurs constructions neuves. Il est apte légalement c'est-à-dire que les constructions y sont autorisées par le PLU. Il est également apte physiquement c'est-à-dire que les réseaux sont situés à proximité immédiate et sont de dimensions adaptées, et que le sous-sol peut supporter le poids et les charges de la future construction."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Reference",
+              "attributes": {
+                "type": "Texte de référence",
+                "URL": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000029733804",
+                "ID": "R72002"
+              },
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Titre",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Code de l'expropriation pour cause d'utilité publique : article L322-3"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Definition",
+          "attributes": {
             "ID": "R51977"
           },
           "children": [
@@ -2917,6 +2548,41 @@
           "type": "element",
           "name": "Definition",
           "attributes": {
+            "ID": "R51976"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Cahier des charges d'un lotissement"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Texte",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Informations sur les règles de vie collective en lotissement (répartition des charges, entretien des espaces verts, stationnement...)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Definition",
+          "attributes": {
             "ID": "R72003"
           },
           "children": [
@@ -2952,7 +2618,7 @@
           "type": "element",
           "name": "Definition",
           "attributes": {
-            "ID": "R51976"
+            "ID": "R1069"
           },
           "children": [
             {
@@ -2961,7 +2627,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Cahier des charges d'un lotissement"
+                  "text": "Servitude"
                 }
               ]
             },
@@ -2975,7 +2641,28 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "Informations sur les règles de vie collective en lotissement (répartition des charges, entretien des espaces verts, stationnement...)"
+                      "text": "Contrainte imposée sur une propriété pour l’usage et l’utilité d’un bien immobilier appartenant à un autre propriétaire (par exemple, droit de passage ou de vue sur les propriétés voisines)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Reference",
+              "attributes": {
+                "type": "Texte de référence",
+                "URL": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006429810",
+                "ID": "R72147"
+              },
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Titre",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Code civil : article 637"
                     }
                   ]
                 }
@@ -3012,78 +2699,6 @@
                     {
                       "type": "text",
                       "text": "Plan local d'urbanisme"
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "element",
-          "name": "Abreviation",
-          "attributes": {
-            "ID": "R46090",
-            "type": "Acronyme"
-          },
-          "children": [
-            {
-              "type": "element",
-              "name": "Titre",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "RAR"
-                }
-              ]
-            },
-            {
-              "type": "element",
-              "name": "Texte",
-              "children": [
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Recommandé avec avis de réception"
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "element",
-          "name": "Abreviation",
-          "attributes": {
-            "ID": "R65617",
-            "type": "Acronyme"
-          },
-          "children": [
-            {
-              "type": "element",
-              "name": "Titre",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Basu"
-                }
-              ]
-            },
-            {
-              "type": "element",
-              "name": "Texte",
-              "children": [
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Bureau accueil et service à l'usager"
                     }
                   ]
                 }

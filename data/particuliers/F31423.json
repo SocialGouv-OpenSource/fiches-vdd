@@ -80,7 +80,7 @@
           "children": [
             {
               "type": "text",
-              "text": "modified 2026-11-20"
+              "text": "modified 2026-12-09"
             }
           ]
         },
@@ -854,7 +854,7 @@
                                 },
                                 {
                                   "type": "text",
-                                  "text": ". Quelque soit son montant et quelque soit sa durée, le découvert bancaire est encadré par les règles du crédit à la consommation."
+                                  "text": ". Quel que soit son montant et quelle que soit sa durée, le découvert bancaire est encadré par les règles du crédit à la consommation."
                                 }
                               ]
                             }
@@ -909,7 +909,7 @@
                                   "children": [
                                     {
                                       "type": "text",
-                                      "text": "quelque soit le montant (y compris les découverts inférieurs à "
+                                      "text": "quel que soit le montant (y compris les découverts inférieurs à "
                                     },
                                     {
                                       "type": "element",
@@ -923,7 +923,7 @@
                                     },
                                     {
                                       "type": "text",
-                                      "text": ")"
+                                      "text": "),"
                                     }
                                   ]
                                 }
@@ -939,7 +939,7 @@
                                   "children": [
                                     {
                                       "type": "text",
-                                      "text": "quelque soit la durée (y compris les découverts remboursables en moins d’1 mois)."
+                                      "text": "quelle que soit la durée (y compris les découverts remboursables en moins d’1 mois)."
                                     }
                                   ]
                                 }
@@ -2294,7 +2294,7 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Vous devrez payer les agios au taux prévu pour le découvert autorisé et des agios à un"
+                              "text": "Vous devrez payer les "
                             },
                             {
                               "type": "element",
@@ -2302,7 +2302,21 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": " taux majoré"
+                                  "text": "agios"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " au taux prévu pour le découvert autorisé et des "
+                            },
+                            {
+                              "type": "element",
+                              "name": "MiseEnEvidence",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "agios à un taux majoré"
                                 }
                               ]
                             },
@@ -2355,7 +2369,26 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Des frais de forçage et autres "
+                              "text": "En cas de dépassement du découvert autorisé, vous risquez également de devoir payer des frais liés aux "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienInterne",
+                              "attributes": {
+                                "LienPublication": "F18777",
+                                "type": "Fiche d'information conditionnée",
+                                "audience": "Particuliers"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "incidents de paiement"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " et irrégularités de fonctionnement du compte. Des frais de forçage et autres "
                             },
                             {
                               "type": "element",
@@ -2373,24 +2406,34 @@
                             },
                             {
                               "type": "text",
-                              "text": " peuvent également vous être appliqués. Ils sont différents si vous avez souscrit ou non une offre à des services bancaires essentiels destinée aux "
+                              "text": " peuvent être prélevés."
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Leur montant est encadré par des plafonds qui varient selon votre situation : si vous êtes un client classique, ou si vous êtes identifié par votre banque comme un "
                             },
                             {
                               "type": "element",
                               "name": "LienExterne",
                               "attributes": {
-                                "URL": "https://www.economie.gouv.fr/particuliers/gerer-mon-argent/gerer-mon-budget-et-mon-epargne/fragilite-financiere-une-offre-bancaire-specifique-pour-vous-aider"
+                                "URL": "https://www.banque-france.fr/fr/a-votre-service/particuliers/connaitre-pratiques-bancaires-assurance/compte-frais/le-plafonnement-des-frais-bancaires-et-loffre-clientele-fragile"
                               },
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "clients en situation de fragilité financière"
+                                  "text": "client en situation de fragilité financière"
                                 }
                               ]
                             },
                             {
                               "type": "text",
-                              "text": "."
+                              "text": ", ayant souscrit ou non à l’offre spécifique « client fragile » (OCF)."
                             }
                           ]
                         },
@@ -2456,7 +2499,7 @@
                                   "children": [
                                     {
                                       "type": "text",
-                                      "text": "\nCas général"
+                                      "text": "\nClient classique"
                                     }
                                   ]
                                 },
@@ -2466,7 +2509,7 @@
                                   "children": [
                                     {
                                       "type": "text",
-                                      "text": "Vous pouvez être facturé au maximum de "
+                                      "text": "Les commissions d’intervention sont facturées au maximum "
                                     },
                                     {
                                       "type": "element",
@@ -2480,7 +2523,7 @@
                                     },
                                     {
                                       "type": "text",
-                                      "text": " par opération et de "
+                                      "text": " par opération et "
                                     },
                                     {
                                       "type": "element",
@@ -2516,6 +2559,39 @@
                                 },
                                 {
                                   "type": "element",
+                                  "name": "Introduction",
+                                  "children": [
+                                    {
+                                      "type": "element",
+                                      "name": "Paragraphe",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "text": "Si vous êtes détecté comme client financièrement fragile par votre banque, elle doit vous proposer de souscrire à l’"
+                                        },
+                                        {
+                                          "type": "element",
+                                          "name": "LienExterne",
+                                          "attributes": {
+                                            "URL": "https://www.economie.gouv.fr/particuliers/gerer-mon-argent/gerer-mon-budget-et-mon-epargne/fragilite-financiere-une-offre-bancaire-specifique-pour-vous-aider"
+                                          },
+                                          "children": [
+                                            {
+                                              "type": "text",
+                                              "text": "offre spécifique « client fragile » (OCF)"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "type": "text",
+                                          "text": ". Vous êtes libre de l’accepter ou non."
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "element",
                                   "name": "BlocCas",
                                   "attributes": {
                                     "affichage": "radio"
@@ -2541,7 +2617,198 @@
                                           "children": [
                                             {
                                               "type": "text",
-                                              "text": "Vous pouvez être facturé au maximum de "
+                                              "text": "L’offre spécifique « client fragile » (OCF) est une mesure de protection qui comprend des services bancaires minimum. Dans le cadre de cette offre, si vous l’acceptez, vous serez facturé au maximum "
+                                            },
+                                            {
+                                              "type": "element",
+                                              "name": "Valeur",
+                                              "children": [
+                                                {
+                                                  "type": "text",
+                                                  "text": "20 €"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "type": "text",
+                                              "text": " par mois et "
+                                            },
+                                            {
+                                              "type": "element",
+                                              "name": "Valeur",
+                                              "children": [
+                                                {
+                                                  "type": "text",
+                                                  "text": "200 €"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "type": "text",
+                                              "text": " par an pour les 9 frais d'incidents bancaires suivants :"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "type": "element",
+                                          "name": "Liste",
+                                          "attributes": {
+                                            "type": "puce"
+                                          },
+                                          "children": [
+                                            {
+                                              "type": "element",
+                                              "name": "Item",
+                                              "children": [
+                                                {
+                                                  "type": "element",
+                                                  "name": "Paragraphe",
+                                                  "children": [
+                                                    {
+                                                      "type": "text",
+                                                      "text": "Frais d'opposition (blocage) de la carte par la banque"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "type": "element",
+                                              "name": "Item",
+                                              "children": [
+                                                {
+                                                  "type": "element",
+                                                  "name": "Paragraphe",
+                                                  "children": [
+                                                    {
+                                                      "type": "text",
+                                                      "text": "Frais de lettre d'information préalable pour chèque sans provision"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "type": "element",
+                                              "name": "Item",
+                                              "children": [
+                                                {
+                                                  "type": "element",
+                                                  "name": "Paragraphe",
+                                                  "children": [
+                                                    {
+                                                      "type": "text",
+                                                      "text": "Frais de lettre d'information pour compte débiteur non autorisé"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "type": "element",
+                                              "name": "Item",
+                                              "children": [
+                                                {
+                                                  "type": "element",
+                                                  "name": "Paragraphe",
+                                                  "children": [
+                                                    {
+                                                      "type": "text",
+                                                      "text": "Forfait de frais par chèque rejeté pour défaut de provision"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "type": "element",
+                                              "name": "Item",
+                                              "children": [
+                                                {
+                                                  "type": "element",
+                                                  "name": "Paragraphe",
+                                                  "children": [
+                                                    {
+                                                      "type": "text",
+                                                      "text": "Frais de rejet de prélèvement pour défaut de provision"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "type": "element",
+                                              "name": "Item",
+                                              "children": [
+                                                {
+                                                  "type": "element",
+                                                  "name": "Paragraphe",
+                                                  "children": [
+                                                    {
+                                                      "type": "text",
+                                                      "text": "Frais de non exécution de virement permanent pour défaut de provision"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "type": "element",
+                                              "name": "Item",
+                                              "children": [
+                                                {
+                                                  "type": "element",
+                                                  "name": "Paragraphe",
+                                                  "children": [
+                                                    {
+                                                      "type": "text",
+                                                      "text": "Commissions d'intervention"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "type": "element",
+                                              "name": "Item",
+                                              "children": [
+                                                {
+                                                  "type": "element",
+                                                  "name": "Paragraphe",
+                                                  "children": [
+                                                    {
+                                                      "type": "text",
+                                                      "text": "Frais suite à la notification signalée par la Banque de France d'une interdiction pour le client d'émettre des chèques"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "type": "element",
+                                              "name": "Item",
+                                              "children": [
+                                                {
+                                                  "type": "element",
+                                                  "name": "Paragraphe",
+                                                  "children": [
+                                                    {
+                                                      "type": "text",
+                                                      "text": "Frais pour déclaration à la Banque de France d'une décision de retrait de carte bancaire."
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "type": "element",
+                                          "name": "Paragraphe",
+                                          "children": [
+                                            {
+                                              "type": "text",
+                                              "text": "Les commissions d’intervention sont facturées au maximum "
                                             },
                                             {
                                               "type": "element",
@@ -2555,7 +2822,7 @@
                                             },
                                             {
                                               "type": "text",
-                                              "text": " par opération et de"
+                                              "text": " par opération et "
                                             },
                                             {
                                               "type": "element",
@@ -2585,7 +2852,7 @@
                                           "children": [
                                             {
                                               "type": "text",
-                                              "text": "\nClient ne bénéficiant pas d'une offre spécifique \"client fragile\""
+                                              "text": "\nClient n’ayant pas souscrit à l’offre spécifique \"client fragile\""
                                             }
                                           ]
                                         },
@@ -2595,7 +2862,7 @@
                                           "children": [
                                             {
                                               "type": "text",
-                                              "text": "Vous pouvez être facturé au maximum de "
+                                              "text": "Si vous êtes détecté comme client financièrement fragile par votre banque, elle doit automatiquement plafonner à "
                                             },
                                             {
                                               "type": "element",
@@ -2609,7 +2876,160 @@
                                             },
                                             {
                                               "type": "text",
-                                              "text": " par mois."
+                                              "text": " par mois le tarif des 9 frais d'incidents bancaires suivants :"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "type": "element",
+                                          "name": "Liste",
+                                          "attributes": {
+                                            "type": "puce"
+                                          },
+                                          "children": [
+                                            {
+                                              "type": "element",
+                                              "name": "Item",
+                                              "children": [
+                                                {
+                                                  "type": "element",
+                                                  "name": "Paragraphe",
+                                                  "children": [
+                                                    {
+                                                      "type": "text",
+                                                      "text": "Frais d'opposition (blocage) de la carte par la banque"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "type": "element",
+                                              "name": "Item",
+                                              "children": [
+                                                {
+                                                  "type": "element",
+                                                  "name": "Paragraphe",
+                                                  "children": [
+                                                    {
+                                                      "type": "text",
+                                                      "text": "Frais de lettre d'information préalable pour chèque sans provision"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "type": "element",
+                                              "name": "Item",
+                                              "children": [
+                                                {
+                                                  "type": "element",
+                                                  "name": "Paragraphe",
+                                                  "children": [
+                                                    {
+                                                      "type": "text",
+                                                      "text": "Frais de lettre d'information pour compte débiteur non autorisé"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "type": "element",
+                                              "name": "Item",
+                                              "children": [
+                                                {
+                                                  "type": "element",
+                                                  "name": "Paragraphe",
+                                                  "children": [
+                                                    {
+                                                      "type": "text",
+                                                      "text": "Forfait de frais par chèque rejeté pour défaut de provision"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "type": "element",
+                                              "name": "Item",
+                                              "children": [
+                                                {
+                                                  "type": "element",
+                                                  "name": "Paragraphe",
+                                                  "children": [
+                                                    {
+                                                      "type": "text",
+                                                      "text": "Frais de rejet de prélèvement pour défaut de provision"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "type": "element",
+                                              "name": "Item",
+                                              "children": [
+                                                {
+                                                  "type": "element",
+                                                  "name": "Paragraphe",
+                                                  "children": [
+                                                    {
+                                                      "type": "text",
+                                                      "text": "Frais de non exécution de virement permanent pour défaut de provision"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "type": "element",
+                                              "name": "Item",
+                                              "children": [
+                                                {
+                                                  "type": "element",
+                                                  "name": "Paragraphe",
+                                                  "children": [
+                                                    {
+                                                      "type": "text",
+                                                      "text": "Commissions d'intervention"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "type": "element",
+                                              "name": "Item",
+                                              "children": [
+                                                {
+                                                  "type": "element",
+                                                  "name": "Paragraphe",
+                                                  "children": [
+                                                    {
+                                                      "type": "text",
+                                                      "text": "Frais suite à la notification signalée par la Banque de France d'une interdiction pour le client d'émettre des chèques"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "type": "element",
+                                              "name": "Item",
+                                              "children": [
+                                                {
+                                                  "type": "element",
+                                                  "name": "Paragraphe",
+                                                  "children": [
+                                                    {
+                                                      "type": "text",
+                                                      "text": "Frais pour déclaration à la Banque de France d'une décision de retrait de carte bancaire."
+                                                    }
+                                                  ]
+                                                }
+                                              ]
                                             }
                                           ]
                                         }
@@ -2627,64 +3047,82 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "En cas de dépassement du découvert autorisé, vous risquez également de devoir payer des frais "
-                            },
+                              "text": "La banque peut aussi :"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Liste",
+                          "attributes": {
+                            "type": "puce"
+                          },
+                          "children": [
                             {
                               "type": "element",
-                              "name": "LienInterne",
-                              "attributes": {
-                                "LienPublication": "F18777",
-                                "type": "Fiche d'information conditionnée",
-                                "audience": "Particuliers"
-                              },
+                              "name": "Item",
                               "children": [
                                 {
-                                  "type": "text",
-                                  "text": "d'incidents de paiement"
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "vous inscrire au "
+                                    },
+                                    {
+                                      "type": "element",
+                                      "name": "LienInterne",
+                                      "attributes": {
+                                        "LienPublication": "F17608",
+                                        "type": "Fiche d'information conditionnée",
+                                        "audience": "Particuliers"
+                                      },
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "text": "fichiers des incidents de remboursement des crédits aux particuliers (FICP)"
+                                        }
+                                      ]
+                                    }
+                                  ]
                                 }
                               ]
                             },
                             {
-                              "type": "text",
-                              "text": ". La banque peut aussi décider de "
-                            },
-                            {
                               "type": "element",
-                              "name": "LienInterne",
-                              "attributes": {
-                                "LienPublication": "F31456",
-                                "type": "Fiche d'information conditionnée",
-                                "audience": "Particuliers"
-                              },
+                              "name": "Item",
                               "children": [
                                 {
-                                  "type": "text",
-                                  "text": "clôturer votre compte "
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "décider de "
+                                    },
+                                    {
+                                      "type": "element",
+                                      "name": "LienInterne",
+                                      "attributes": {
+                                        "LienPublication": "F31456",
+                                        "type": "Fiche d'information conditionnée",
+                                        "audience": "Particuliers"
+                                      },
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "text": "clôturer votre compte "
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "text": "."
+                                    }
+                                  ]
                                 }
                               ]
-                            },
-                            {
-                              "type": "text",
-                              "text": "et vous inscrire au "
-                            },
-                            {
-                              "type": "element",
-                              "name": "LienInterne",
-                              "attributes": {
-                                "LienPublication": "F17608",
-                                "type": "Fiche d'information conditionnée",
-                                "audience": "Particuliers"
-                              },
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "fichiers des incidents de remboursement des crédits aux particuliers (FICP)"
-                                }
-                              ]
-                            },
-                            {
-                              "type": "text",
-                              "text": "."
                             }
                           ]
                         }
@@ -4631,7 +5069,7 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Vous devrez payer les agios au taux prévu pour le découvert autorisé et des agios à un"
+                              "text": "Vous devrez payer les "
                             },
                             {
                               "type": "element",
@@ -4639,7 +5077,21 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": " taux majoré"
+                                  "text": "agios"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " au taux prévu pour le découvert autorisé et des "
+                            },
+                            {
+                              "type": "element",
+                              "name": "MiseEnEvidence",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "agios à un taux majoré"
                                 }
                               ]
                             },
@@ -4692,24 +5144,71 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Des frais de forçage et autres commissions d'intervention peuvent également vous être appliqués. Ils sont différents si vous avez souscrit ou non une offre à des services bancaires essentiels destinée aux "
+                              "text": "En cas de dépassement du découvert autorisé, vous risquez également de devoir payer des frais liés aux "
                             },
                             {
                               "type": "element",
-                              "name": "LienExterne",
+                              "name": "LienInterne",
                               "attributes": {
-                                "URL": "https://www.economie.gouv.fr/particuliers/gerer-mon-argent/gerer-mon-budget-et-mon-epargne/fragilite-financiere-une-offre-bancaire-specifique-pour-vous-aider"
+                                "LienPublication": "F18777",
+                                "type": "Fiche d'information conditionnée",
+                                "audience": "Particuliers"
                               },
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "clients en situation de fragilité financière"
+                                  "text": "incidents de paiement"
                                 }
                               ]
                             },
                             {
                               "type": "text",
-                              "text": "."
+                              "text": " et irrégularités de fonctionnement du compte. Des frais de forçage et autres "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienIntra",
+                              "attributes": {
+                                "LienID": "R79765",
+                                "type": "Définition de glossaire"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "commissions d'intervention"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " peuvent être prélevés."
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Leur montant est encadré par des plafonds qui varient selon votre situation : si vous êtes un client classique, ou si vous êtes identifié par votre banque comme un "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienExterne",
+                              "attributes": {
+                                "URL": "https://www.banque-france.fr/fr/a-votre-service/particuliers/connaitre-pratiques-bancaires-assurance/compte-frais/le-plafonnement-des-frais-bancaires-et-loffre-clientele-fragile"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "client en situation de fragilité financière"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": ", ayant souscrit ou non à l’offre spécifique « client fragile » (OCF)."
                             }
                           ]
                         },
@@ -4775,7 +5274,7 @@
                                   "children": [
                                     {
                                       "type": "text",
-                                      "text": "\nCas général"
+                                      "text": "\nClient classique"
                                     }
                                   ]
                                 },
@@ -4785,7 +5284,7 @@
                                   "children": [
                                     {
                                       "type": "text",
-                                      "text": "Vous pouvez être facturé au maximum de "
+                                      "text": "Les commissions d’intervention sont facturées au maximum "
                                     },
                                     {
                                       "type": "element",
@@ -4799,7 +5298,7 @@
                                     },
                                     {
                                       "type": "text",
-                                      "text": " par opération et de "
+                                      "text": " par opération et "
                                     },
                                     {
                                       "type": "element",
@@ -4835,6 +5334,39 @@
                                 },
                                 {
                                   "type": "element",
+                                  "name": "Introduction",
+                                  "children": [
+                                    {
+                                      "type": "element",
+                                      "name": "Paragraphe",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "text": "Si vous êtes détecté comme client financièrement fragile par votre banque, elle doit vous proposer de souscrire à l’"
+                                        },
+                                        {
+                                          "type": "element",
+                                          "name": "LienExterne",
+                                          "attributes": {
+                                            "URL": "https://www.economie.gouv.fr/particuliers/gerer-mon-argent/gerer-mon-budget-et-mon-epargne/fragilite-financiere-une-offre-bancaire-specifique-pour-vous-aider"
+                                          },
+                                          "children": [
+                                            {
+                                              "type": "text",
+                                              "text": "offre spécifique « client fragile » (OCF)"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "type": "text",
+                                          "text": ". Vous êtes libre de l’accepter ou non."
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "element",
                                   "name": "BlocCas",
                                   "attributes": {
                                     "affichage": "radio"
@@ -4860,7 +5392,198 @@
                                           "children": [
                                             {
                                               "type": "text",
-                                              "text": "Vous pouvez être facturé au maximum de "
+                                              "text": "L’offre spécifique « client fragile » (OCF) est une mesure de protection qui comprend des services bancaires minimum. Dans le cadre de cette offre, si vous l’acceptez, vous serez facturé au maximum "
+                                            },
+                                            {
+                                              "type": "element",
+                                              "name": "Valeur",
+                                              "children": [
+                                                {
+                                                  "type": "text",
+                                                  "text": "20 €"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "type": "text",
+                                              "text": " par mois et "
+                                            },
+                                            {
+                                              "type": "element",
+                                              "name": "Valeur",
+                                              "children": [
+                                                {
+                                                  "type": "text",
+                                                  "text": "200 €"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "type": "text",
+                                              "text": " par an pour les 9 frais d'incidents bancaires suivants :"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "type": "element",
+                                          "name": "Liste",
+                                          "attributes": {
+                                            "type": "puce"
+                                          },
+                                          "children": [
+                                            {
+                                              "type": "element",
+                                              "name": "Item",
+                                              "children": [
+                                                {
+                                                  "type": "element",
+                                                  "name": "Paragraphe",
+                                                  "children": [
+                                                    {
+                                                      "type": "text",
+                                                      "text": "Frais d'opposition (blocage) de la carte par la banque"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "type": "element",
+                                              "name": "Item",
+                                              "children": [
+                                                {
+                                                  "type": "element",
+                                                  "name": "Paragraphe",
+                                                  "children": [
+                                                    {
+                                                      "type": "text",
+                                                      "text": "Frais de lettre d'information préalable pour chèque sans provision"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "type": "element",
+                                              "name": "Item",
+                                              "children": [
+                                                {
+                                                  "type": "element",
+                                                  "name": "Paragraphe",
+                                                  "children": [
+                                                    {
+                                                      "type": "text",
+                                                      "text": "Frais de lettre d'information pour compte débiteur non autorisé"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "type": "element",
+                                              "name": "Item",
+                                              "children": [
+                                                {
+                                                  "type": "element",
+                                                  "name": "Paragraphe",
+                                                  "children": [
+                                                    {
+                                                      "type": "text",
+                                                      "text": "Forfait de frais par chèque rejeté pour défaut de provision"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "type": "element",
+                                              "name": "Item",
+                                              "children": [
+                                                {
+                                                  "type": "element",
+                                                  "name": "Paragraphe",
+                                                  "children": [
+                                                    {
+                                                      "type": "text",
+                                                      "text": "Frais de rejet de prélèvement pour défaut de provision"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "type": "element",
+                                              "name": "Item",
+                                              "children": [
+                                                {
+                                                  "type": "element",
+                                                  "name": "Paragraphe",
+                                                  "children": [
+                                                    {
+                                                      "type": "text",
+                                                      "text": "Frais de non exécution de virement permanent pour défaut de provision"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "type": "element",
+                                              "name": "Item",
+                                              "children": [
+                                                {
+                                                  "type": "element",
+                                                  "name": "Paragraphe",
+                                                  "children": [
+                                                    {
+                                                      "type": "text",
+                                                      "text": "Commissions d'intervention"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "type": "element",
+                                              "name": "Item",
+                                              "children": [
+                                                {
+                                                  "type": "element",
+                                                  "name": "Paragraphe",
+                                                  "children": [
+                                                    {
+                                                      "type": "text",
+                                                      "text": "Frais suite à la notification signalée par la Banque de France d'une interdiction pour le client d'émettre des chèques"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "type": "element",
+                                              "name": "Item",
+                                              "children": [
+                                                {
+                                                  "type": "element",
+                                                  "name": "Paragraphe",
+                                                  "children": [
+                                                    {
+                                                      "type": "text",
+                                                      "text": "Frais pour déclaration à la Banque de France d'une décision de retrait de carte bancaire."
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "type": "element",
+                                          "name": "Paragraphe",
+                                          "children": [
+                                            {
+                                              "type": "text",
+                                              "text": "Les commissions d’intervention sont facturées au maximum "
                                             },
                                             {
                                               "type": "element",
@@ -4874,7 +5597,7 @@
                                             },
                                             {
                                               "type": "text",
-                                              "text": " par opération et de"
+                                              "text": " par opération et "
                                             },
                                             {
                                               "type": "element",
@@ -4904,7 +5627,7 @@
                                           "children": [
                                             {
                                               "type": "text",
-                                              "text": "\nClient ne bénéficiant pas d'une offre spécifique \"client fragile\""
+                                              "text": "\nClient n’ayant pas souscrit à l’offre spécifique \"client fragile\""
                                             }
                                           ]
                                         },
@@ -4914,7 +5637,7 @@
                                           "children": [
                                             {
                                               "type": "text",
-                                              "text": "Vous pouvez être facturé au maximum de "
+                                              "text": "Si vous êtes détecté comme client financièrement fragile par votre banque, elle doit automatiquement plafonner à "
                                             },
                                             {
                                               "type": "element",
@@ -4928,7 +5651,160 @@
                                             },
                                             {
                                               "type": "text",
-                                              "text": " par mois."
+                                              "text": " par mois le tarif des 9 frais d'incidents bancaires suivants :"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "type": "element",
+                                          "name": "Liste",
+                                          "attributes": {
+                                            "type": "puce"
+                                          },
+                                          "children": [
+                                            {
+                                              "type": "element",
+                                              "name": "Item",
+                                              "children": [
+                                                {
+                                                  "type": "element",
+                                                  "name": "Paragraphe",
+                                                  "children": [
+                                                    {
+                                                      "type": "text",
+                                                      "text": "Frais d'opposition (blocage) de la carte par la banque"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "type": "element",
+                                              "name": "Item",
+                                              "children": [
+                                                {
+                                                  "type": "element",
+                                                  "name": "Paragraphe",
+                                                  "children": [
+                                                    {
+                                                      "type": "text",
+                                                      "text": "Frais de lettre d'information préalable pour chèque sans provision"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "type": "element",
+                                              "name": "Item",
+                                              "children": [
+                                                {
+                                                  "type": "element",
+                                                  "name": "Paragraphe",
+                                                  "children": [
+                                                    {
+                                                      "type": "text",
+                                                      "text": "Frais de lettre d'information pour compte débiteur non autorisé"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "type": "element",
+                                              "name": "Item",
+                                              "children": [
+                                                {
+                                                  "type": "element",
+                                                  "name": "Paragraphe",
+                                                  "children": [
+                                                    {
+                                                      "type": "text",
+                                                      "text": "Forfait de frais par chèque rejeté pour défaut de provision"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "type": "element",
+                                              "name": "Item",
+                                              "children": [
+                                                {
+                                                  "type": "element",
+                                                  "name": "Paragraphe",
+                                                  "children": [
+                                                    {
+                                                      "type": "text",
+                                                      "text": "Frais de rejet de prélèvement pour défaut de provision"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "type": "element",
+                                              "name": "Item",
+                                              "children": [
+                                                {
+                                                  "type": "element",
+                                                  "name": "Paragraphe",
+                                                  "children": [
+                                                    {
+                                                      "type": "text",
+                                                      "text": "Frais de non exécution de virement permanent pour défaut de provision"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "type": "element",
+                                              "name": "Item",
+                                              "children": [
+                                                {
+                                                  "type": "element",
+                                                  "name": "Paragraphe",
+                                                  "children": [
+                                                    {
+                                                      "type": "text",
+                                                      "text": "Commissions d'intervention"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "type": "element",
+                                              "name": "Item",
+                                              "children": [
+                                                {
+                                                  "type": "element",
+                                                  "name": "Paragraphe",
+                                                  "children": [
+                                                    {
+                                                      "type": "text",
+                                                      "text": "Frais suite à la notification signalée par la Banque de France d'une interdiction pour le client d'émettre des chèques"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "type": "element",
+                                              "name": "Item",
+                                              "children": [
+                                                {
+                                                  "type": "element",
+                                                  "name": "Paragraphe",
+                                                  "children": [
+                                                    {
+                                                      "type": "text",
+                                                      "text": "Frais pour déclaration à la Banque de France d'une décision de retrait de carte bancaire."
+                                                    }
+                                                  ]
+                                                }
+                                              ]
                                             }
                                           ]
                                         }
@@ -4946,64 +5822,82 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "En cas de dépassement du découvert autorisé, vous risquez également de devoir payer des frais "
-                            },
+                              "text": "La banque peut aussi :"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Liste",
+                          "attributes": {
+                            "type": "puce"
+                          },
+                          "children": [
                             {
                               "type": "element",
-                              "name": "LienInterne",
-                              "attributes": {
-                                "LienPublication": "F18777",
-                                "type": "Fiche d'information conditionnée",
-                                "audience": "Particuliers"
-                              },
+                              "name": "Item",
                               "children": [
                                 {
-                                  "type": "text",
-                                  "text": "d'incidents de paiement"
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "vous inscrire au "
+                                    },
+                                    {
+                                      "type": "element",
+                                      "name": "LienInterne",
+                                      "attributes": {
+                                        "LienPublication": "F17608",
+                                        "type": "Fiche d'information conditionnée",
+                                        "audience": "Particuliers"
+                                      },
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "text": "fichiers des incidents de remboursement des crédits aux particuliers (FICP)"
+                                        }
+                                      ]
+                                    }
+                                  ]
                                 }
                               ]
                             },
                             {
-                              "type": "text",
-                              "text": ". La banque peut aussi décider de "
-                            },
-                            {
                               "type": "element",
-                              "name": "LienInterne",
-                              "attributes": {
-                                "LienPublication": "F31456",
-                                "type": "Fiche d'information conditionnée",
-                                "audience": "Particuliers"
-                              },
+                              "name": "Item",
                               "children": [
                                 {
-                                  "type": "text",
-                                  "text": "clôturer votre compte"
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "décider de "
+                                    },
+                                    {
+                                      "type": "element",
+                                      "name": "LienInterne",
+                                      "attributes": {
+                                        "LienPublication": "F31456",
+                                        "type": "Fiche d'information conditionnée",
+                                        "audience": "Particuliers"
+                                      },
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "text": "clôturer votre compte "
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "text": "."
+                                    }
+                                  ]
                                 }
                               ]
-                            },
-                            {
-                              "type": "text",
-                              "text": " et vous inscrire au "
-                            },
-                            {
-                              "type": "element",
-                              "name": "LienInterne",
-                              "attributes": {
-                                "LienPublication": "F17608",
-                                "type": "Fiche d'information conditionnée",
-                                "audience": "Particuliers"
-                              },
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "fichiers des incidents de remboursement des crédits aux particuliers (FICP)"
-                                }
-                              ]
-                            },
-                            {
-                              "type": "text",
-                              "text": "."
                             }
                           ]
                         }
@@ -5807,41 +6701,6 @@
           "name": "PourEnSavoirPlus",
           "attributes": {
             "type": "Information pratique",
-            "ID": "R47183",
-            "URL": "https://www.banque-france.fr/fr/a-votre-service/particuliers/connaitre-pratiques-bancaires-assurance/compte-frais/les-frais-bancaires",
-            "audience": "Particuliers"
-          },
-          "children": [
-            {
-              "type": "element",
-              "name": "Titre",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Frais bancaires"
-                }
-              ]
-            },
-            {
-              "type": "element",
-              "name": "Source",
-              "attributes": {
-                "ID": "R34551"
-              },
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Assurance Banque Épargne Info Service"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "element",
-          "name": "PourEnSavoirPlus",
-          "attributes": {
-            "type": "Information pratique",
             "ID": "R2925",
             "URL": "https://www.banque-france.fr/fr/a-votre-service/particuliers/connaitre-pratiques-bancaires-assurance/credit/taux-usure",
             "audience": "Particuliers"
@@ -5902,6 +6761,76 @@
                 {
                   "type": "text",
                   "text": "Legifrance"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "PourEnSavoirPlus",
+          "attributes": {
+            "type": "Information pratique",
+            "ID": "R47183",
+            "URL": "https://www.banque-france.fr/fr/a-votre-service/particuliers/connaitre-pratiques-bancaires-assurance/compte-frais/les-frais-bancaires",
+            "audience": "Particuliers"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Frais bancaires"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Source",
+              "attributes": {
+                "ID": "R34551"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Assurance Banque Épargne Info Service"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "PourEnSavoirPlus",
+          "attributes": {
+            "type": "Information pratique",
+            "ID": "R79110",
+            "URL": "https://www.banque-france.fr/fr/a-votre-service/particuliers/connaitre-pratiques-bancaires-assurance/compte-frais/le-plafonnement-des-frais-bancaires-et-loffre-clientele-fragile",
+            "audience": "Particuliers"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Plafonnement des frais bancaires et offre clientèle fragile"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Source",
+              "attributes": {
+                "ID": "R30618"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Banque de France"
                 }
               ]
             }

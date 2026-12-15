@@ -3976,7 +3976,7 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "À partir de cette décision, "
+                              "text": "À partir de cette décision ("
                             },
                             {
                               "type": "element",
@@ -3994,7 +3994,7 @@
                             },
                             {
                               "type": "text",
-                              "text": " ou implicite, vous avez "
+                              "text": " ou implicite), vous avez "
                             },
                             {
                               "type": "element",
@@ -8471,7 +8471,7 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "À partir de cette décision, "
+                              "text": "À partir de cette décision ("
                             },
                             {
                               "type": "element",
@@ -8489,7 +8489,7 @@
                             },
                             {
                               "type": "text",
-                              "text": " ou implicite, vous avez "
+                              "text": " ou implicite), vous avez "
                             },
                             {
                               "type": "element",

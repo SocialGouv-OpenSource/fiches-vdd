@@ -79,7 +79,7 @@
           "children": [
             {
               "type": "text",
-              "text": "modified 2025-06-19"
+              "text": "modified 2026-12-11"
             }
           ]
         },
@@ -119,7 +119,7 @@
           "children": [
             {
               "type": "text",
-              "text": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042777406, https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006070158/LEGISCTA000042771190/, https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000046000401"
+              "text": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042777406, https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006070158/LEGISCTA000042771190/, https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006070158/LEGISCTA000042773130/, https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006070158/LEGISCTA000042773234/, https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042774461/, https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042946753"
             }
           ]
         },
@@ -472,7 +472,35 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "L'interdiction administrative du territoire (IAT) permet d'empêcher un étranger d'entrer en France lorsque sa présence constitue un danger grave (activités terroristes notamment). Elle est prononcée par le ministre de l'intérieur. L'interdiction peut prendre fin de différentes façons. L'autorité administrative peut à tout moment supprimer l'interdiction. L'étranger peut en demander la levée après un délai d'un an. Nous vous présentons les informations à connaître."
+                      "text": "L'interdiction administrative du territoire (IAT) est une mesure administrative prononcée par le ministre de l'intérieur. Elle "
+                    },
+                    {
+                      "type": "element",
+                      "name": "MiseEnEvidence",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "permet d'empêcher un étranger d'entrer en France"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": " lorsque sa présence constitue un "
+                    },
+                    {
+                      "type": "element",
+                      "name": "MiseEnEvidence",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "danger grave"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": " (activités terroristes notamment). L'interdiction peut prendre fin de différentes façons. L'autorité administrative peut à tout moment supprimer l'interdiction. L'étranger peut en demander la levée après un délai d'1 an. Nous vous présentons les informations à connaître."
                     }
                   ]
                 }
@@ -486,21 +514,15 @@
           "children": [
             {
               "type": "element",
-              "name": "Chapitre",
+              "name": "ANoter",
               "children": [
                 {
                   "type": "element",
                   "name": "Titre",
                   "children": [
                     {
-                      "type": "element",
-                      "name": "Paragraphe",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "En quoi consiste une IAT ?"
-                        }
-                      ]
+                      "type": "text",
+                      "text": "À noter"
                     }
                   ]
                 },
@@ -510,81 +532,59 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "L'interdiction administrative du territoire (IAT) est une mesure administrative prononcée par le ministre de l'intérieur."
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Elle permet d'empêcher un étranger d'entrer en France lorsque sa présence constitue un danger grave (activités terroristes notamment)."
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "ANoter",
-                  "children": [
+                      "text": "L'IAT se distingue de "
+                    },
                     {
                       "type": "element",
-                      "name": "Titre",
+                      "name": "LienInterne",
+                      "attributes": {
+                        "LienPublication": "F2782",
+                        "type": "Fiche d'information conditionnée",
+                        "audience": "Particuliers"
+                      },
                       "children": [
                         {
                           "type": "text",
-                          "text": "À noter"
+                          "text": "l'interdiction de retour sur le territoire français"
                         }
                       ]
                     },
                     {
+                      "type": "text",
+                      "text": " (mesure administrative) et de "
+                    },
+                    {
                       "type": "element",
-                      "name": "Paragraphe",
+                      "name": "LienInterne",
+                      "attributes": {
+                        "LienPublication": "F2784",
+                        "type": "Fiche d'information conditionnée",
+                        "audience": "Particuliers"
+                      },
                       "children": [
                         {
                           "type": "text",
-                          "text": "L'IAT se distingue de "
-                        },
-                        {
-                          "type": "element",
-                          "name": "LienInterne",
-                          "attributes": {
-                            "LienPublication": "F2782",
-                            "type": "Fiche d'information conditionnée",
-                            "audience": "Particuliers"
-                          },
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "l'interdiction de retour sur le territoire français"
-                            }
-                          ]
-                        },
-                        {
-                          "type": "text",
-                          "text": " (mesure administrative) et de "
-                        },
-                        {
-                          "type": "element",
-                          "name": "LienInterne",
-                          "attributes": {
-                            "LienPublication": "F2784",
-                            "type": "Fiche d'information conditionnée",
-                            "audience": "Particuliers"
-                          },
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "l'interdiction du territoire français "
-                            }
-                          ]
-                        },
-                        {
-                          "type": "text",
-                          "text": "(mesure judiciaire), qui concernent un étranger déjà entré en France."
+                          "text": "l'interdiction du territoire français"
                         }
                       ]
+                    },
+                    {
+                      "type": "text",
+                      "text": " (mesure judiciaire), qui concernent un étranger "
+                    },
+                    {
+                      "type": "element",
+                      "name": "MiseEnEvidence",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "déjà entré"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": " en France."
                     }
                   ]
                 }
@@ -604,7 +604,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Qui est concerné par l'IAT ?"
+                          "text": "Qui est concerné par une interdiction administrative du territoire (IAT) ?"
                         }
                       ]
                     }
@@ -643,7 +643,25 @@
                     },
                     {
                       "type": "text",
-                      "text": " dont la présence en France constituerait une menace grave pour l'ordre public, la sécurité intérieure ou les relations internationales de la France."
+                      "text": " dont la présence en France constituerait une menace grave pour l'"
+                    },
+                    {
+                      "type": "element",
+                      "name": "LienIntra",
+                      "attributes": {
+                        "LienID": "R50177",
+                        "type": "Définition de glossaire"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "ordre public"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": ", la sécurité intérieure ou les relations internationales de la France."
                     }
                   ]
                 },
@@ -691,7 +709,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Quelle est la procédure pour une IAT ?"
+                          "text": "Comment est pronnoncée une interdiction administrative du territoire (IAT) ?"
                         }
                       ]
                     }
@@ -741,31 +759,113 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "La décision est argumentée. Elle ne l'est pas si des considérations relevant de la sûreté de l'État s'y opposent."
+                      "text": "La décision est "
+                    },
+                    {
+                      "type": "element",
+                      "name": "LienIntra",
+                      "attributes": {
+                        "LienID": "R73255",
+                        "type": "Définition de glossaire"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "motivée"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": " sauf si des considérations relevant de la sûreté de l'État s'y opposent."
                     }
                   ]
                 },
                 {
                   "type": "element",
-                  "name": "ANoter",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Si l'étranger est entré en France alors que la décision d'IAT prononcée antérieurement ne lui avait pas déjà été notifiée, il est procédé à cette notification sur le territoire national. La notification se fait soit à la frontière si l’étranger fait l'objet d'un contrôle alors qu'il se présente à l'entrée sur le territoire, soit en cas de découverte de l’étranger alors qu'il se trouve sur le territoire national)."
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "L’interdiction du territoire s’accompagne de l’inscription de l’intéressé dans les 2 fichiers suivants :"
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Liste",
+                  "attributes": {
+                    "type": "puce"
+                  },
                   "children": [
                     {
                       "type": "element",
-                      "name": "Titre",
+                      "name": "Item",
                       "children": [
                         {
-                          "type": "text",
-                          "text": "À noter"
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "LienInterne",
+                              "attributes": {
+                                "LienPublication": "F34830",
+                                "type": "Fiche d'information conditionnée",
+                                "audience": "Particuliers"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Fichier des personnes recherchées"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " (FPR)"
+                            }
+                          ]
                         }
                       ]
                     },
                     {
                       "type": "element",
-                      "name": "Paragraphe",
+                      "name": "Item",
                       "children": [
                         {
-                          "type": "text",
-                          "text": "Si l'étranger est entré en France alors que l'IAT prononcée antérieurement ne lui avait pas déjà été notifiée, la notification intervient en France."
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "LienIntra",
+                              "attributes": {
+                                "LienID": "R15873",
+                                "type": "Définition de glossaire"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Système d’information Schengen"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " (SIS)."
+                            }
+                          ]
                         }
                       ]
                     }
@@ -787,7 +887,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Quels sont les effets de l'IAT ?"
+                          "text": "Quels sont les effets d’une interdiction administrative du territoire (IAT) ?"
                         }
                       ]
                     }
@@ -800,6 +900,16 @@
                     {
                       "type": "text",
                       "text": "L'interdiction s'applique en métropole et en outre-mer."
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Ensuite, les règles sont différentes selon la situation :"
                     }
                   ]
                 },
@@ -844,6 +954,34 @@
                                 {
                                   "type": "text",
                                   "text": "refuser l'entrée en France"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": "."
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Néanmoins, il ne peut être empêché de solliciter une "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienIntra",
+                              "attributes": {
+                                "LienID": "R59358",
+                                "type": "Définition de glossaire"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "protection internationale"
                                 }
                               ]
                             },
@@ -898,6 +1036,24 @@
                                 {
                                   "type": "text",
                                   "text": "assignation à résidence"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " ou son placement en "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienIntra",
+                              "attributes": {
+                                "LienID": "R73026",
+                                "type": "Définition de glossaire"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "rétention administrative"
                                 }
                               ]
                             },
@@ -1010,7 +1166,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Un recours est-il possible en cas d'IAT ?"
+                          "text": "Un recours est-il possible en cas d'interdiction administrative du territoire (IAT) ?"
                         }
                       ]
                     }
@@ -1165,7 +1321,53 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Comment l'IAT prend-elle fin ?"
+                          "text": "Comment la violation de l’interdiction administrative du territoire (IAT) est-elle sanctionnée ?"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "La violation de l’IAT est sanctionnée pénalement d’1 an d’emprisonnement et"
+                    },
+                    {
+                      "type": "element",
+                      "name": "Valeur",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": " 3 750 €"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": " d’amende."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Chapitre",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Titre",
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Comment l'interdiction administrative du territoire (IAT) prend-elle fin ?"
                         }
                       ]
                     }
@@ -1300,8 +1502,8 @@
           "name": "Reference",
           "attributes": {
             "type": "Texte de référence",
-            "URL": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000046000401",
-            "ID": "R18735"
+            "URL": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006070158/LEGISCTA000042773130/",
+            "ID": "R40397"
           },
           "children": [
             {
@@ -1310,7 +1512,101 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Code de justice administrative : article R312-18"
+                  "text": "Code de l'entrée et du séjour des étrangers et du droit d'asile : articles L731-1 à L731-5"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Complement",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Assignation à résidence"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Reference",
+          "attributes": {
+            "type": "Texte de référence",
+            "URL": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006070158/LEGISCTA000042773234/",
+            "ID": "R41244"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Code de l'entrée et du séjour des étrangers et du droit d'asile : articles L741-1 à L741-9"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Complement",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Rétention administrative"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Reference",
+          "attributes": {
+            "type": "Texte de référence",
+            "URL": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042774461/",
+            "ID": "R79237",
+            "langue": "fr"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Code de l’entrée et du séjour des étrangers et du droit d’asile : article L824-3"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Complement",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Manquement à l’exécution d’une IAT"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Reference",
+          "attributes": {
+            "type": "Texte de référence",
+            "URL": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042946753",
+            "ID": "R80034"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Code de justice administrative : article R312-8"
                 }
               ]
             },
@@ -1321,6 +1617,41 @@
                 {
                   "type": "text",
                   "text": "Compétence du tribunal administratif de Paris : article R312-8"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Definition",
+          "attributes": {
+            "ID": "R50177"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Ordre public"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Texte",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Ensemble des règles et principes fondamentaux du droit"
+                    }
+                  ]
                 }
               ]
             }
@@ -1400,6 +1731,111 @@
           "type": "element",
           "name": "Definition",
           "attributes": {
+            "ID": "R73255"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Décision motivée (par une autorité)"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Texte",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Obligation pour une autorité (le maire par exemple) d'expliquer les raisons pour lesquelles il a pris cette décision"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Definition",
+          "attributes": {
+            "ID": "R15873"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Système d'information Schengen (SIS)"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Texte",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Fichier européen permettant aux forces de l'ordre et magistrats des pays de l'espace Schengen d'avoir des informations sur des personnes recherchées (fugitifs, personnes disparues, etc.). Les étrangers refusés à l'entrée d'un pays de l'espace Schengen sont également inscrits dans ce fichier."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Definition",
+          "attributes": {
+            "ID": "R59358"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Protection internationale - Etranger"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Texte",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Comprend le statut de réfugié et la protection subsidiaire"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Definition",
+          "attributes": {
             "ID": "R11446"
           },
           "children": [
@@ -1424,6 +1860,41 @@
                     {
                       "type": "text",
                       "text": "Décision de l'administration ou d'un juge qui oblige un étranger à résider dans un lieu déterminé et à se présenter régulièrement aux services de police ou de gendarmerie"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Definition",
+          "attributes": {
+            "ID": "R73026"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Rétention administrative"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Texte",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Décision de l’administration visant à organiser l’éloignement d’une personne étrangère en situation irrégulière. Le juge des libertés et de la détention (JLD) intervient pour contrôler la légalité de la mesure et décider de prolonger la rétention ou libérer l’étranger."
                     }
                   ]
                 }

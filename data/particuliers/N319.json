@@ -2375,7 +2375,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Quelle autorisation d'urbanisme faut-il déposer pour installer une fenêtre de toit ?"
+                  "text": "Quelles sont les règles d’urbanisme à respecter pour installer une fenêtre de toit ?"
                 }
               ]
             }
@@ -2395,7 +2395,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Quelle autorisation d'urbanisme déposer pour faire des travaux de réparation de toiture ?"
+                  "text": "Quelles sont les règles d’urbanisme à respecter pour faire des travaux de réparation de toiture ?"
                 }
               ]
             }
@@ -2515,7 +2515,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Quelle autorisation d'urbanisme déposer pour faire un agrandissement extérieur ou une surélévation ?"
+                  "text": "Quelles sont les règles d'urbanisme à respecter pour agrandir par l’extérieur ou surélever une construction existante ?"
                 }
               ]
             }
@@ -2555,7 +2555,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Quelle autorisation d'urbanisme faut-il déposer pour ravaler ou repeindre une façade ?"
+                  "text": "Quelles sont les règles d’urbanisme à respecter pour ravaler ou repeindre une façade ?"
                 }
               ]
             }
@@ -2755,7 +2755,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Faut-il une autorisation d'urbanisme pour construire un balcon ?"
+                  "text": "Quelles sont les règles d’urbanisme à respecter pour construire un balcon ?"
                 }
               ]
             }

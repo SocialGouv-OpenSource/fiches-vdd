@@ -403,8 +403,28 @@
                                 },
                                 {
                                   "type": "text",
-                                  "text": " : 69.20Z / "
+                                  "text": " : 69.20Z /"
                                 },
+                                {
+                                  "type": "element",
+                                  "name": "MiseEnEvidence",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Code APE en 2027 : "
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "text": "69.20Y"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
                                 {
                                   "type": "element",
                                   "name": "MiseEnEvidence",

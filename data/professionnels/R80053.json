@@ -1,5 +1,5 @@
 {
-  "id": "R77469",
+  "id": "R80053",
   "children": [
     {
       "type": "element",
@@ -7,10 +7,11 @@
       "attributes": {
         "xmlns:dc": "http://purl.org/dc/elements/1.1/",
         "xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
-        "ID": "R77469",
-        "type": "Simulateur",
+        "ID": "R80053",
+        "type": "Modèle de document",
         "xsi:noNamespaceSchemaLocation": "../Schemas/3.4/ServiceComplementaire.xsd",
-        "spUrl": "https://www.service-public.gouv.fr/particuliers/vosdroits/R77469"
+        "spUrl": "https://entreprendre.service-public.gouv.fr/vosdroits/R80053",
+        "profilsPro": "tout"
       },
       "children": [
         {
@@ -19,7 +20,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Calculer la distance domicile-travail"
+              "text": "Registre de police à remplir par le revendeur d’objets mobiliers"
             }
           ]
         },
@@ -35,21 +36,11 @@
         },
         {
           "type": "element",
-          "name": "dc:subject",
-          "children": [
-            {
-              "type": "text",
-              "text": "Transports - Mobilité"
-            }
-          ]
-        },
-        {
-          "type": "element",
           "name": "dc:description",
           "children": [
             {
               "type": "text",
-              "text": "Attention : le simulateur est actuellement indisponible."
+              "text": "Le revendeur d’objets mobiliers (brocanteur, antiquaire, etc) doit tenir un registre de police chaque jour. Il inscrit chaque bien d’occasion acheté, échangé ou reçu avec la date de l’achat, du dépôt ou de l’échange du bien. Il comporte aussi la description précise de l’objet et le nom, prénom ou dénomination sociale du vendeur ou du déposant, ainsi que le prix d’achat. Le registre de police est ensuite déposé à la mairie du lieu de la manifestation dans les 8 jours après la vente. Attention : Seul le modèle de registre figurant en annexe I est à remplir."
             }
           ]
         },
@@ -69,7 +60,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Service Public / Direction de l'information légale et administrative (Premier ministre)"
+              "text": "Entreprendre Service Public / Direction de l'information légale et administrative (Premier ministre)"
             }
           ]
         },
@@ -79,7 +70,7 @@
           "children": [
             {
               "type": "text",
-              "text": "modified 2026-06-24"
+              "text": "modified 2026-12-10"
             }
           ]
         },
@@ -89,7 +80,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Simulateur"
+              "text": "Modèle de document"
             }
           ]
         },
@@ -109,7 +100,7 @@
           "children": [
             {
               "type": "text",
-              "text": "R77469"
+              "text": "R80053"
             }
           ]
         },
@@ -149,7 +140,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Simulateur"
+              "text": "Modèle de document"
             }
           ]
         },
@@ -159,7 +150,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Particuliers"
+              "text": "Professionnels"
             }
           ]
         },
@@ -181,12 +172,12 @@
               "type": "element",
               "name": "Niveau",
               "attributes": {
-                "ID": "Particuliers"
+                "ID": "Professionnels"
               },
               "children": [
                 {
                   "type": "text",
-                  "text": "Accueil particuliers"
+                  "text": "Accueil professionnels"
                 }
               ]
             },
@@ -208,42 +199,13 @@
               "type": "element",
               "name": "Niveau",
               "attributes": {
-                "ID": "R77469",
-                "type": "Simulateur"
+                "ID": "R80053",
+                "type": "Modèle de document"
               },
               "children": [
                 {
                   "type": "text",
-                  "text": "Calculer la distance domicile-travail"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "element",
-          "name": "Theme",
-          "attributes": {
-            "ID": "N19812"
-          },
-          "children": [
-            {
-              "type": "element",
-              "name": "Titre",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Transports - Mobilité"
-                }
-              ]
-            },
-            {
-              "type": "element",
-              "name": "Audience",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Particuliers"
+                  "text": "Registre de police à remplir par le revendeur d’objets mobiliers"
                 }
               ]
             }
@@ -258,8 +220,56 @@
               "name": "Paragraphe",
               "children": [
                 {
+                  "type": "text",
+                  "text": "Le revendeur d’objets mobiliers (brocanteur, antiquaire, etc) doit tenir un registre de police chaque jour. Il inscrit chaque bien d’occasion acheté, échangé ou reçu avec la date de l’achat, du dépôt ou de l’échange du bien. Il comporte aussi la description précise de l’objet et le nom, prénom ou dénomination sociale du vendeur ou du déposant, ainsi que le prix d’achat."
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Paragraphe",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Le registre de police est ensuite déposé à la "
+                },
+                {
                   "type": "element",
                   "name": "MiseEnEvidence",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "mairie"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": " du lieu de la manifestation dans les "
+                },
+                {
+                  "type": "element",
+                  "name": "MiseEnEvidence",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "8 jours après la vente"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Attention",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Titre",
                   "children": [
                     {
                       "type": "text",
@@ -268,22 +278,28 @@
                   ]
                 },
                 {
-                  "type": "text",
-                  "text": " : le simulateur est actuellement "
-                },
-                {
                   "type": "element",
-                  "name": "MiseEnEvidence",
+                  "name": "Paragraphe",
                   "children": [
                     {
                       "type": "text",
-                      "text": "indisponible"
+                      "text": "Seul le modèle de registre "
+                    },
+                    {
+                      "type": "element",
+                      "name": "MiseEnEvidence",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "figurant en annexe I"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": " est à remplir."
                     }
                   ]
-                },
-                {
-                  "type": "text",
-                  "text": "."
                 }
               ]
             }
@@ -293,38 +309,16 @@
           "type": "element",
           "name": "LienWeb",
           "attributes": {
-            "URL": "https://www.primealaconversion.gouv.fr/dboneco/#/calculateur/distance"
-          }
-        },
-        {
-          "type": "element",
-          "name": "FicheLiee",
-          "attributes": {
-            "ID": "F39280",
-            "audience": "Particuliers",
-            "type": "Fiche d'information conditionnée"
+            "URL": "https://www.legifrance.gouv.fr/jorf/id/JORFARTI000041920615"
           },
           "children": [
             {
               "type": "element",
-              "name": "Titre",
+              "name": "Source",
               "children": [
                 {
                   "type": "text",
-                  "text": "Location sociale de voitures électriques (Leasing social 2026)"
-                }
-              ]
-            },
-            {
-              "type": "element",
-              "name": "Dossier",
-              "attributes": {
-                "ID": "N18131"
-              },
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Mesures antipollution"
+                  "text": "Legifrance"
                 }
               ]
             }

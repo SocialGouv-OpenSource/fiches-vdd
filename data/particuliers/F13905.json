@@ -19,7 +19,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Un demandeur d’emploi est-il remboursé de ses frais de santé en cas de maladie ?"
+              "text": "Un demandeur d’emploi est-il remboursé de ses frais de santé en cas de maladie ou de maternité ?"
             }
           ]
         },
@@ -49,7 +49,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Si vous êtes au chômage, vous continuez à avoir droit au remboursement de vos frais de santé en cas de maladie."
+              "text": "Au chômage, un demandeur d’emploi continue à avoir droit au remboursement des frais de santé en cas de maladie ou de maternité."
             }
           ]
         },
@@ -79,7 +79,7 @@
           "children": [
             {
               "type": "text",
-              "text": "modified 2025-09-05"
+              "text": "modified 2026-12-11"
             }
           ]
         },
@@ -246,7 +246,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Un demandeur d’emploi est-il remboursé de ses frais de santé en cas de maladie ?"
+                  "text": "Un demandeur d’emploi est-il remboursé de ses frais de santé en cas de maladie ou de maternité ?"
                 }
               ]
             }
@@ -668,7 +668,7 @@
                 },
                 {
                   "type": "text",
-                  "text": "."
+                  "text": " et régulière."
                 }
               ]
             },
@@ -795,7 +795,296 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "Vous pouvez prouver votre résidence en France par tout moyen."
+                      "text": "Cette règle n’est pas applicable pour les "
+                    },
+                    {
+                      "type": "element",
+                      "name": "LienIntra",
+                      "attributes": {
+                        "LienID": "R13146",
+                        "type": "Définition de glossaire"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "ayants droit"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": " mineurs dans les cas prévus par les conventions internationales et les règlements européens. Vous pouvez vous rapprocher du Cleiss pour en savoir plus."
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "OuSAdresser",
+                  "attributes": {
+                    "ID": "R121",
+                    "sve": "non",
+                    "type": "National"
+                  },
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "Titre",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Centre des liaisons européennes et internationales de sécurité sociale (Cleiss)"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Texte",
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Informations générales sur la Sécurité sociale à l'étranger et aide aux démarches des particuliers"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Chapitre",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Titre",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Par téléphone"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "MiseEnEvidence",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "+33 (0) 1 45 26 33 41"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Permanence téléphonique :"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Liste",
+                              "attributes": {
+                                "type": "puce"
+                              },
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Item",
+                                  "children": [
+                                    {
+                                      "type": "element",
+                                      "name": "Paragraphe",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "text": "Le lundi de 9h à 12h30"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "element",
+                                  "name": "Item",
+                                  "children": [
+                                    {
+                                      "type": "element",
+                                      "name": "Paragraphe",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "text": "Le mardi de 13h30 à 16h30"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "element",
+                                  "name": "Item",
+                                  "children": [
+                                    {
+                                      "type": "element",
+                                      "name": "Paragraphe",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "text": "Le mercredi de 9h à 12h30"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "element",
+                                  "name": "Item",
+                                  "children": [
+                                    {
+                                      "type": "element",
+                                      "name": "Paragraphe",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "text": "Le jeudi de 13h30 à 16h30"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "element",
+                                  "name": "Item",
+                                  "children": [
+                                    {
+                                      "type": "element",
+                                      "name": "Paragraphe",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "text": "Le vendredi de 13h30 à 16h30"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Chapitre",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Titre",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Par messagerie"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Accès au "
+                                },
+                                {
+                                  "type": "element",
+                                  "name": "LienExterne",
+                                  "attributes": {
+                                    "URL": "https://www.cleiss.fr/presentation/contact.html"
+                                  },
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "formulaire de contact"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Chapitre",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Titre",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Par courrier"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Centre des Liaisons Européennes et Internationales de Sécurité Sociale"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "44 rue Armand Carrel"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "93100 Montreuil"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
                     }
                   ]
                 }
@@ -803,56 +1092,50 @@
             },
             {
               "type": "element",
-              "name": "Attention",
+              "name": "Paragraphe",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Vous pouvez prouver votre résidence en France par tout moyen."
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Paragraphe",
               "children": [
                 {
                   "type": "element",
-                  "name": "Titre",
+                  "name": "MiseEnEvidence",
                   "children": [
                     {
                       "type": "text",
-                      "text": "Attention"
+                      "text": "Si vous êtes étranger"
                     }
                   ]
                 },
                 {
+                  "type": "text",
+                  "text": ", vous devez, en plus, être en situation régulière au regard de la "
+                },
+                {
                   "type": "element",
-                  "name": "Paragraphe",
+                  "name": "LienInterne",
+                  "attributes": {
+                    "LienPublication": "N110",
+                    "type": "Dossier",
+                    "audience": "Particuliers"
+                  },
                   "children": [
                     {
-                      "type": "element",
-                      "name": "MiseEnEvidence",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "Si vous êtes étranger"
-                        }
-                      ]
-                    },
-                    {
                       "type": "text",
-                      "text": ", vous devez, en plus, être en situation régulière au regard de la "
-                    },
-                    {
-                      "type": "element",
-                      "name": "LienInterne",
-                      "attributes": {
-                        "LienPublication": "N110",
-                        "type": "Dossier",
-                        "audience": "Particuliers"
-                      },
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "législation sur le séjour des étrangers en France"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "text",
-                      "text": "."
+                      "text": "législation sur le séjour des étrangers en France"
                     }
                   ]
+                },
+                {
+                  "type": "text",
+                  "text": "."
                 }
               ]
             }
@@ -1159,6 +1442,41 @@
                 {
                   "type": "text",
                   "text": "Caisse nationale d'assurance maladie (Cnam)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Definition",
+          "attributes": {
+            "ID": "R13146"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Ayant droit (pour la Sécurité sociale)"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Texte",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Personne qui tient son droit à l'assurance maladie-maternité du fait de ses liens avec un assuré"
+                    }
+                  ]
                 }
               ]
             }

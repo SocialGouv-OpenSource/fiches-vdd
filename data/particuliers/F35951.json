@@ -2810,7 +2810,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Demande de remboursement du malus CO2 et du malus masse des véhicules de tourisme pour les personnes ayant 3 enfants à charge ou plus - Véhicules immatriculés en 2024 et en 2025"
+                  "text": "Demande de remboursement du malus CO2 et du malus masse des véhicules de tourisme pour les personnes ayant 3 enfants à charge ou plus"
                 }
               ]
             },
@@ -2824,6 +2824,21 @@
                 {
                   "type": "text",
                   "text": "Ministère chargé des finances"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "NoticeLiee",
+              "attributes": {
+                "ID": "R72256",
+                "URL": "https://www.impots.gouv.fr/sites/default/files/formulaires/1712-sd/2025/1712-sd_5186.pdf",
+                "type": "Notice"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Notice pour remplir la demande de remboursement partiel du malus CO2 et/ou du malus masse des véhicules de tourisme pour les personnes ayant 3 enfants à charge ou plus"
                 }
               ]
             }

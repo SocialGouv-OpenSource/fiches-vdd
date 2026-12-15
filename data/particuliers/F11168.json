@@ -79,7 +79,7 @@
           "children": [
             {
               "type": "text",
-              "text": "modified 2024-05-21"
+              "text": "modified 2026-12-10"
             }
           ]
         },
@@ -388,7 +388,7 @@
                 },
                 {
                   "type": "text",
-                  "text": ". Elle lui permet de faire venir sa famille en France : époux (ou épouse) et/ou enfants mineurs."
+                  "text": ". Elle lui permet de faire venir sa famille en France : son épouse ou époux et/ou ses enfants mineurs."
                 }
               ]
             },
@@ -590,6 +590,10 @@
                               "text": "talent"
                             }
                           ]
+                        },
+                        {
+                          "type": "text",
+                          "text": "."
                         }
                       ]
                     }

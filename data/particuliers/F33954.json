@@ -660,44 +660,6 @@
                       "text": " pour une réponse adaptée à votre état de santé : avis médical, prescription, consultation, orientation vers d’autres professionnels. Ainsi, si votre votre médecin traitant n’est pas disponible, vous pouvez accéder à distance à un professionnel de santé."
                     }
                   ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Réservé jusqu’alors aux urgences médicales, le "
-                    },
-                    {
-                      "type": "element",
-                      "name": "MiseEnEvidence",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "15"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "text",
-                      "text": " devient "
-                    },
-                    {
-                      "type": "element",
-                      "name": "MiseEnEvidence",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "aussi"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "text",
-                      "text": " le numéro du Service d'accès aux soins (SAS)."
-                    }
-                  ]
                 }
               ]
             }

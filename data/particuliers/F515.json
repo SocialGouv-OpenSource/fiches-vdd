@@ -530,7 +530,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Inaptitude physique"
+                          "text": "Inaptitude physique définitive à occuper votre emploi"
                         }
                       ]
                     }
@@ -546,7 +546,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Insuffisance professionnelle : l’insuffisance professionnelle se caractérise par l'inaptitude d'un agent à exercer normalement les fonctions pour lesquelles il a été engagé. L'insuffisance professionnelle peut notamment se caractériser par l'absence de rigueur dans l'exécution des tâches, la lenteur et la médiocrité du travail réalisé, l'incapacité de travailler en équipe, etc."
+                          "text": "Insuffisance professionnelle : elle se caractérise par l'inaptitude d'un agent à exercer normalement les fonctions pour lesquelles il a été engagé (par exemple, absence de rigueur dans l'exécution des tâches, lenteur et médiocrité du travail réalisé, incapacité de travailler en équipe)"
                         }
                       ]
                     }
@@ -641,7 +641,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Impossibilité de vous réemployer à la fin d’un congé non rémunéré"
+                          "text": "Impossibilité de vous réemployer à la fin d’un congé non rémunéré (par exemple, congé de solidarité familiale, congé de proche aidant, congé pour élever un enfant de moins de 12 ans, congé pour convenances personnelles)"
                         }
                       ]
                     }
@@ -657,7 +657,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Transfert d'activité."
+                          "text": "Transfert d’activité de votre employeur public à un autre employeur public dans le cadre d'un service public administratif."
                         }
                       ]
                     }
@@ -10789,125 +10789,6 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Proposition de reclassement"
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "Paragraphe",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "Votre licenciement ne peut être prononcé que lorsque votre reclassement dans un autre emploi n'est pas possible."
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "Paragraphe",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "Lorsque vous êtes en "
-                        },
-                        {
-                          "type": "element",
-                          "name": "LienInterne",
-                          "attributes": {
-                            "LienPublication": "R2454",
-                            "type": "Sigle"
-                          },
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "CDD"
-                            }
-                          ]
-                        },
-                        {
-                          "type": "text",
-                          "text": ", l'emploi de reclassement est proposé pour la période restant à courir avant la date de fin de votre contrat."
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "Paragraphe",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "Le reclassement s’effectue sur un emploi de même "
-                        },
-                        {
-                          "type": "element",
-                          "name": "LienInterne",
-                          "attributes": {
-                            "LienPublication": "F12344",
-                            "type": "Fiche Question-réponse conditionnée",
-                            "audience": "Particuliers"
-                          },
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "catégorie hiérarchique"
-                            }
-                          ]
-                        },
-                        {
-                          "type": "text",
-                          "text": " ou en l’absence d’emploi vacant, sur un emploi de catégorie hiérarchique inférieure, avec votre accord."
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "Paragraphe",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "Le reclassement s’effectue sur un emploi relevant de la même autorité que celle qui vous a recruté."
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "Paragraphe",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "L'offre de reclassement est écrite et précise."
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "Paragraphe",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "L'emploi proposé doit être compatible avec vos compétences professionnelles."
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "SousChapitre",
-                  "children": [
-                    {
-                      "type": "element",
-                      "name": "Titre",
-                      "children": [
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
                               "text": "Entretien préalable"
                             }
                           ]
@@ -13653,7 +13534,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Modèle de certificat de travail"
+                  "text": "Établir un certificat de travail"
                 }
               ]
             },

@@ -79,7 +79,7 @@
           "children": [
             {
               "type": "text",
-              "text": "modified 2025-06-26"
+              "text": "modified 2026-12-11"
             }
           ]
         },
@@ -624,7 +624,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "l'entretien professionnel"
+                          "text": "l'entretien de parcours professionnel"
                         }
                       ]
                     },
@@ -975,13 +975,13 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "l'évaluation du travail accompl"
+                          "text": "l'évaluation du travail accompli"
                         }
                       ]
                     },
                     {
                       "type": "text",
-                      "text": "i par le salarié."
+                      "text": " par le salarié."
                     }
                   ]
                 },

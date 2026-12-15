@@ -6071,317 +6071,40 @@
                   ]
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "VoirAussi",
+          "attributes": {
+            "important": "non"
+          },
+          "children": [
             {
               "type": "element",
-              "name": "Chapitre",
+              "name": "Fiche",
+              "attributes": {
+                "ID": "F39809",
+                "audience": "Particuliers"
+              },
               "children": [
                 {
                   "type": "element",
                   "name": "Titre",
                   "children": [
                     {
-                      "type": "element",
-                      "name": "Paragraphe",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "Qu'est-ce que la journée de solidarité pour un salarié ?"
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
                       "type": "text",
-                      "text": "La journée de solidarité consiste en une journée de travail supplémentaire. Elle est destinée au financement d'actions en faveur de l'autonomie des personnes âgées ou handicapées."
+                      "text": "Journée de solidarité d’un salarié"
                     }
                   ]
                 },
                 {
                   "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "La journée de solidarité prend la forme d'une journée de travail supplémentaire par an non rémunérée."
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Elle peut prévoir :"
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Liste",
+                  "name": "Theme",
                   "attributes": {
-                    "type": "puce"
+                    "ID": "N19806"
                   },
-                  "children": [
-                    {
-                      "type": "element",
-                      "name": "Item",
-                      "children": [
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "Soit le travail d'un jour férié précédemment chômé autre que le 1"
-                            },
-                            {
-                              "type": "element",
-                              "name": "Exposant",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "er"
-                                }
-                              ]
-                            },
-                            {
-                              "type": "text",
-                              "text": " mai (le lundi de Pentecôte, par exemple)"
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "Item",
-                      "children": [
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "Soit le travail d'une journée de "
-                            },
-                            {
-                              "type": "element",
-                              "name": "LienInterne",
-                              "attributes": {
-                                "LienPublication": "F34151",
-                                "type": "Fiche d'information conditionnée",
-                                "audience": "Particuliers"
-                              },
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "RTT"
-                                }
-                              ]
-                            },
-                            {
-                              "type": "text",
-                              "text": " prévue dans le cadre d'un accord d'aménagement du temps de travail"
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "Item",
-                      "children": [
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "Soit tout autre mode d'organisation permettant le travail de 7 heures précédemment non travaillées (travailler un samedi, par exemple)."
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Les conditions d'accomplissement de cette journée sont fixées :"
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Liste",
-                  "attributes": {
-                    "type": "puce"
-                  },
-                  "children": [
-                    {
-                      "type": "element",
-                      "name": "Item",
-                      "children": [
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "Soit la "
-                            },
-                            {
-                              "type": "element",
-                              "name": "LienIntra",
-                              "attributes": {
-                                "LienID": "R59273",
-                                "type": "Définition de glossaire"
-                              },
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "convention collective"
-                                }
-                              ]
-                            },
-                            {
-                              "type": "text",
-                              "text": " ou par un "
-                            },
-                            {
-                              "type": "element",
-                              "name": "LienIntra",
-                              "attributes": {
-                                "LienID": "R61906",
-                                "type": "Définition de glossaire"
-                              },
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "accord de branche"
-                                }
-                              ]
-                            },
-                            {
-                              "type": "text",
-                              "text": " ou un accord d'entreprise ou d'établissement"
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "Item",
-                      "children": [
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "Soit, en l'absence de convention ou d'accord, par l'employeur après consultation du "
-                            },
-                            {
-                              "type": "element",
-                              "name": "LienInterne",
-                              "attributes": {
-                                "LienPublication": "F34474",
-                                "type": "Fiche d'information conditionnée",
-                                "audience": "Professionnels"
-                              },
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "comité social et économique (CSE)"
-                                }
-                              ]
-                            },
-                            {
-                              "type": "text",
-                              "text": "."
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Les heures de travail effectuées durant la journée de solidarité ne sont pas rémunérés :"
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Liste",
-                  "attributes": {
-                    "type": "puce"
-                  },
-                  "children": [
-                    {
-                      "type": "element",
-                      "name": "Item",
-                      "children": [
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "Soit 7 heures non rémunérées au maximum pour les salariés mensualisés, réduites proportionnellement à la durée contractuelle en cas de travail à temps partiel,"
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "Item",
-                      "children": [
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "Soit une journée de travail au maximum pour le salarié qui travaille au forfait jours."
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Les heures travaillées durant la journée de solidarité ne sont pas considérées comme des heures supplémentaires."
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "ANoter",
                   "children": [
                     {
                       "type": "element",
@@ -6389,63 +6112,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "À noter"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "Paragraphe",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "En Alsace-Moselle, la journée de solidarité ne peut pas être accomplie les 25 et 26 décembre, ni le jour du Vendredi Saint."
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Complement",
-                  "children": [
-                    {
-                      "type": "element",
-                      "name": "Titre",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "Savoir ce qui se passe si le salarié a déjà effectué la journée de solidarité"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "Paragraphe",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "En raison d'un changement d'employeur, un salarié peut avoir déjà effectué un jour supplémentaire de travail durant l'année en cours dans le cadre de la journée de solidarité."
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "Paragraphe",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "Dans ce cas, s'il est amené à effectuer une nouvelle journée de solidarité, les heures travaillées sont rémunérées et considérées comme des heures supplémentaires. Ces heures donnent lieu à contrepartie obligatoire sous forme de repos."
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "Paragraphe",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "Le salarié peut refuser d'exécuter cette journée supplémentaire de travail sans que ce refus constitue une faute ou un motif de licenciement."
+                          "text": "Travail - Formation"
                         }
                       ]
                     }
@@ -6656,7 +6323,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Code du travail : articles L3121-32 et L3121-34"
+                  "text": "Code du travail : articles L3121-32 à L3121-34"
                 }
               ]
             },

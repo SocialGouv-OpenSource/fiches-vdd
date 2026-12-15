@@ -2403,6 +2403,33 @@
                               ]
                             }
                           ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Pour être accompagné par votre Opco concernant l'aide à l'embauche d'un alternant, vous pouvez utiliser le "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienExterne",
+                              "attributes": {
+                                "URL": "https://conseillers-entreprises.service-public.gouv.fr/aide-entreprise/accueil/demande/recruter?mtm_campaign=entreprendre&mtm_kwd=F23556-fiche-contenu"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Service Public Conseillers entreprises"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": ". Il permet d'être rappelé directement par le conseiller compétent au sein de votre Opco pour vous aider dans votre démarche."
+                            }
+                          ]
                         }
                       ]
                     },

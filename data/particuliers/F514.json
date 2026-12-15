@@ -79,7 +79,7 @@
           "children": [
             {
               "type": "text",
-              "text": "modified 2026-10-09"
+              "text": "modified 2026-12-11"
             }
           ]
         },
@@ -475,7 +475,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "Les motifs pour lesquels un fonctionnaire, stagiaire ou titulaire, peut être licencié sont énumérés par la loi. Et la procédure que doit suivre l'administration employeur diffère selon le motif invoqué. Nous vous présentons la réglementation applicable selon votre fonction publique d'appartenance (État - FPE, territoriale - FPT, hospitalière - FPH)."
+                      "text": "Les motifs pour lesquels un fonctionnaire stagiaire ou titulaire peut être licencié sont énumérés par la loi. La procédure que doit suivre l'administration employeur diffère selon le motif invoqué. Nous vous présentons la réglementation applicable selon votre fonction publique d'appartenance (État - FPE, territoriale - FPT, hospitalière - FPH)."
                     }
                   ]
                 }
@@ -591,7 +591,7 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "Insuffisance professionnelle : elle consiste en l'incapacité à exercer les fonctions correspondant à un grade par rapport aux capacités que l'administration est en droit d'attendre d'un fonctionnaire de ce grade. L'insuffisance professionnelle peut notamment se caractériser par l'absence de rigueur dans l'exécution des tâches, la lenteur et la médiocrité du travail réalisé, l'incapacité de travailler en équipe, etc."
+                                          "text": "Insuffisance professionnelle : elle consiste en l'incapacité à exercer les fonctions correspondant à un grade par rapport aux capacités que l'administration est en droit d'attendre d'un fonctionnaire de ce grade (par exemple, absence de rigueur dans l'exécution des tâches, lenteur et médiocrité du travail réalisé, incapacité de travailler en équipe)"
                                         }
                                       ]
                                     }
@@ -635,7 +635,7 @@
                                   "children": [
                                     {
                                       "type": "text",
-                                      "text": "Le licenciement d'un enseignant peut aussi intervenir après refus du poste proposé en vue de sa réintégration à la suite de son placement en position de non-activité pour poursuivre ou parfaire des études d'intérêt professionnel."
+                                      "text": "Le licenciement d'un enseignant peut aussi intervenir après le refus du poste proposé en vue de sa réintégration à la suite de son placement en position de non-activité pour poursuivre ou parfaire des études d'intérêt professionnel."
                                     }
                                   ]
                                 }
@@ -1136,12 +1136,12 @@
                                                   "text": "CAP"
                                                 }
                                               ]
-                                            },
-                                            {
-                                              "type": "text",
-                                              "text": "."
                                             }
                                           ]
+                                        },
+                                        {
+                                          "type": "text",
+                                          "text": "."
                                         }
                                       ]
                                     },
@@ -1276,7 +1276,7 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "Insuffisance professionnelle : l’insuffisance professionnelle consiste en l'incapacité à exercer les fonctions correspondant à un grade par rapport aux capacités que l'administration est en droit d'attendre d'un fonctionnaire de ce grade. L'insuffisance professionnelle peut notamment se caractériser par l'absence de rigueur dans l'exécution des tâches, la lenteur et la médiocrité du travail réalisé, l'incapacité de travailler en équipe, etc."
+                                          "text": "Insuffisance professionnelle : l’insuffisance professionnelle consiste en l'incapacité à exercer les fonctions correspondant à un grade par rapport aux capacités que l'administration est en droit d'attendre d'un fonctionnaire de ce grade (par exemple, absence de rigueur dans l'exécution des tâches, lenteur et médiocrité du travail réalisé, incapacité de travailler en équipe)"
                                         }
                                       ]
                                     }
@@ -1631,7 +1631,7 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "Insuffisance professionnelle : elle consiste en l'incapacité à exercer les fonctions correspondant à un grade par rapport aux capacités que l'administration est en droit d'attendre d'un fonctionnaire de ce grade. L'insuffisance professionnelle peut notamment se caractériser par l'absence de rigueur dans l'exécution des tâches, la lenteur et la médiocrité du travail réalisé, l'incapacité de travailler en équipe, etc."
+                                          "text": "Insuffisance professionnelle : elle consiste en l'incapacité à exercer les fonctions correspondant à un grade par rapport aux capacités que l'administration est en droit d'attendre d'un fonctionnaire de ce grade (par exemple, absence de rigueur dans l'exécution des tâches, lenteur et médiocrité du travail réalisé, incapacité de travailler en équipe)"
                                         }
                                       ]
                                     }
@@ -1795,12 +1795,12 @@
                                                   "text": "CAP"
                                                 }
                                               ]
-                                            },
-                                            {
-                                              "type": "text",
-                                              "text": "."
                                             }
                                           ]
+                                        },
+                                        {
+                                          "type": "text",
+                                          "text": "."
                                         }
                                       ]
                                     },
@@ -2159,25 +2159,7 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "Lorsque vous êtes pris en charge par un centre de gestion ou par le "
-                                        },
-                                        {
-                                          "type": "element",
-                                          "name": "LienInterne",
-                                          "attributes": {
-                                            "LienPublication": "R24435",
-                                            "type": "Sigle"
-                                          },
-                                          "children": [
-                                            {
-                                              "type": "text",
-                                              "text": "CNFPT"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "type": "text",
-                                          "text": " notamment à la suite de la "
+                                          "text": "Lorsque vous êtes pris en charge par un centre de gestion ou par le CNFPT notamment à la suite de la "
                                         },
                                         {
                                           "type": "element",
@@ -2390,7 +2372,7 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "Insuffisance professionnelle : l’insuffisance professionnelle consiste en l'incapacité à exercer les fonctions correspondant à un grade par rapport aux capacités que l'administration est en droit d'attendre d'un fonctionnaire de ce grade. L'insuffisance professionnelle peut notamment se caractériser par l'absence de rigueur dans l'exécution des tâches, la lenteur et la médiocrité du travail réalisé, l'incapacité de travailler en équipe, etc."
+                                          "text": "Insuffisance professionnelle : l’insuffisance professionnelle consiste en l'incapacité à exercer les fonctions correspondant à un grade par rapport aux capacités que l'administration est en droit d'attendre d'un fonctionnaire de ce grade (par exemple, absence de rigueur dans l'exécution des tâches, lenteur et médiocrité du travail réalisé, incapacité de travailler en équipe)"
                                         }
                                       ]
                                     }
@@ -2745,7 +2727,7 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "Insuffisance professionnelle : elle consiste en l'incapacité à exercer les fonctions correspondant à un grade par rapport aux capacités que l'administration est en droit d'attendre d'un fonctionnaire de ce grade. L'insuffisance professionnelle peut notamment se caractériser par l'absence de rigueur dans l'exécution des tâches, la lenteur et la médiocrité du travail réalisé, l'incapacité de travailler en équipe, etc."
+                                          "text": "Insuffisance professionnelle : elle consiste en l'incapacité à exercer les fonctions correspondant à un grade par rapport aux capacités que l'administration est en droit d'attendre d'un fonctionnaire de ce grade (par exemple, absence de rigueur dans l'exécution des tâches, lenteur et médiocrité du travail réalisé, incapacité de travailler en équipe)."
                                         }
                                       ]
                                     }
@@ -3172,7 +3154,7 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "Insuffisance professionnelle : l’insuffisance professionnelle consiste en l'incapacité à exercer les fonctions correspondant à un grade par rapport aux capacités que l'administration est en droit d'attendre d'un fonctionnaire de ce grade. L'insuffisance professionnelle peut notamment se caractériser par l'absence de rigueur dans l'exécution des tâches, la lenteur et la médiocrité du travail réalisé, l'incapacité de travailler en équipe, etc."
+                                          "text": "Insuffisance professionnelle : l’insuffisance professionnelle consiste en l'incapacité à exercer les fonctions correspondant à un grade par rapport aux capacités que l'administration est en droit d'attendre d'un fonctionnaire de ce grade (par exemple, absence de rigueur dans l'exécution des tâches, lenteur et médiocrité du travail réalisé, incapacité de travailler en équipe)"
                                         }
                                       ]
                                     }
@@ -3936,6 +3918,26 @@
                       "text": "Centre national de la fonction publique territoriale"
                     }
                   ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "QuestionReponse",
+          "attributes": {
+            "ID": "F39877",
+            "audience": "Particuliers"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Qu'est-ce qu'un abandon de poste par un agent public ?"
                 }
               ]
             }

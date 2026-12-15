@@ -79,7 +79,7 @@
           "children": [
             {
               "type": "text",
-              "text": "modified 2026-12-03"
+              "text": "modified 2026-12-11"
             }
           ]
         },
@@ -475,7 +475,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "Vous souhaitez installer ou construire une piscine. Selon votre projet (ses caractéristiques, ses dimensions, son lieu d’implantation), vous devez déposer soit un permis de construire ou une déclaration préalable, soit vous en êtes dispensé. Dans certains cas, vous devez aussi respecter des règles relatives au voisinage, à la copropriété ou au lotissement. Nous vous présentons les étapes de la démarche qui varient si votre piscine est "
+                      "text": "Vous souhaitez installer ou construire une piscine ? Selon votre projet (ses caractéristiques, ses dimensions, son lieu d’implantation), vous devez déposer soit un permis de construire ou une déclaration préalable, soit vous en êtes dispensé. Dans certains cas, vous devez aussi respecter des règles concernant le voisinage, la copropriété ou le lotissement. Nous vous présentons les étapes de la démarche qui varient si votre piscine est "
                     },
                     {
                       "type": "element",
@@ -1053,7 +1053,7 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "L’autorisation d’urbanisme à demander ou la dispense d’autorisation dépend de la surface du bassin de votre piscine."
+                                          "text": "L’autorisation d’urbanisme à demander ou la dispense d’autorisation dépend de la surface du bassin de votre piscine :"
                                         }
                                       ]
                                     }
@@ -1090,7 +1090,7 @@
                                               "children": [
                                                 {
                                                   "type": "text",
-                                                  "text": "L’autorisation d’urbanisme à demander ou la dispense d’autorisation varie si votre piscine est couverte ou non et de la hauteur de sa couverture."
+                                                  "text": "L’autorisation d’urbanisme à demander ou la dispense d’autorisation varie si votre piscine est couverte ou non et de la hauteur de sa couverture :"
                                                 }
                                               ]
                                             }
@@ -1168,7 +1168,21 @@
                                                     },
                                                     {
                                                       "type": "text",
-                                                      "text": " pour la couverture uniquement."
+                                                      "text": " pour la "
+                                                    },
+                                                    {
+                                                      "type": "element",
+                                                      "name": "MiseEnEvidence",
+                                                      "children": [
+                                                        {
+                                                          "type": "text",
+                                                          "text": "couverture"
+                                                        }
+                                                      ]
+                                                    },
+                                                    {
+                                                      "type": "text",
+                                                      "text": " uniquement."
                                                     }
                                                   ]
                                                 }
@@ -1202,7 +1216,7 @@
                                               "children": [
                                                 {
                                                   "type": "text",
-                                                  "text": "L’autorisation d’urbanisme à demander ou la dispense d’autorisation varie si votre piscine est couverte ou non et de la hauteur de sa couverture."
+                                                  "text": "L’autorisation d’urbanisme à demander ou la dispense d’autorisation varie si votre piscine est couverte ou non et de la hauteur de sa couverture :"
                                                 }
                                               ]
                                             }
@@ -1382,7 +1396,7 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "L’autorisation d’urbanisme à demander dépend de la surface du bassin de votre piscine."
+                                          "text": "L’autorisation d’urbanisme à demander dépend de la surface du bassin de votre piscine :"
                                         }
                                       ]
                                     }
@@ -1464,7 +1478,7 @@
                                               "children": [
                                                 {
                                                   "type": "text",
-                                                  "text": "L’autorisation d’urbanisme à demander ou la dispense d’autorisation varie si votre piscine est couverte ou non et de la hauteur de sa couverture."
+                                                  "text": "L’autorisation d’urbanisme à demander ou la dispense d’autorisation varie si votre piscine est couverte ou non et de la hauteur de sa couverture :"
                                                 }
                                               ]
                                             }
@@ -2920,7 +2934,7 @@
                                                 },
                                                 {
                                                   "type": "text",
-                                                  "text": " selon que votre projet porte sur une maison individuelle ou un autre type de bâtiment."
+                                                  "text": " : l’un concernant les projets de ou sur une maison individuelle et ses annexes, l’autre pour tous les autres bâtiments (immeuble collectif, bâtiment agricole ou commercial,...)."
                                                 }
                                               ]
                                             }
@@ -2943,7 +2957,7 @@
                                                   "children": [
                                                     {
                                                       "type": "text",
-                                                      "text": "\nPermis de construire pour une maison individuelle et/ou ses annexes (PCMI)"
+                                                      "text": "\nPC pour une maison individuelle et/ou ses annexes (PCMI)"
                                                     }
                                                   ]
                                                 },
@@ -3163,7 +3177,7 @@
                                                   "children": [
                                                     {
                                                       "type": "text",
-                                                      "text": "\nPermis de construire (autre que portant sur une maison individuelle ou ses annexes)"
+                                                      "text": "\nPC pour les autres bâtiments et/ou leurs annexes"
                                                     }
                                                   ]
                                                 },
@@ -4201,7 +4215,7 @@
                                     },
                                     {
                                       "type": "text",
-                                      "text": " à votre propriétaire. Sinon, il peut exiger la remise en l'état des lieux, à vos frais, lors de votre départ définitif. Il peut aussi garder les transformations sans vous indemniser."
+                                      "text": " à votre propriétaire."
                                     }
                                   ]
                                 }
@@ -4361,25 +4375,7 @@
                                     },
                                     {
                                       "type": "text",
-                                      "text": " le prévoient, vous devez demander l’autorisation de l’assemblée générale des membres de l’association syndicale de propriétaires ("
-                                    },
-                                    {
-                                      "type": "element",
-                                      "name": "LienInterne",
-                                      "attributes": {
-                                        "LienPublication": "R66069",
-                                        "type": "Sigle"
-                                      },
-                                      "children": [
-                                        {
-                                          "type": "text",
-                                          "text": "ASP"
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "type": "text",
-                                      "text": ") . Dans ce cas, la procédure (forme de la demande, majorité de vote...) est précisée dans les statuts."
+                                      "text": " le prévoient, vous devez demander l’autorisation de l’assemblée générale des membres de l’association syndicale de propriétaires (ASP) . Dans ce cas, la procédure (forme de la demande, majorité de vote...) est précisée dans les statuts."
                                     }
                                   ]
                                 }
@@ -4418,17 +4414,7 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "À compter du dépôt de votre dossier, la mairie a 1 mois pour vous signaler s’il est incomplet. Si c’est le cas, vous avez 3 mois pour le compléter, sinon votre demande est rejetée."
-                            }
-                          ]
-                        },
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "Lorsque votre dossier est complet, le délai de réponse de la mairie est différent selon l’autorisation d’urbanisme :"
+                              "text": "Lorsque votre dossier est complet, le délai de réponse de la mairie est différent selon l’autorisation d’urbanisme demandée :"
                             }
                           ]
                         },
@@ -4519,8 +4505,19 @@
                                       "name": "Paragraphe",
                                       "children": [
                                         {
-                                          "type": "text",
-                                          "text": "Déclaration préalable (DP)"
+                                          "type": "element",
+                                          "name": "LienInterne",
+                                          "attributes": {
+                                            "LienPublication": "F17578",
+                                            "type": "Fiche d'information conditionnée",
+                                            "audience": "Particuliers"
+                                          },
+                                          "children": [
+                                            {
+                                              "type": "text",
+                                              "text": "Déclaration préalable (DP)"
+                                            }
+                                          ]
                                         }
                                       ]
                                     }
@@ -4560,8 +4557,23 @@
                                       "name": "Paragraphe",
                                       "children": [
                                         {
+                                          "type": "element",
+                                          "name": "LienInterne",
+                                          "attributes": {
+                                            "LienPublication": "F1986",
+                                            "type": "Fiche d'information conditionnée",
+                                            "audience": "Particuliers"
+                                          },
+                                          "children": [
+                                            {
+                                              "type": "text",
+                                              "text": "Permis de construire (PC)"
+                                            }
+                                          ]
+                                        },
+                                        {
                                           "type": "text",
-                                          "text": "Permis de construire (PC) pour une maison individuelle ou ses annexes"
+                                          "text": " portant sur une maison individuelle ou ses annexes"
                                         }
                                       ]
                                     }
@@ -4601,8 +4613,23 @@
                                       "name": "Paragraphe",
                                       "children": [
                                         {
+                                          "type": "element",
+                                          "name": "LienInterne",
+                                          "attributes": {
+                                            "LienPublication": "F1986",
+                                            "type": "Fiche d'information conditionnée",
+                                            "audience": "Particuliers"
+                                          },
+                                          "children": [
+                                            {
+                                              "type": "text",
+                                              "text": "Permis de construire (PC)"
+                                            }
+                                          ]
+                                        },
+                                        {
                                           "type": "text",
-                                          "text": "PC portant sur un autre projet qu’une maison individuelle"
+                                          "text": " portant sur un autre bâtiment"
                                         }
                                       ]
                                     }
@@ -4630,6 +4657,16 @@
                         },
                         {
                           "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Si votre dossier est incomplet, la mairie a 1 mois pour vous le signaler. Vous avez alors 3 mois pour le compléter sinon votre demande est rejetée."
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
                           "name": "Attention",
                           "children": [
                             {
@@ -4648,7 +4685,7 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "À compter du dépôt de votre dossier, la mairie a 1 mois pour vous "
+                                  "text": "À compter du dépôt de votre dossier, la mairie a aussi, dans certains cas, 1 mois pour vous "
                                 },
                                 {
                                   "type": "element",
@@ -4666,7 +4703,7 @@
                                 },
                                 {
                                   "type": "text",
-                                  "text": " un délai de réponse plus long. C’est le cas par exemple, si vous êtes dans dans le périmètre d'un ​​"
+                                  "text": " un délai de réponse plus long. Par exemple, si vous êtes dans le périmètre d'un ​​"
                                 },
                                 {
                                   "type": "element",
@@ -4886,7 +4923,43 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "En l’absence de réponse dans les délais, votre autorisation est accordée sauf exception (c’est le cas par exemple, pour un projet soumis à une autorisation au titre des sites classés ou des réserves naturelles, ou portant sur un immeuble inscrit au titre des monuments historiques)."
+                              "text": "En l’absence de réponse dans les délais, votre autorisation est accordée sauf exception (c’est le cas par exemple, pour un projet soumis à une autorisation au titre des "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienIntra",
+                              "attributes": {
+                                "LienID": "R47012",
+                                "type": "Définition de glossaire"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "sites classés"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " ou des réserves naturelles, ou portant sur un "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienIntra",
+                              "attributes": {
+                                "LienID": "R64714",
+                                "type": "Définition de glossaire"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "immeuble inscrit"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " au titre des monuments historiques)."
                             }
                           ]
                         },
@@ -4910,7 +4983,7 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Votre autorisation peut être retirée dans les 3 mois à compter de sa délivrance si elle est "
+                                  "text": "Une autorisation d’urbanisme accordée peut être retirée par la mairie dans les 3 mois à compter de sa délivrance si elle est "
                                 },
                                 {
                                   "type": "element",
@@ -5280,25 +5353,7 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Déposer la déclaration d’ouverture de chantier ("
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "LienInterne",
-                                  "attributes": {
-                                    "LienPublication": "R76637",
-                                    "type": "Sigle"
-                                  },
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "DOC"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "text": ") pour installer une piscine permanente soumise à permis de construire (PC)"
+                                  "text": "Déposer la déclaration d’ouverture de chantier (DOC) pour installer une piscine permanente soumise à permis de construire (PC)"
                                 }
                               ]
                             }
@@ -5347,21 +5402,7 @@
                                   "children": [
                                     {
                                       "type": "text",
-                                      "text": "Remplissage de la "
-                                    },
-                                    {
-                                      "type": "element",
-                                      "name": "LienInterne",
-                                      "attributes": {
-                                        "LienPublication": "R76637",
-                                        "type": "Sigle"
-                                      },
-                                      "children": [
-                                        {
-                                          "type": "text",
-                                          "text": "DOC"
-                                        }
-                                      ]
+                                      "text": "Remplissage de la DOC"
                                     }
                                   ]
                                 }
@@ -5708,21 +5749,7 @@
                                   "children": [
                                     {
                                       "type": "text",
-                                      "text": "Transmission de la "
-                                    },
-                                    {
-                                      "type": "element",
-                                      "name": "LienInterne",
-                                      "attributes": {
-                                        "LienPublication": "R76637",
-                                        "type": "Sigle"
-                                      },
-                                      "children": [
-                                        {
-                                          "type": "text",
-                                          "text": "DOC"
-                                        }
-                                      ]
+                                      "text": "Transmission de la DOC"
                                     }
                                   ]
                                 }
@@ -5734,21 +5761,7 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Vous pouvez transmettre votre "
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "LienInterne",
-                                  "attributes": {
-                                    "LienPublication": "R76637",
-                                    "type": "Sigle"
-                                  },
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "DOC"
-                                    }
-                                  ]
+                                  "text": "Vous pouvez transmettre votre DOC "
                                 },
                                 {
                                   "type": "element",
@@ -5920,25 +5933,7 @@
                                     },
                                     {
                                       "type": "text",
-                                      "text": " doit obligatoirement transmettre sa "
-                                    },
-                                    {
-                                      "type": "element",
-                                      "name": "LienInterne",
-                                      "attributes": {
-                                        "LienPublication": "R76637",
-                                        "type": "Sigle"
-                                      },
-                                      "children": [
-                                        {
-                                          "type": "text",
-                                          "text": "DOC"
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "type": "text",
-                                      "text": " par internet si le projet se situe dans une commune de plus de 3 500 habitants."
+                                      "text": " doit obligatoirement transmettre sa DOC par internet si le projet se situe dans une commune de plus de 3 500 habitants."
                                     }
                                   ]
                                 }
@@ -5971,25 +5966,7 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "Si votre commune est raccordée, vous télétransmettez votre "
-                                        },
-                                        {
-                                          "type": "element",
-                                          "name": "LienInterne",
-                                          "attributes": {
-                                            "LienPublication": "R76637",
-                                            "type": "Sigle"
-                                          },
-                                          "children": [
-                                            {
-                                              "type": "text",
-                                              "text": "DOC"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "type": "text",
-                                          "text": " via "
+                                          "text": "Si votre commune est raccordée, vous télétransmettez votre DOC via "
                                         },
                                         {
                                           "type": "element",
@@ -6068,108 +6045,26 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "Vous devez utiliser le service en ligne spécifique de votre mairie."
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "type": "element",
-                                      "name": "Exemple",
-                                      "children": [
-                                        {
-                                          "type": "element",
-                                          "name": "Titre",
-                                          "children": [
-                                            {
-                                              "type": "text",
-                                              "text": "Exemple"
-                                            }
-                                          ]
+                                          "text": "Vous devez utiliser le service en ligne spécifique de votre mairie. Par exemple, à Paris, il s’agit du "
                                         },
                                         {
                                           "type": "element",
-                                          "name": "Paragraphe",
-                                          "children": [
-                                            {
-                                              "type": "text",
-                                              "text": "Pour Paris, il s’agit du "
-                                            },
-                                            {
-                                              "type": "element",
-                                              "name": "LienInterne",
-                                              "attributes": {
-                                                "LienPublication": "R65617",
-                                                "type": "Acronyme"
-                                              },
-                                              "children": [
-                                                {
-                                                  "type": "text",
-                                                  "text": "Basu"
-                                                }
-                                              ]
-                                            },
-                                            {
-                                              "type": "text",
-                                              "text": " :"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "type": "element",
-                                          "name": "ServiceEnLigne",
+                                          "name": "LienInterne",
                                           "attributes": {
-                                            "ID": "R66455",
-                                            "URL": "https://teleservices.paris.fr/demarchesurbanisme/jsp/site/Portal.jsp?page=accueil",
-                                            "audience": "Particuliers",
-                                            "type": "Téléservice"
+                                            "LienPublication": "R66455",
+                                            "type": "Téléservice",
+                                            "audience": "Particuliers"
                                           },
                                           "children": [
                                             {
-                                              "type": "element",
-                                              "name": "Titre",
-                                              "children": [
-                                                {
-                                                  "type": "text",
-                                                  "text": "Bureau accueil et service à l'usager (Basu) de Paris : guichet électronique unique"
-                                                }
-                                              ]
-                                            },
-                                            {
-                                              "type": "element",
-                                              "name": "Source",
-                                              "attributes": {
-                                                "ID": "R30894"
-                                              },
-                                              "children": [
-                                                {
-                                                  "type": "text",
-                                                  "text": "Ville de Paris"
-                                                }
-                                              ]
-                                            },
-                                            {
-                                              "type": "element",
-                                              "name": "Introduction",
-                                              "children": [
-                                                {
-                                                  "type": "element",
-                                                  "name": "Texte",
-                                                  "children": [
-                                                    {
-                                                      "type": "element",
-                                                      "name": "Paragraphe",
-                                                      "children": [
-                                                        {
-                                                          "type": "text",
-                                                          "text": "Guichet électronique unique pour toutes vos démarches d'urbanisme à Paris : préparer votre dossier, suivre vos demandes et déclarer vos chantiers."
-                                                        }
-                                                      ]
-                                                    }
-                                                  ]
-                                                }
-                                              ]
+                                              "type": "text",
+                                              "text": "Basu"
                                             }
                                           ]
+                                        },
+                                        {
+                                          "type": "text",
+                                          "text": "."
                                         }
                                       ]
                                     }
@@ -6195,25 +6090,7 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "Votre mairie peut vous indiquer un e-mail sur lequel envoyer votre "
-                                        },
-                                        {
-                                          "type": "element",
-                                          "name": "LienInterne",
-                                          "attributes": {
-                                            "LienPublication": "R76637",
-                                            "type": "Sigle"
-                                          },
-                                          "children": [
-                                            {
-                                              "type": "text",
-                                              "text": "DOC"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "type": "text",
-                                          "text": " par voie électronique."
+                                          "text": "Votre mairie peut vous indiquer un e-mail sur lequel envoyer votre DOC par voie électronique."
                                         }
                                       ]
                                     }
@@ -6239,21 +6116,7 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "Votre mairie peut vous proposer un formulaire de contact sur lequel vous pouvez déposer votre "
-                                        },
-                                        {
-                                          "type": "element",
-                                          "name": "LienInterne",
-                                          "attributes": {
-                                            "LienPublication": "R76637",
-                                            "type": "Sigle"
-                                          },
-                                          "children": [
-                                            {
-                                              "type": "text",
-                                              "text": "DOC"
-                                            }
-                                          ]
+                                          "text": "Votre mairie peut vous proposer un formulaire de contact sur lequel vous pouvez déposer votre DOC "
                                         },
                                         {
                                           "type": "element",
@@ -6370,7 +6233,7 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Dès que l’autorisation de la mairie (et lorsqu’elles sont nécessaires, celles du propriétaire, de la copropriété ou du lotissement) sont acquises, vous pouvez commencer vos travaux."
+                              "text": "Dès que l’autorisation de la mairie (et lorsqu’elles sont nécessaires, celles du propriétaire, de la copropriété ou du lotissement) est acquise, vous pouvez commencer vos travaux."
                             }
                           ]
                         },
@@ -6521,21 +6384,7 @@
                                   "children": [
                                     {
                                       "type": "text",
-                                      "text": "Remplissage de la "
-                                    },
-                                    {
-                                      "type": "element",
-                                      "name": "LienInterne",
-                                      "attributes": {
-                                        "LienPublication": "R69828",
-                                        "type": "Sigle"
-                                      },
-                                      "children": [
-                                        {
-                                          "type": "text",
-                                          "text": "DAACT"
-                                        }
-                                      ]
+                                      "text": "Remplissage de la DAACT"
                                     }
                                   ]
                                 }
@@ -6547,25 +6396,7 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Vous pouvez remplir votre "
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "LienInterne",
-                                  "attributes": {
-                                    "LienPublication": "R69828",
-                                    "type": "Sigle"
-                                  },
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "DAACT"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "text": " par internet ou sur un formulaire papier."
+                                  "text": "Vous pouvez remplir votre DACCT par internet ou sur un formulaire papier."
                                 }
                               ]
                             },
@@ -6655,7 +6486,26 @@
                                           "children": [
                                             {
                                               "type": "text",
-                                              "text": "Selon votre commune, vous êtes obligé d’utiliser un autre service en ligne. Pour le connaitre, vous devez contacter votre mairie."
+                                              "text": "Selon votre commune, vous êtes obligé d’utiliser un autre service en ligne. Pour le connaitre, vous devez contacter votre mairie. Par exemple : à Paris, il s’agit du "
+                                            },
+                                            {
+                                              "type": "element",
+                                              "name": "LienInterne",
+                                              "attributes": {
+                                                "LienPublication": "R66455",
+                                                "type": "Téléservice",
+                                                "audience": "Particuliers"
+                                              },
+                                              "children": [
+                                                {
+                                                  "type": "text",
+                                                  "text": "Basu"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "type": "text",
+                                              "text": "."
                                             }
                                           ]
                                         },
@@ -6694,107 +6544,6 @@
                                               "attributes": {
                                                 "URL": "https://lannuaire.service-public.gouv.fr/navigation/mairie"
                                               }
-                                            }
-                                          ]
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "type": "element",
-                                      "name": "Exemple",
-                                      "children": [
-                                        {
-                                          "type": "element",
-                                          "name": "Titre",
-                                          "children": [
-                                            {
-                                              "type": "text",
-                                              "text": "Exemple"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "type": "element",
-                                          "name": "Paragraphe",
-                                          "children": [
-                                            {
-                                              "type": "text",
-                                              "text": "Pour Paris, il s’agit du "
-                                            },
-                                            {
-                                              "type": "element",
-                                              "name": "LienInterne",
-                                              "attributes": {
-                                                "LienPublication": "R65617",
-                                                "type": "Acronyme"
-                                              },
-                                              "children": [
-                                                {
-                                                  "type": "text",
-                                                  "text": "Basu"
-                                                }
-                                              ]
-                                            },
-                                            {
-                                              "type": "text",
-                                              "text": " :"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "type": "element",
-                                          "name": "ServiceEnLigne",
-                                          "attributes": {
-                                            "ID": "R66455",
-                                            "URL": "https://teleservices.paris.fr/demarchesurbanisme/jsp/site/Portal.jsp?page=accueil",
-                                            "audience": "Particuliers",
-                                            "type": "Téléservice"
-                                          },
-                                          "children": [
-                                            {
-                                              "type": "element",
-                                              "name": "Titre",
-                                              "children": [
-                                                {
-                                                  "type": "text",
-                                                  "text": "Bureau accueil et service à l'usager (Basu) de Paris : guichet électronique unique"
-                                                }
-                                              ]
-                                            },
-                                            {
-                                              "type": "element",
-                                              "name": "Source",
-                                              "attributes": {
-                                                "ID": "R30894"
-                                              },
-                                              "children": [
-                                                {
-                                                  "type": "text",
-                                                  "text": "Ville de Paris"
-                                                }
-                                              ]
-                                            },
-                                            {
-                                              "type": "element",
-                                              "name": "Introduction",
-                                              "children": [
-                                                {
-                                                  "type": "element",
-                                                  "name": "Texte",
-                                                  "children": [
-                                                    {
-                                                      "type": "element",
-                                                      "name": "Paragraphe",
-                                                      "children": [
-                                                        {
-                                                          "type": "text",
-                                                          "text": "Guichet électronique unique pour toutes vos démarches d'urbanisme à Paris : préparer votre dossier, suivre vos demandes et déclarer vos chantiers."
-                                                        }
-                                                      ]
-                                                    }
-                                                  ]
-                                                }
-                                              ]
                                             }
                                           ]
                                         }
@@ -6890,25 +6639,7 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "Selon votre projet et son emplacement, vous devez joindre à votre "
-                                        },
-                                        {
-                                          "type": "element",
-                                          "name": "LienInterne",
-                                          "attributes": {
-                                            "LienPublication": "R69828",
-                                            "type": "Sigle"
-                                          },
-                                          "children": [
-                                            {
-                                              "type": "text",
-                                              "text": "DAACT"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "type": "text",
-                                          "text": " des attestations certifiant le respect de certaines règles de construction :"
+                                          "text": "Selon votre projet et son emplacement, vous devez joindre à votre DAACT des attestations certifiant le respect de certaines règles de construction :"
                                         }
                                       ]
                                     },
@@ -7021,21 +6752,7 @@
                                   "children": [
                                     {
                                       "type": "text",
-                                      "text": "Transmission de la "
-                                    },
-                                    {
-                                      "type": "element",
-                                      "name": "LienInterne",
-                                      "attributes": {
-                                        "LienPublication": "R69828",
-                                        "type": "Sigle"
-                                      },
-                                      "children": [
-                                        {
-                                          "type": "text",
-                                          "text": "DAACT"
-                                        }
-                                      ]
+                                      "text": "Transmission de la DAACT"
                                     }
                                   ]
                                 }
@@ -7047,21 +6764,7 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Vous pouvez transmettre votre "
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "LienInterne",
-                                  "attributes": {
-                                    "LienPublication": "R69828",
-                                    "type": "Sigle"
-                                  },
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "DAACT"
-                                    }
-                                  ]
+                                  "text": "Vous pouvez transmettre votre DAACT "
                                 },
                                 {
                                   "type": "element",
@@ -7233,25 +6936,7 @@
                                     },
                                     {
                                       "type": "text",
-                                      "text": " doit obligatoirement transmettre sa "
-                                    },
-                                    {
-                                      "type": "element",
-                                      "name": "LienInterne",
-                                      "attributes": {
-                                        "LienPublication": "R69828",
-                                        "type": "Sigle"
-                                      },
-                                      "children": [
-                                        {
-                                          "type": "text",
-                                          "text": "DAACT"
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "type": "text",
-                                      "text": " par internet si le projet se situe dans une commune de plus de 3 500 habitants."
+                                      "text": " doit obligatoirement transmettre sa DAACT par internet si le projet se situe dans une commune de plus de 3 500 habitants."
                                     }
                                   ]
                                 }
@@ -7284,25 +6969,7 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "Si votre commune est raccordée, vous télétransmettez votre "
-                                        },
-                                        {
-                                          "type": "element",
-                                          "name": "LienInterne",
-                                          "attributes": {
-                                            "LienPublication": "R69828",
-                                            "type": "Sigle"
-                                          },
-                                          "children": [
-                                            {
-                                              "type": "text",
-                                              "text": "DAACT"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "type": "text",
-                                          "text": " via "
+                                          "text": "Si votre commune est raccordée, vous télétransmettez votre DAACT via "
                                         },
                                         {
                                           "type": "element",
@@ -7381,108 +7048,26 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "Vous devez utiliser le service en ligne spécifique de votre mairie."
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "type": "element",
-                                      "name": "Exemple",
-                                      "children": [
-                                        {
-                                          "type": "element",
-                                          "name": "Titre",
-                                          "children": [
-                                            {
-                                              "type": "text",
-                                              "text": "Exemple"
-                                            }
-                                          ]
+                                          "text": "Vous devez utiliser le service en ligne spécifique de votre mairie. Par exemple : à Paris, il s’agit du "
                                         },
                                         {
                                           "type": "element",
-                                          "name": "Paragraphe",
-                                          "children": [
-                                            {
-                                              "type": "text",
-                                              "text": "Pour Paris, il s’agit du "
-                                            },
-                                            {
-                                              "type": "element",
-                                              "name": "LienInterne",
-                                              "attributes": {
-                                                "LienPublication": "R65617",
-                                                "type": "Acronyme"
-                                              },
-                                              "children": [
-                                                {
-                                                  "type": "text",
-                                                  "text": "Basu"
-                                                }
-                                              ]
-                                            },
-                                            {
-                                              "type": "text",
-                                              "text": " :"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "type": "element",
-                                          "name": "ServiceEnLigne",
+                                          "name": "LienInterne",
                                           "attributes": {
-                                            "ID": "R66455",
-                                            "URL": "https://teleservices.paris.fr/demarchesurbanisme/jsp/site/Portal.jsp?page=accueil",
-                                            "audience": "Particuliers",
-                                            "type": "Téléservice"
+                                            "LienPublication": "R66455",
+                                            "type": "Téléservice",
+                                            "audience": "Particuliers"
                                           },
                                           "children": [
                                             {
-                                              "type": "element",
-                                              "name": "Titre",
-                                              "children": [
-                                                {
-                                                  "type": "text",
-                                                  "text": "Bureau accueil et service à l'usager (Basu) de Paris : guichet électronique unique"
-                                                }
-                                              ]
-                                            },
-                                            {
-                                              "type": "element",
-                                              "name": "Source",
-                                              "attributes": {
-                                                "ID": "R30894"
-                                              },
-                                              "children": [
-                                                {
-                                                  "type": "text",
-                                                  "text": "Ville de Paris"
-                                                }
-                                              ]
-                                            },
-                                            {
-                                              "type": "element",
-                                              "name": "Introduction",
-                                              "children": [
-                                                {
-                                                  "type": "element",
-                                                  "name": "Texte",
-                                                  "children": [
-                                                    {
-                                                      "type": "element",
-                                                      "name": "Paragraphe",
-                                                      "children": [
-                                                        {
-                                                          "type": "text",
-                                                          "text": "Guichet électronique unique pour toutes vos démarches d'urbanisme à Paris : préparer votre dossier, suivre vos demandes et déclarer vos chantiers."
-                                                        }
-                                                      ]
-                                                    }
-                                                  ]
-                                                }
-                                              ]
+                                              "type": "text",
+                                              "text": "Basu"
                                             }
                                           ]
+                                        },
+                                        {
+                                          "type": "text",
+                                          "text": "."
                                         }
                                       ]
                                     }
@@ -7508,25 +7093,7 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "Votre mairie peut vous indiquer un e-mail sur lequel envoyer votre "
-                                        },
-                                        {
-                                          "type": "element",
-                                          "name": "LienInterne",
-                                          "attributes": {
-                                            "LienPublication": "R69828",
-                                            "type": "Sigle"
-                                          },
-                                          "children": [
-                                            {
-                                              "type": "text",
-                                              "text": "DAACT"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "type": "text",
-                                          "text": " par voie électronique."
+                                          "text": "Votre mairie peut vous indiquer un e-mail sur lequel envoyer votre DAACT par voie électronique."
                                         }
                                       ]
                                     }
@@ -7683,7 +7250,7 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Si vous réalisez votre projet sans autorisation ou s’il est non conforme à l’autorisation obtenue, vous risquez les sanctions cumulatives suivantes :"
+                              "text": "Si vous réalisez votre projet sans les autorisations nécessaires ou s’il est non conforme à l’autorisation d’urbanisme obtenue, vous risquez les sanctions cumulatives suivantes :"
                             }
                           ]
                         },
@@ -7900,7 +7467,41 @@
                                   "children": [
                                     {
                                       "type": "text",
-                                      "text": "6 mois d’emprisonnement en cas de récidive."
+                                      "text": "6 mois d’emprisonnement en cas de récidive"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Remise en état initial des lieux à vos frais (en cas de location, votre "
+                                    },
+                                    {
+                                      "type": "element",
+                                      "name": "LienIntra",
+                                      "attributes": {
+                                        "LienID": "R60878",
+                                        "type": "Définition de glossaire"
+                                      },
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "text": "bailleur"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "text": " peut conserver les travaux réalisés sans vous indemniser)."
                                     }
                                   ]
                                 }
@@ -8082,7 +7683,7 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Vous pouvez également les déclarer à l’aide d’un formulaire à transmettre au centre des impôts fonciers dont vous dépendez :"
+                              "text": "Vous pouvez également les déclarer à l’aide d’un formulaire à transmettre au centre des impôts fonciers dont vous dépendez."
                             }
                           ]
                         },
@@ -8714,7 +8315,17 @@
                                     },
                                     {
                                       "type": "text",
-                                      "text": ". Pour cela, votre demande doit être adressée au "
+                                      "text": "."
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Pour cela, votre demande doit être adressée au "
                                     },
                                     {
                                       "type": "element",
@@ -8750,7 +8361,17 @@
                                     },
                                     {
                                       "type": "text",
-                                      "text": " avant l’envoi des convocations à l’assemblée générale. Vous devez joindre à votre demande un document qui précise l’implantation et les caractéristiques de votre piscine. Cette "
+                                      "text": " avant l’envoi des convocations à l’assemblée générale. Vous devez joindre à votre demande un document qui précise l’implantation et les caractéristiques de votre piscine."
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Cette "
                                     },
                                     {
                                       "type": "element",
@@ -8830,25 +8451,7 @@
                                     },
                                     {
                                       "type": "text",
-                                      "text": " le prévoient, vous devez demander l’autorisation de l’assemblée générale des membres de l’association syndicale de propriétaires ("
-                                    },
-                                    {
-                                      "type": "element",
-                                      "name": "LienInterne",
-                                      "attributes": {
-                                        "LienPublication": "R66069",
-                                        "type": "Sigle"
-                                      },
-                                      "children": [
-                                        {
-                                          "type": "text",
-                                          "text": "ASP"
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "type": "text",
-                                      "text": ") . Dans ce cas, la procédure (forme de la demande, majorité de vote...) est précisée dans les statuts."
+                                      "text": " le prévoient, vous devez demander l’autorisation de l’assemblée générale des membres de l’association syndicale de propriétaires (ASP) . Dans ce cas, la procédure (forme de la demande, majorité de vote...) est précisée dans les statuts."
                                     }
                                   ]
                                 }
@@ -10803,6 +10406,76 @@
         },
         {
           "type": "element",
+          "name": "PourEnSavoirPlus",
+          "attributes": {
+            "type": "Information pratique",
+            "ID": "R79402",
+            "URL": "https://www.anil.org/parole-expert-logement-urbanisme-piscine-reglementation/",
+            "audience": "Particuliers"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Je veux faire construire une piscine. Quelle est la réglementation ?"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Source",
+              "attributes": {
+                "ID": "R30676"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Agence nationale pour l'information sur le logement (Anil)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "PourEnSavoirPlus",
+          "attributes": {
+            "type": "Information pratique",
+            "ID": "R79403",
+            "URL": "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/piscines-respectez-les-exigences-de-securite",
+            "audience": "Particuliers"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Piscines : respectez les exigences de sécurité !"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Source",
+              "attributes": {
+                "ID": "R48597"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
           "name": "Definition",
           "attributes": {
             "ID": "R76886"
@@ -11799,6 +11472,41 @@
           "type": "element",
           "name": "Definition",
           "attributes": {
+            "ID": "R64714"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Immeuble inscrit"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Texte",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Immeuble qui, sans justifier une demande de classement immédiat au titre des monuments historiques, présente un intérêt d'histoire ou d'art suffisant pour en rendre désirable la préservation"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Definition",
+          "attributes": {
             "ID": "R78516"
           },
           "children": [
@@ -12058,41 +11766,6 @@
           "type": "element",
           "name": "Definition",
           "attributes": {
-            "ID": "R74651"
-          },
-          "children": [
-            {
-              "type": "element",
-              "name": "Titre",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Achèvement des opérations imposables au sens fiscal"
-                }
-              ]
-            },
-            {
-              "type": "element",
-              "name": "Texte",
-              "children": [
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "État d'avancement des travaux de construction ou de changement d’affectation tel qu'il permet une utilisation du local conforme à l'usage prévu, même s'il reste encore des travaux accessoires à réaliser (peintures, papiers peints. revêtements de sols,...)."
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "element",
-          "name": "Definition",
-          "attributes": {
             "ID": "R60878"
           },
           "children": [
@@ -12117,6 +11790,41 @@
                     {
                       "type": "text",
                       "text": "Propriétaire d'un bien immobilier qui le met en location. Il peut être une personne physique (particulier, entrepreneur individuel) ou morale (banque, société, etc.)."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Definition",
+          "attributes": {
+            "ID": "R74651"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Achèvement des opérations imposables au sens fiscal"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Texte",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "État d'avancement des travaux de construction ou de changement d’affectation tel qu'il permet une utilisation du local conforme à l'usage prévu, même s'il reste encore des travaux accessoires à réaliser (peintures, papiers peints. revêtements de sols,...)."
                     }
                   ]
                 }
@@ -12225,42 +11933,6 @@
                     {
                       "type": "text",
                       "text": "Lettre recommandée avec accusé de réception"
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "element",
-          "name": "Abreviation",
-          "attributes": {
-            "ID": "R66069",
-            "type": "Sigle"
-          },
-          "children": [
-            {
-              "type": "element",
-              "name": "Titre",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "ASP"
-                }
-              ]
-            },
-            {
-              "type": "element",
-              "name": "Texte",
-              "children": [
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Association Syndicale de Propriétaires"
                     }
                   ]
                 }

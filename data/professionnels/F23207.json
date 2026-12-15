@@ -7256,7 +7256,33 @@
                         },
                         {
                           "type": "element",
-                          "name": "Attention",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Vous devez tenir un registre de police, appelé aussi registre de brocante, ou encore registre des objets mobiliers (ROM)."
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Le registre doit être conforme au modèle obligatoire figurant à l’annexe 1 de l’arrêté du 15 mai 2020 :"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "ServiceEnLigne",
+                          "attributes": {
+                            "ID": "R80053",
+                            "URL": "https://www.legifrance.gouv.fr/jorf/id/JORFARTI000041920615",
+                            "audience": "Professionnels",
+                            "type": "Modèle de document"
+                          },
                           "children": [
                             {
                               "type": "element",
@@ -7264,34 +7290,20 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Attention"
+                                  "text": "Registre de police à remplir par le revendeur d’objets mobiliers"
                                 }
                               ]
                             },
                             {
                               "type": "element",
-                              "name": "Paragraphe",
+                              "name": "Source",
+                              "attributes": {
+                                "ID": "R38880"
+                              },
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Vous devez suivre le "
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "LienExterne",
-                                  "attributes": {
-                                    "URL": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000041920604"
-                                  },
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "modèle de registre préconisé dans l'arrêté du 15 mai 2020"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "text": "."
+                                  "text": "Legifrance"
                                 }
                               ]
                             }
@@ -7345,16 +7357,7 @@
                                   ]
                                 }
                               ]
-                            }
-                          ]
-                        },
-                        {
-                          "type": "element",
-                          "name": "Liste",
-                          "attributes": {
-                            "type": "puce"
-                          },
-                          "children": [
+                            },
                             {
                               "type": "element",
                               "name": "Item",
@@ -15019,7 +15022,33 @@
                         },
                         {
                           "type": "element",
-                          "name": "Attention",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Vous devez tenir un registre de police, appelé aussi registre de brocante, ou encore registre des objets mobiliers (ROM)."
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Le registre doit être conforme au modèle obligatoire figurant à l’annexe 1 de l’arrêté du 15 mai 2020 :"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "ServiceEnLigne",
+                          "attributes": {
+                            "ID": "R80053",
+                            "URL": "https://www.legifrance.gouv.fr/jorf/id/JORFARTI000041920615",
+                            "audience": "Professionnels",
+                            "type": "Modèle de document"
+                          },
                           "children": [
                             {
                               "type": "element",
@@ -15027,34 +15056,20 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Attention"
+                                  "text": "Registre de police à remplir par le revendeur d’objets mobiliers"
                                 }
                               ]
                             },
                             {
                               "type": "element",
-                              "name": "Paragraphe",
+                              "name": "Source",
+                              "attributes": {
+                                "ID": "R38880"
+                              },
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Vous devez suivre le "
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "LienExterne",
-                                  "attributes": {
-                                    "URL": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000041920604"
-                                  },
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "modèle de registre préconisé dans l'arrêté du 15 mai 2020"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "text": "."
+                                  "text": "Legifrance"
                                 }
                               ]
                             }
@@ -15108,16 +15123,7 @@
                                   ]
                                 }
                               ]
-                            }
-                          ]
-                        },
-                        {
-                          "type": "element",
-                          "name": "Liste",
-                          "attributes": {
-                            "type": "puce"
-                          },
-                          "children": [
+                            },
                             {
                               "type": "element",
                               "name": "Item",
@@ -22561,7 +22567,33 @@
                         },
                         {
                           "type": "element",
-                          "name": "Attention",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Vous devez tenir un registre de police, appelé aussi registre de brocante, ou encore registre des objets mobiliers (ROM)."
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Le registre doit être conforme au modèle obligatoire figurant à l’annexe 1 de l’arrêté du 15 mai 2020 :"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "ServiceEnLigne",
+                          "attributes": {
+                            "ID": "R80053",
+                            "URL": "https://www.legifrance.gouv.fr/jorf/id/JORFARTI000041920615",
+                            "audience": "Professionnels",
+                            "type": "Modèle de document"
+                          },
                           "children": [
                             {
                               "type": "element",
@@ -22569,34 +22601,20 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Attention"
+                                  "text": "Registre de police à remplir par le revendeur d’objets mobiliers"
                                 }
                               ]
                             },
                             {
                               "type": "element",
-                              "name": "Paragraphe",
+                              "name": "Source",
+                              "attributes": {
+                                "ID": "R38880"
+                              },
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Vous devez suivre le "
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "LienExterne",
-                                  "attributes": {
-                                    "URL": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000041920604"
-                                  },
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "modèle de registre préconisé dans l'arrêté du 15 mai 2020"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "text": "."
+                                  "text": "Legifrance"
                                 }
                               ]
                             }
@@ -22650,16 +22668,7 @@
                                   ]
                                 }
                               ]
-                            }
-                          ]
-                        },
-                        {
-                          "type": "element",
-                          "name": "Liste",
-                          "attributes": {
-                            "type": "puce"
-                          },
-                          "children": [
+                            },
                             {
                               "type": "element",
                               "name": "Item",
@@ -24295,6 +24304,41 @@
                 {
                   "type": "text",
                   "text": "Ministère chargé de l'intérieur"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "ServiceEnLigne",
+          "attributes": {
+            "ID": "R80053",
+            "URL": "https://www.legifrance.gouv.fr/jorf/id/JORFARTI000041920615",
+            "audience": "Professionnels",
+            "type": "Modèle de document"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Registre de police à remplir par le revendeur d’objets mobiliers"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Source",
+              "attributes": {
+                "ID": "R38880"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Legifrance"
                 }
               ]
             }

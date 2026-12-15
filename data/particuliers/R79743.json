@@ -39,7 +39,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Famille - Scolarité, Papiers - Citoyenneté - Élections"
+              "text": "Étranger - Europe, Famille - Scolarité, Papiers - Citoyenneté - Élections"
             }
           ]
         },
@@ -215,6 +215,35 @@
                 {
                   "type": "text",
                   "text": "Vérifier si un document étranger doit être authentifié par une légalisation ou une apostille"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Theme",
+          "attributes": {
+            "ID": "N19804"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Étranger - Europe"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Audience",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Particuliers"
                 }
               ]
             }

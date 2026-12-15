@@ -3833,6 +3833,33 @@
                                       ]
                                     }
                                   ]
+                                },
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Pour être accompagné dans vos démarches de formalités, vous pouvez utiliser le "
+                                    },
+                                    {
+                                      "type": "element",
+                                      "name": "LienExterne",
+                                      "attributes": {
+                                        "URL": "https://conseillers-entreprises.service-public.gouv.fr/aide-entreprise/contactez-nous/demande/formalites-entreprise?mtm_campaign=entreprendre&mtm_kwd=F24023-fiche-contenu"
+                                      },
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "text": "Service Public Conseillers entreprise"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "text": "s. Il permet d'être rappelé directement par le conseiller CCI compétent près de chez vous."
+                                    }
+                                  ]
                                 }
                               ]
                             },
@@ -3922,6 +3949,33 @@
                                           "text": "Chambres de métiers et de l'artisanat (CMA)"
                                         }
                                       ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Pour être accompagné dans vos démarches de formalités, vous pouvez utiliser le "
+                                    },
+                                    {
+                                      "type": "element",
+                                      "name": "LienExterne",
+                                      "attributes": {
+                                        "URL": "https://conseillers-entreprises.service-public.gouv.fr/aide-entreprise/contactez-nous/demande/formalites-entreprise?mtm_campaign=entreprendre&mtm_kwd=F24023-fiche-contenu"
+                                      },
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "text": "Service Public Conseillers entreprises"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "text": ". Il permet d'être rappelé directement par le conseiller CMA compétent près de chez vous."
                                     }
                                   ]
                                 }

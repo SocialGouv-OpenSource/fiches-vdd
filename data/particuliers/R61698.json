@@ -50,7 +50,7 @@
           "children": [
             {
               "type": "text",
-              "text": "La création d’un compte dans le SIA est obligatoire pour les détenteurs d'armes particuliers majeurs suivants : - Personne ayant un permis de chasser, détentrice d'une arme, ou souhaitant acquérir et détenir une arme - Personne titulaire ou ayant été titulaire d'une licence de la Fédération française de tir pour la pratique du tir, du ball-trap ou du biathlon, détentrice d'une arme, ou souhaitant acquérir et détenir une arme - Personne souhaitant conserver une arme héritée ou trouvée - Personne détentrice ou souhaitant acquérir certaines armes de catégorie C et n'ayant ni permis de chasser, ni licence pour la pratique du tir, du ball-trap ou du biathlon. Il s'agit des armes de catégorie C3 (arme de défense), de catégorie C9 (arme à feu de catégorie A, B ou C neutralisée) et C12 (arme d'alarme et de signalisation). En résumé :"
+              "text": "La création d’un compte dans le SIA est obligatoire pour les détenteurs d'armes particuliers majeurs suivants : - Personne ayant un permis de chasser, détentrice d'une arme, ou souhaitant acquérir et détenir une arme - Personne titulaire ou ayant été titulaire d'une licence de la Fédération française de tir pour la pratique du tir, du ball-trap ou du biathlon, détentrice d'une arme, ou souhaitant acquérir et détenir une arme - Personne souhaitant conserver une arme héritée ou trouvée - Personne détentrice ou souhaitant acquérir certaines armes de catégorie C et n'ayant ni permis de chasser, ni licence pour la pratique du tir, du ball-trap ou du biathlon. Il s'agit des armes de catégorie C3 (arme de défense), de catégorie C9 (arme à feu de catégorie A, B ou C neutralisée) et C12 (arme d'alarme et de signalisation)."
             }
           ]
         },
@@ -80,7 +80,7 @@
           "children": [
             {
               "type": "text",
-              "text": "modified 2026-01-01"
+              "text": "modified 2026-12-11"
             }
           ]
         },
@@ -515,11 +515,17 @@
             },
             {
               "type": "element",
-              "name": "Paragraphe",
+              "name": "TitreFlottant",
               "children": [
                 {
-                  "type": "text",
-                  "text": "En résumé :"
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "En résumé :"
+                    }
+                  ]
                 }
               ]
             }
@@ -819,7 +825,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Fichier des interdits d’acquisition et de détention d’Armes (Finiada)"
+                  "text": "Fichier des interdits d’acquisition et de détention d’armes (Finiada)"
                 }
               ]
             },

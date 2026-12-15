@@ -20,7 +20,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Registre d’identification des vendeurs d'objets mobiliers usagés (annexe I et II)"
+              "text": "Registre d’identification des vendeurs à remplir par l’organisateur de la vente au déballage"
             }
           ]
         },
@@ -50,7 +50,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Ce registre est à remplir par l’organisateur d’une vente au déballage. Il est ensuite remis dans les 8 jours après la vente à la préfecture ou à la sous-préfecture."
+              "text": "L’organisateur d’une vente au déballage a l’obligation de remplir un registre d’identification des vendeurs qui recense l’identité de chaque exposant (professionnel ou particulier). Les éléments suivants doivent notamment figurer sur le registre : nom, prénom, adresse, type et numéro de pièce d'identité, dénomination sociale et siège social de la personne morale, etc. L’organisateur de la vente doit ensuite déposer ce registre à la mairie du lieu de la manifestation dans les 8 jours après la vente. Attention : Seul le modèle de registre figurant en annexe II de l’arrêté du 15 mai 2020 est à remplir."
             }
           ]
         },
@@ -80,7 +80,7 @@
           "children": [
             {
               "type": "text",
-              "text": "modified 2026-06-04"
+              "text": "modified 2026-12-10"
             }
           ]
         },
@@ -215,7 +215,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Registre d’identification des vendeurs d'objets mobiliers usagés (annexe I et II)"
+                  "text": "Registre d’identification des vendeurs à remplir par l’organisateur de la vente au déballage"
                 }
               ]
             }
@@ -252,19 +252,77 @@
         },
         {
           "type": "element",
-          "name": "Introduction",
+          "name": "Texte",
           "children": [
             {
               "type": "element",
-              "name": "Texte",
+              "name": "Paragraphe",
               "children": [
+                {
+                  "type": "text",
+                  "text": "L’organisateur d’une vente au déballage a l’obligation de remplir un registre d’identification des vendeurs qui recense l’identité de chaque exposant (professionnel ou particulier). Les éléments suivants doivent notamment figurer sur le registre : nom, prénom, adresse, type et numéro de pièce d'identité, dénomination sociale et siège social de la personne morale, etc."
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Paragraphe",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "L’organisateur de la vente doit ensuite déposer ce registre à la "
+                },
+                {
+                  "type": "element",
+                  "name": "MiseEnEvidence",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "mairie"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": " du lieu de la manifestation dans les 8 jours après la vente."
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Attention",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Titre",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Attention"
+                    }
+                  ]
+                },
                 {
                   "type": "element",
                   "name": "Paragraphe",
                   "children": [
                     {
                       "type": "text",
-                      "text": "Ce registre est à remplir par l’organisateur d’une vente au déballage. Il est ensuite remis dans les 8 jours après la vente à la préfecture ou à la sous-préfecture."
+                      "text": "Seul le modèle de registre "
+                    },
+                    {
+                      "type": "element",
+                      "name": "MiseEnEvidence",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "figurant en annexe II de l’arrêté du 15 mai 2020"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": " est à remplir."
                     }
                   ]
                 }

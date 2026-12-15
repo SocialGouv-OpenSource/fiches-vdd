@@ -80,7 +80,7 @@
           "children": [
             {
               "type": "text",
-              "text": "modified 2025-03-19"
+              "text": "modified 2026-12-11"
             }
           ]
         },
@@ -780,14 +780,6 @@
                       ]
                     },
                     {
-                      "type": "element",
-                      "name": "LienIntra",
-                      "attributes": {
-                        "LienID": "R49229",
-                        "type": "Définition de glossaire"
-                      }
-                    },
-                    {
                       "type": "text",
                       "text": " et doit respecter "
                     },
@@ -841,7 +833,21 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "La CRPC est une procédure qui permet de juger "
+                      "text": "La CRPC, qui est également appelée "
+                    },
+                    {
+                      "type": "element",
+                      "name": "Expression",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "plaider-coupable"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": ", est une procédure qui permet de juger "
                     },
                     {
                       "type": "element",
@@ -943,21 +949,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "Cette procédure se déroule en "
-                    },
-                    {
-                      "type": "element",
-                      "name": "MiseEnEvidence",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "2 étapes obligatoires"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "text",
-                      "text": " :"
+                      "text": "Cette procédure se déroule en 2 étapes :"
                     }
                   ]
                 },
@@ -978,7 +970,7 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "La proposition de peine par le procureur"
+                              "text": "la proposition de peine par le procureur,"
                             }
                           ]
                         }
@@ -994,207 +986,9 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Et l'audience d'homologation."
+                              "text": "puis l'homologation par le juge."
                             }
                           ]
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "La peine proposée par le procureur peut être "
-                    },
-                    {
-                      "type": "element",
-                      "name": "MiseEnEvidence",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "acceptée ou refusée "
-                        }
-                      ]
-                    },
-                    {
-                      "type": "text",
-                      "text": "par l'auteur de l'infraction."
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "element",
-                      "name": "MiseEnEvidence",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "Si la peine est acceptée"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "text",
-                      "text": ", l'affaire est transmise au juge pour "
-                    },
-                    {
-                      "type": "element",
-                      "name": "LienIntra",
-                      "attributes": {
-                        "LienID": "R55691",
-                        "type": "Définition de glossaire"
-                      },
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "homologation"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "text",
-                      "text": "."
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "element",
-                      "name": "MiseEnEvidence",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "Si l'auteur la refuse"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "text",
-                      "text": ", il reçoit une nouvelle convocation pour être jugé lors d'un procès devant le "
-                    },
-                    {
-                      "type": "element",
-                      "name": "LienInterne",
-                      "attributes": {
-                        "LienPublication": "F1485",
-                        "type": "Fiche d'information conditionnée",
-                        "audience": "Particuliers"
-                      },
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "tribunal correctionnel"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "text",
-                      "text": "."
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "La "
-                    },
-                    {
-                      "type": "element",
-                      "name": "MiseEnEvidence",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "victime de l'infraction "
-                        }
-                      ]
-                    },
-                    {
-                      "type": "text",
-                      "text": "est informée de cette procédure. Elle est "
-                    },
-                    {
-                      "type": "element",
-                      "name": "MiseEnEvidence",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "avisée de la date d'audience"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "text",
-                      "text": " afin de lui permettre de se constituer "
-                    },
-                    {
-                      "type": "element",
-                      "name": "LienInterne",
-                      "attributes": {
-                        "LienPublication": "F1454",
-                        "type": "Fiche Question-réponse conditionnée",
-                        "audience": "Particuliers"
-                      },
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "partie civile"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "text",
-                      "text": "."
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "ASavoir",
-                  "children": [
-                    {
-                      "type": "element",
-                      "name": "Titre",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "À savoir"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "Paragraphe",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "La CRPC n'est "
-                        },
-                        {
-                          "type": "element",
-                          "name": "MiseEnEvidence",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "pas applicable aux mineurs"
-                            }
-                          ]
-                        },
-                        {
-                          "type": "text",
-                          "text": "."
                         }
                       ]
                     }
@@ -1339,16 +1133,12 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "La procédure de CRPC s'applique pour "
+                      "text": "La procédure de CRPC s'applique à tous les "
                     },
                     {
                       "type": "element",
                       "name": "MiseEnEvidence",
                       "children": [
-                        {
-                          "type": "text",
-                          "text": "tous les "
-                        },
                         {
                           "type": "element",
                           "name": "LienIntra",
@@ -1367,7 +1157,7 @@
                     },
                     {
                       "type": "text",
-                      "text": ". Toutefois, elle "
+                      "text": ", "
                     },
                     {
                       "type": "element",
@@ -1375,23 +1165,13 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "ne s'applique"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "MiseEnEvidence",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "pas "
+                          "text": "sauf"
                         }
                       ]
                     },
                     {
                       "type": "text",
-                      "text": "aux délits suivants :"
+                      "text": " les délits suivants :"
                     }
                   ]
                 },
@@ -1584,6 +1364,46 @@
                       "text": " ne peuvent pas être jugés en CRPC."
                     }
                   ]
+                },
+                {
+                  "type": "element",
+                  "name": "ASavoir",
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "Titre",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "À savoir"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "La CRPC n'est "
+                        },
+                        {
+                          "type": "element",
+                          "name": "MiseEnEvidence",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "pas applicable aux mineurs"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": "."
+                        }
+                      ]
+                    }
+                  ]
                 }
               ]
             },
@@ -1601,7 +1421,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Quelles sont les peines applicables dans le cadre d'une procédure de CRPC ?"
+                          "text": "Quelles sont les peines applicables dans la procédure de CRPC ?"
                         }
                       ]
                     }
@@ -1675,7 +1495,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "."
+                      "text": " ainsi qu’une peine complémentaire."
                     }
                   ]
                 },
@@ -1705,7 +1525,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "La durée de l'emprisonnement ne peut pas être "
+                          "text": "Si le procureur propose une peine de prison, elle est plafonnée. La durée de l'emprisonnement ne peut pas être "
                         },
                         {
                           "type": "element",
@@ -1797,7 +1617,25 @@
                         },
                         {
                           "type": "text",
-                          "text": ", il doit préciser si elle est exécutable immédiatement."
+                          "text": ", il doit préciser si elle est "
+                        },
+                        {
+                          "type": "element",
+                          "name": "LienIntra",
+                          "attributes": {
+                            "LienID": "R60006",
+                            "type": "Définition de glossaire"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "exécutable"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": " immédiatement."
                         }
                       ]
                     },
@@ -1975,7 +1813,25 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Le relevé de condamnation pénale remis à l'audience précise comment payer l'amende."
+                              "text": "Le "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienIntra",
+                              "attributes": {
+                                "LienID": "R74658",
+                                "type": "Définition de glossaire"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "relevé de condamnation pénale"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " remis à l'audience précise comment payer l'amende."
                             }
                           ]
                         }
@@ -2052,7 +1908,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Ces peines varient en fonction de la nature et de la gravité de l'infraction commise. Par exemple, le retrait du permis de conduire, un stage de citoyenneté."
+                          "text": "Ces peines varient en fonction de la nature et de la gravité de l'infraction commise (par exemple, suspension du permis de conduire, stage de citoyenneté, injonction de soin)."
                         }
                       ]
                     }
@@ -2120,7 +1976,7 @@
                         },
                         {
                           "type": "text",
-                          "text": "devant le procureur de la République, soit par une "
+                          "text": "devant le procureur de la République soit par une "
                         },
                         {
                           "type": "element",
@@ -2232,7 +2088,7 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "plusieurs étapes"
+                              "text": "2 étapes"
                             }
                           ]
                         },
@@ -2412,7 +2268,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Comment se déroule la phase de proposition de la peine dans le cadre d'une procédure de CRPC ?"
+                          "text": "Comment se déroule la phase de proposition de la peine dans la procédure de CRPC ?"
                         }
                       ]
                     }
@@ -2558,136 +2414,19 @@
                 },
                 {
                   "type": "element",
-                  "name": "BlocCas",
-                  "attributes": {
-                    "affichage": "radio"
-                  },
+                  "name": "SousChapitre",
                   "children": [
                     {
                       "type": "element",
-                      "name": "Cas",
+                      "name": "Titre",
                       "children": [
                         {
                           "type": "element",
-                          "name": "Titre",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "\nProposition acceptée"
-                            }
-                          ]
-                        },
-                        {
-                          "type": "element",
                           "name": "Paragraphe",
                           "children": [
                             {
                               "type": "text",
-                              "text": "Le procureur de la République, assisté d'un greffier, "
-                            },
-                            {
-                              "type": "element",
-                              "name": "MiseEnEvidence",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "rédige un procès-verbal"
-                                }
-                              ]
-                            },
-                            {
-                              "type": "text",
-                              "text": "."
-                            }
-                          ]
-                        },
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "Il contient la "
-                            },
-                            {
-                              "type": "element",
-                              "name": "MiseEnEvidence",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "reconnaissance des faits"
-                                }
-                              ]
-                            },
-                            {
-                              "type": "text",
-                              "text": ", la "
-                            },
-                            {
-                              "type": "element",
-                              "name": "MiseEnEvidence",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "proposition et l'acceptation de la peine"
-                                }
-                              ]
-                            },
-                            {
-                              "type": "text",
-                              "text": "."
-                            }
-                          ]
-                        },
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "Ce procès-verbal est signé par le prévenu, le procureur de la République et le greffier."
-                            }
-                          ]
-                        },
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "Le prévenu est "
-                            },
-                            {
-                              "type": "element",
-                              "name": "MiseEnEvidence",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "immédiatement présentée"
-                                }
-                              ]
-                            },
-                            {
-                              "type": "text",
-                              "text": " devant le juge pour une audience publique "
-                            },
-                            {
-                              "type": "element",
-                              "name": "LienIntra",
-                              "attributes": {
-                                "LienID": "R55691",
-                                "type": "Définition de glossaire"
-                              },
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "d'homologation"
-                                }
-                              ]
-                            },
-                            {
-                              "type": "text",
-                              "text": "."
+                              "text": "Proposition acceptée"
                             }
                           ]
                         }
@@ -2695,194 +2434,145 @@
                     },
                     {
                       "type": "element",
-                      "name": "Cas",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Le procureur de la République, assisté d'un greffier, "
+                        },
+                        {
+                          "type": "element",
+                          "name": "MiseEnEvidence",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "rédige un procès-verbal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": "."
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Il contient la "
+                        },
+                        {
+                          "type": "element",
+                          "name": "MiseEnEvidence",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "reconnaissance des faits"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": ", la "
+                        },
+                        {
+                          "type": "element",
+                          "name": "MiseEnEvidence",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "proposition et l'acceptation de la peine"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": "."
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Ce procès-verbal est signé par le prévenu, le procureur de la République et le greffier."
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Le prévenu est"
+                        },
+                        {
+                          "type": "element",
+                          "name": "MiseEnEvidence",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": " présenté"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "MiseEnEvidence",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": " souvent le jour même ou dans un délai court "
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": "devant le juge pour une audience publique "
+                        },
+                        {
+                          "type": "element",
+                          "name": "LienIntra",
+                          "attributes": {
+                            "LienID": "R55691",
+                            "type": "Définition de glossaire"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "d'homologation"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": "."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "SousChapitre",
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "Titre",
                       "children": [
                         {
                           "type": "element",
-                          "name": "Titre",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "\nProposition rejetée"
-                            }
-                          ]
-                        },
-                        {
-                          "type": "element",
                           "name": "Paragraphe",
                           "children": [
                             {
                               "type": "text",
-                              "text": "La personne peut reconnaître les faits qui lui sont reprochés, "
-                            },
-                            {
-                              "type": "element",
-                              "name": "MiseEnEvidence",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "mais refuser"
-                                }
-                              ]
-                            },
-                            {
-                              "type": "text",
-                              "text": " la peine proposée."
-                            }
-                          ]
-                        },
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "Ce refus peut être motivé par une volonté d'indiquer au tribunal correctionnel des moyens de défense ou des vices de procédure."
-                            }
-                          ]
-                        },
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "Lorsque la personne "
-                            },
-                            {
-                              "type": "element",
-                              "name": "MiseEnEvidence",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "refuse la peine proposée"
-                                }
-                              ]
-                            },
-                            {
-                              "type": "text",
-                              "text": " ou que le juge rend "
-                            },
-                            {
-                              "type": "element",
-                              "name": "MiseEnEvidence",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "une ordonnance de refus d'homologation"
-                                }
-                              ]
-                            },
-                            {
-                              "type": "text",
-                              "text": ", le procureur doit saisir le "
-                            },
-                            {
-                              "type": "element",
-                              "name": "LienInterne",
-                              "attributes": {
-                                "LienPublication": "F1485",
-                                "type": "Fiche d'information conditionnée",
-                                "audience": "Particuliers"
-                              },
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "tribunal correctionnel"
-                                }
-                              ]
-                            },
-                            {
-                              "type": "text",
-                              "text": " pour un procès."
-                            }
-                          ]
-                        },
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "La personne peut "
-                            },
-                            {
-                              "type": "element",
-                              "name": "MiseEnEvidence",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "comparaitre volontairement"
-                                }
-                              ]
-                            },
-                            {
-                              "type": "text",
-                              "text": " ou être"
-                            },
-                            {
-                              "type": "element",
-                              "name": "LienInterne",
-                              "attributes": {
-                                "LienPublication": "F1455",
-                                "type": "Fiche d'information conditionnée",
-                                "audience": "Particuliers"
-                              },
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": " citée"
-                                }
-                              ]
-                            },
-                            {
-                              "type": "text",
-                              "text": " par un "
-                            },
-                            {
-                              "type": "element",
-                              "name": "LienInterne",
-                              "attributes": {
-                                "LienPublication": "F2158",
-                                "type": "Fiche d'information conditionnée",
-                                "audience": "Particuliers"
-                              },
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "commissaire de justice"
-                                }
-                              ]
-                            },
-                            {
-                              "type": "text",
-                              "text": " ou être convoquée par procès-verbal."
-                            }
-                          ]
-                        },
-                        {
-                          "type": "element",
-                          "name": "ASavoir",
-                          "children": [
-                            {
-                              "type": "element",
-                              "name": "Titre",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "À savoir"
-                                }
-                              ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "Paragraphe",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "Avant le commencement de la procédure, le procureur de la République peut faire délivrer une double convocation. La personne se verra remettre une convocation pour l'audience de CRPC et une convocation devant le tribunal correctionnel. Cette anticipation vise à prévenir l'absence de la personne ou le refus de la peine proposée."
-                                }
-                              ]
+                              "text": "Proposition refusée"
                             }
                           ]
                         }
@@ -2890,7 +2580,197 @@
                     },
                     {
                       "type": "element",
-                      "name": "Cas",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "La personne peut reconnaître les faits qui lui sont reprochés, "
+                        },
+                        {
+                          "type": "element",
+                          "name": "MiseEnEvidence",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "mais refuser"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": " la peine proposée."
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Ce refus peut être motivé par une volonté d'indiquer au tribunal correctionnel des moyens de défense ou des vices de procédure."
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Lorsque la personne "
+                        },
+                        {
+                          "type": "element",
+                          "name": "MiseEnEvidence",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "refuse la peine proposée"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": " ou que le juge rend "
+                        },
+                        {
+                          "type": "element",
+                          "name": "MiseEnEvidence",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "une ordonnance de refus d'homologation"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": ", le procureur doit saisir le "
+                        },
+                        {
+                          "type": "element",
+                          "name": "LienInterne",
+                          "attributes": {
+                            "LienPublication": "F1485",
+                            "type": "Fiche d'information conditionnée",
+                            "audience": "Particuliers"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "tribunal correctionnel"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": " pour un procès. Il peut demander l’ouverture d’une "
+                        },
+                        {
+                          "type": "element",
+                          "name": "LienIntra",
+                          "attributes": {
+                            "LienID": "R52092",
+                            "type": "Définition de glossaire"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "information judiciaire"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": "."
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "La personne peut "
+                        },
+                        {
+                          "type": "element",
+                          "name": "MiseEnEvidence",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "comparaitre volontairement"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": " ou être "
+                        },
+                        {
+                          "type": "element",
+                          "name": "LienInterne",
+                          "attributes": {
+                            "LienPublication": "F1455",
+                            "type": "Fiche d'information conditionnée",
+                            "audience": "Particuliers"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "citée"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": " par un "
+                        },
+                        {
+                          "type": "element",
+                          "name": "LienInterne",
+                          "attributes": {
+                            "LienPublication": "F2158",
+                            "type": "Fiche d'information conditionnée",
+                            "audience": "Particuliers"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "commissaire de justice"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": " ou être "
+                        },
+                        {
+                          "type": "element",
+                          "name": "LienInterne",
+                          "attributes": {
+                            "LienPublication": "F33849",
+                            "type": "Fiche Question-réponse conditionnée",
+                            "audience": "Particuliers"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "convoquée par procès-verbal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": "."
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "ASavoir",
                       "children": [
                         {
                           "type": "element",
@@ -2898,7 +2778,7 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "\nDélai de réflexion demandé"
+                              "text": "À savoir"
                             }
                           ]
                         },
@@ -2908,199 +2788,213 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "La personne mise en cause peut demander"
-                            },
-                            {
-                              "type": "element",
-                              "name": "MiseEnEvidence",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": " un délai de réflexion de "
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "LienInterne",
-                                  "attributes": {
-                                    "LienPublication": "F35697",
-                                    "type": "Fiche Question-réponse conditionnée",
-                                    "audience": "Particuliers"
-                                  },
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "10 jours francs"
-                                    }
-                                  ]
-                                }
-                              ]
-                            },
-                            {
-                              "type": "text",
-                              "text": "avant d'accepter ou de refuser la peine proposée par le procureur. Elle sera convoquée à une date d'audience ultérieure."
+                              "text": "Avant le commencement de la procédure, le procureur de la République peut faire délivrer une double convocation. La personne se verra remettre une convocation pour l'audience de CRPC et une convocation devant le tribunal correctionnel. Cette anticipation vise à prévenir l'absence de la personne ou le refus de la peine proposée."
                             }
                           ]
-                        },
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "SousChapitre",
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "Titre",
+                      "children": [
                         {
                           "type": "element",
                           "name": "Paragraphe",
                           "children": [
                             {
                               "type": "text",
-                              "text": "Dans ce cas, le procureur peut décider de "
-                            },
-                            {
-                              "type": "element",
-                              "name": "MiseEnEvidence",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "présenter"
-                                }
-                              ]
-                            },
-                            {
-                              "type": "text",
-                              "text": " la personne devant "
-                            },
-                            {
-                              "type": "element",
-                              "name": "MiseEnEvidence",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "le juge des libertés et de la détention ("
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "LienInterne",
-                                  "attributes": {
-                                    "LienPublication": "R65618",
-                                    "type": "Sigle"
-                                  },
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "JLD"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "text": ")"
-                                }
-                              ]
-                            },
-                            {
-                              "type": "text",
-                              "text": "."
+                              "text": "Délai de réflexion demandé"
                             }
                           ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "La personne mise en cause peut demander"
                         },
                         {
                           "type": "element",
-                          "name": "Paragraphe",
+                          "name": "MiseEnEvidence",
                           "children": [
                             {
                               "type": "text",
-                              "text": "Celui-ci peut ordonner un placement sous "
+                              "text": " un délai de réflexion de "
                             },
                             {
                               "type": "element",
                               "name": "LienInterne",
                               "attributes": {
-                                "LienPublication": "F2902",
-                                "type": "Fiche d'information conditionnée",
+                                "LienPublication": "F35697",
+                                "type": "Fiche Question-réponse conditionnée",
                                 "audience": "Particuliers"
                               },
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "contrôle judiciaire"
+                                  "text": "10 jours"
                                 }
                               ]
-                            },
-                            {
-                              "type": "text",
-                              "text": " ou sous "
-                            },
-                            {
-                              "type": "element",
-                              "name": "LienInterne",
-                              "attributes": {
-                                "LienPublication": "F35705",
-                                "type": "Fiche d'information conditionnée",
-                                "audience": "Particuliers"
-                              },
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "bracelet électronique."
-                                }
-                              ]
-                            },
-                            {
-                              "type": "text",
-                              "text": " Il peut aussi décider d'un placement en "
-                            },
-                            {
-                              "type": "element",
-                              "name": "LienInterne",
-                              "attributes": {
-                                "LienPublication": "F1042",
-                                "type": "Fiche d'information conditionnée",
-                                "audience": "Particuliers"
-                              },
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "détention provisoire"
-                                }
-                              ]
-                            },
-                            {
-                              "type": "text",
-                              "text": " si l'une des peines proposée est égale ou supérieure à 2 mois d'emprisonnement ferme et que le procureur a demandé sa mise à exécution immédiate."
                             }
                           ]
                         },
                         {
+                          "type": "text",
+                          "text": "avant d'accepter ou de refuser la peine proposée par le procureur. Elle sera convoquée à une date d'audience ultérieure."
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Dans ce cas, le procureur peut décider de "
+                        },
+                        {
                           "type": "element",
-                          "name": "Paragraphe",
+                          "name": "MiseEnEvidence",
                           "children": [
                             {
                               "type": "text",
-                              "text": "Dans ces cas-là, "
-                            },
-                            {
-                              "type": "element",
-                              "name": "MiseEnEvidence",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "la nouvelle comparution"
-                                }
-                              ]
-                            },
-                            {
-                              "type": "text",
-                              "text": " de la personne devant le procureur doit avoir lieu "
-                            },
-                            {
-                              "type": "element",
-                              "name": "MiseEnEvidence",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "dans un délai compris entre 10 et 20 jours"
-                                }
-                              ]
-                            },
-                            {
-                              "type": "text",
-                              "text": " à partir de la décision du JLD."
+                              "text": "présenter"
                             }
                           ]
+                        },
+                        {
+                          "type": "text",
+                          "text": " la personne devant "
+                        },
+                        {
+                          "type": "element",
+                          "name": "MiseEnEvidence",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "le juge des libertés et de la détention (JLD)"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": "."
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Celui-ci peut ordonner un placement sous "
+                        },
+                        {
+                          "type": "element",
+                          "name": "LienInterne",
+                          "attributes": {
+                            "LienPublication": "F2902",
+                            "type": "Fiche d'information conditionnée",
+                            "audience": "Particuliers"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "contrôle judiciaire"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": " ou sous "
+                        },
+                        {
+                          "type": "element",
+                          "name": "LienInterne",
+                          "attributes": {
+                            "LienPublication": "F35705",
+                            "type": "Fiche d'information conditionnée",
+                            "audience": "Particuliers"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "bracelet électronique."
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": " Il peut aussi décider d'un placement en "
+                        },
+                        {
+                          "type": "element",
+                          "name": "LienInterne",
+                          "attributes": {
+                            "LienPublication": "F1042",
+                            "type": "Fiche d'information conditionnée",
+                            "audience": "Particuliers"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "détention provisoire"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": " si l'une des peines proposée est égale ou supérieure à 2 mois d'emprisonnement ferme et que le procureur a demandé sa mise à exécution immédiate."
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Dans ces cas-là, "
+                        },
+                        {
+                          "type": "element",
+                          "name": "MiseEnEvidence",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "la nouvelle comparution"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": " de la personne devant le procureur doit avoir lieu "
+                        },
+                        {
+                          "type": "element",
+                          "name": "MiseEnEvidence",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "dans un délai compris entre 10 et 20 jours"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": " à partir de la décision du JLD."
                         }
                       ]
                     }
@@ -3122,7 +3016,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Comment se déroule l'audience d'homologation dans le cadre d'une procédure de CRPC ?"
+                          "text": "Comment se déroule l'audience d'homologation dans la procédure de CRPC ?"
                         }
                       ]
                     }
@@ -3600,7 +3494,26 @@
                                     },
                                     {
                                       "type": "text",
-                                      "text": " par un commissaire de justice ou être convoquée par procès-verbal."
+                                      "text": " par un commissaire de justice ou être "
+                                    },
+                                    {
+                                      "type": "element",
+                                      "name": "LienInterne",
+                                      "attributes": {
+                                        "LienPublication": "F33849",
+                                        "type": "Fiche Question-réponse conditionnée",
+                                        "audience": "Particuliers"
+                                      },
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "text": "convoquée par procès-verbal"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "text": "."
                                     }
                                   ]
                                 }
@@ -3628,7 +3541,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Comment s'exécute l'ordonnance d'homologation dans le cadre d'une procédure de CRPC ?"
+                          "text": "Comment s'exécute l'ordonnance d'homologation dans la procédure de CRPC ?"
                         }
                       ]
                     }
@@ -3792,7 +3705,53 @@
                     },
                     {
                       "type": "text",
-                      "text": ", un relevé de condamnation pénale est transmis au condamné pour lui indiquer comment la payer. Le condamné bénéficie d'une minoration de 20% si l'amende est payée dans les 30 jours à compter de sa"
+                      "text": ", un "
+                    },
+                    {
+                      "type": "element",
+                      "name": "LienIntra",
+                      "attributes": {
+                        "LienID": "R74658",
+                        "type": "Définition de glossaire"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "relevé de condamnation pénale"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": " est transmis au condamné pour lui indiquer comment la payer. Le condamné bénéficie d'une minoration de "
+                    },
+                    {
+                      "type": "element",
+                      "name": "Valeur",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "20 %"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": " si l'amende est payée dans les "
+                    },
+                    {
+                      "type": "element",
+                      "name": "Valeur",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "30"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": " jours à compter de sa"
                     },
                     {
                       "type": "element",
@@ -3858,6 +3817,90 @@
                       ]
                     }
                   ]
+                },
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "La personne condamnée doit également s’acquitter d’un "
+                    },
+                    {
+                      "type": "element",
+                      "name": "LienInterne",
+                      "attributes": {
+                        "LienPublication": "F1816",
+                        "type": "Fiche d'information conditionnée",
+                        "audience": "Particuliers"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "droit fixe de procédure"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": ", des frais d’avocat si elle ne bénéficie pas de l’"
+                    },
+                    {
+                      "type": "element",
+                      "name": "LienInterne",
+                      "attributes": {
+                        "LienPublication": "F18074",
+                        "type": "Fiche d'information conditionnée",
+                        "audience": "Particuliers"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "aide juridictionnelle"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": " et d’éventuels "
+                    },
+                    {
+                      "type": "element",
+                      "name": "LienIntra",
+                      "attributes": {
+                        "LienID": "R12532",
+                        "type": "Définition de glossaire"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "dommages et intérêts"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": " à verser à la "
+                    },
+                    {
+                      "type": "element",
+                      "name": "LienIntra",
+                      "attributes": {
+                        "LienID": "R53960",
+                        "type": "Définition de glossaire"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "partie civile"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": "."
+                    }
+                  ]
                 }
               ]
             },
@@ -3875,7 +3918,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Comment contester l'ordonnance d'homologation dans le cadre d'une procédure de CRPC ?"
+                          "text": "Comment contester l'ordonnance d'homologation dans la procédure de CRPC ?"
                         }
                       ]
                     }
@@ -3954,7 +3997,7 @@
                     },
                     {
                       "type": "element",
-                      "name": "MiseEnEvidence",
+                      "name": "Expression",
                       "children": [
                         {
                           "type": "text",
@@ -3965,6 +4008,40 @@
                     {
                       "type": "text",
                       "text": "."
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Pour faire appel, le condamné doit "
+                    },
+                    {
+                      "type": "element",
+                      "name": "MiseEnEvidence",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "se déplacer au greffe du tribunal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": " qui a rendu la décision. Il peut demander à son avocat de faire appel pour lui."
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "S’il a été incarcéré à la suite de l’audience, l’appel est enregistré au greffe de la prison et transmis au tribunal."
                     }
                   ]
                 },
@@ -4018,7 +4095,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "., c'est à dire si le procureur fait également appel après celui formé par le condamné."
+                      "text": ", c'est-à-dire si le procureur fait également appel après celui formé par le condamné."
                     }
                   ]
                 }
@@ -4038,7 +4115,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Que doit faire la victime pour être indemnisée dans le cadre d'une procédure de CRPC ?"
+                          "text": "Que doit faire la victime pour être indemnisée dans la procédure de CRPC ?"
                         }
                       ]
                     }
@@ -4074,7 +4151,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "La procédure de CRPC n'empêche pas la victime d'obtenir une indemnisation en se"
+                      "text": "La procédure de CRPC n'empêche pas la victime d'obtenir une indemnisation en se "
                     },
                     {
                       "type": "element",
@@ -4316,8 +4393,18 @@
                       ]
                     },
                     {
+                      "type": "element",
+                      "name": "MiseEnEvidence",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "uniquement sur son indemnisation"
+                        }
+                      ]
+                    },
+                    {
                       "type": "text",
-                      "text": " de cette décision dans les "
+                      "text": " dans les "
                     },
                     {
                       "type": "element",
@@ -4462,6 +4549,45 @@
                     {
                       "type": "text",
                       "text": "Déroulement d'une affaire devant le tribunal correctionnel"
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Theme",
+                  "attributes": {
+                    "ID": "N19807"
+                  },
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "Titre",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Justice"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Fiche",
+              "attributes": {
+                "ID": "F1816",
+                "audience": "Particuliers"
+              },
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Titre",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Coût d'un procès en justice"
                     }
                   ]
                 },
@@ -4753,41 +4879,6 @@
           "type": "element",
           "name": "Definition",
           "attributes": {
-            "ID": "R55691"
-          },
-          "children": [
-            {
-              "type": "element",
-              "name": "Titre",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Homologation"
-                }
-              ]
-            },
-            {
-              "type": "element",
-              "name": "Texte",
-              "children": [
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Approbation d'un acte ou d'une convention par le juge"
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "element",
-          "name": "Definition",
-          "attributes": {
             "ID": "R51083"
           },
           "children": [
@@ -4914,6 +5005,41 @@
           "type": "element",
           "name": "Definition",
           "attributes": {
+            "ID": "R60006"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Exécution d'une décision de justice"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Texte",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Mise en application des mesures ou condamnations rendues par un juge dans une décision judiciaire"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Definition",
+          "attributes": {
             "ID": "R53873"
           },
           "children": [
@@ -4949,6 +5075,76 @@
           "type": "element",
           "name": "Definition",
           "attributes": {
+            "ID": "R74658"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Relevé de condamnation pénale"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Texte",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Document qui synthétise une décision pénale, en indiquant les différentes condamnations prononcées à l’encontre de l’auteur des faits"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Definition",
+          "attributes": {
+            "ID": "R55691"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Homologation"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Texte",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Approbation d'un acte ou d'une convention par le juge"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Definition",
+          "attributes": {
             "ID": "R52097"
           },
           "children": [
@@ -4973,6 +5169,41 @@
                     {
                       "type": "text",
                       "text": "Personne soupçonnée d'avoir commis un délit ou une contravention et poursuivie devant le tribunal de police ou devant le tribunal correctionnel"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Definition",
+          "attributes": {
+            "ID": "R52092"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Information judiciaire"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Texte",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Enquête judiciaire menée dans une affaire pénale et dirigée par un juge d'instruction"
                     }
                   ]
                 }
@@ -5089,6 +5320,41 @@
           "type": "element",
           "name": "Definition",
           "attributes": {
+            "ID": "R53960"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Partie civile"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Texte",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Personne qui demande au juge chargé de la répression d'une infraction la réparation du préjudice que cette infraction lui a causé"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Definition",
+          "attributes": {
             "ID": "R52112"
           },
           "children": [
@@ -5193,42 +5459,6 @@
         },
         {
           "type": "element",
-          "name": "Abreviation",
-          "attributes": {
-            "ID": "R65618",
-            "type": "Sigle"
-          },
-          "children": [
-            {
-              "type": "element",
-              "name": "Titre",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "JLD"
-                }
-              ]
-            },
-            {
-              "type": "element",
-              "name": "Texte",
-              "children": [
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Juge des libertés et de la détention"
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "element",
           "name": "QuestionReponse",
           "attributes": {
             "ID": "F1157",
@@ -5262,6 +5492,46 @@
                 {
                   "type": "text",
                   "text": "L'avocat est-il obligatoire dans un procès pénal ?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "QuestionReponse",
+          "attributes": {
+            "ID": "F33849",
+            "audience": "Particuliers"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Convocation par procès-verbal (CPPV) : quelles sont les règles ?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "QuestionReponse",
+          "attributes": {
+            "ID": "F1454",
+            "audience": "Particuliers"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Procès pénal : qu'est-ce qu'une partie civile ?"
                 }
               ]
             }

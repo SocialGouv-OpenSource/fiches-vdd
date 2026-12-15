@@ -20,7 +20,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Que faire d'un animal trouvé mort sur la voie publique ?"
+              "text": "Que faire quand on trouve un animal mort sur la voie publique ?"
             }
           ]
         },
@@ -80,7 +80,7 @@
           "children": [
             {
               "type": "text",
-              "text": "modified 2025-01-02"
+              "text": "modified 2026-12-11"
             }
           ]
         },
@@ -247,7 +247,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Que faire d'un animal trouvé mort sur la voie publique ?"
+                  "text": "Que faire quand on trouve un animal mort sur la voie publique ?"
                 }
               ]
             }
@@ -392,7 +392,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "La désignation de l’entreprise chargée de la collecte et de l’élimination des cadavres d’animaux relève de la compétence de l’État."
+                  "text": "Si vous trouvez un animal mort sur la voie publique ou dans votre jardin, vous devez en demander l'enlèvement par une entreprise d’équarissage, c’est-à-dire un établissement agréé qui en assurera l’élimination par incinération."
                 }
               ]
             },
@@ -402,7 +402,510 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Dans chaque département, la "
+                  "text": "Si "
+                },
+                {
+                  "type": "element",
+                  "name": "MiseEnEvidence",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "vous connaissez le propriétaire"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": " de l’animal mort, c’est à lui que revient la charge de demander l’enlèvement du cadavre."
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Paragraphe",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Si "
+                },
+                {
+                  "type": "element",
+                  "name": "MiseEnEvidence",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "vous ne connaissez pas le propriétaire"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": " de l’animal mort ou si l’animal mort est un "
+                },
+                {
+                  "type": "element",
+                  "name": "MiseEnEvidence",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "animal sauvage"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": ", vous devez contacter la personne ou le service suivant, selon l’endroit où se trouve le cadavre, afin qu’il se charge d’en demander l’enlèvement :"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Liste",
+              "attributes": {
+                "type": "puce"
+              },
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Item",
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Sur un "
+                        },
+                        {
+                          "type": "element",
+                          "name": "MiseEnEvidence",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "terrain privé"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": " : le "
+                        },
+                        {
+                          "type": "element",
+                          "name": "MiseEnEvidence",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "propriétaire"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": " du terrain"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Item",
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Sur un "
+                        },
+                        {
+                          "type": "element",
+                          "name": "MiseEnEvidence",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "espace public communal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": " ou une "
+                        },
+                        {
+                          "type": "element",
+                          "name": "MiseEnEvidence",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "voie publique communale"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": " : la "
+                        },
+                        {
+                          "type": "element",
+                          "name": "MiseEnEvidence",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "mairie"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Item",
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "En bordure d’une "
+                        },
+                        {
+                          "type": "element",
+                          "name": "MiseEnEvidence",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "route départementale"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": " : le service en charge des routes du "
+                        },
+                        {
+                          "type": "element",
+                          "name": "MiseEnEvidence",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "conseil départemental"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Item",
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "En bordure d’une "
+                        },
+                        {
+                          "type": "element",
+                          "name": "MiseEnEvidence",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "route nationale"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": " ou d’une "
+                        },
+                        {
+                          "type": "element",
+                          "name": "MiseEnEvidence",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "autoroute non concédée"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": " : la "
+                        },
+                        {
+                          "type": "element",
+                          "name": "MiseEnEvidence",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "direction interdépartementale des routes"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Item",
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "En bordure d’une "
+                        },
+                        {
+                          "type": "element",
+                          "name": "MiseEnEvidence",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "autoroute concédée"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": " : la "
+                        },
+                        {
+                          "type": "element",
+                          "name": "MiseEnEvidence",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "société concessionnaire"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": ". Vous pouvez utiliser une borne d'urgence ou l’application SOS Autoroute pour appeler la société concessionnaire"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Item",
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "En bordure d’un "
+                        },
+                        {
+                          "type": "element",
+                          "name": "MiseEnEvidence",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "canal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": " : "
+                        },
+                        {
+                          "type": "element",
+                          "name": "MiseEnEvidence",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Voies Navigables de France"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": "."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "OuSAdresser",
+              "attributes": {
+                "ID": "R1",
+                "sve": "non",
+                "type": "Local personnalisé sur SP"
+              },
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Titre",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Mairie"
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "PivotLocal",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "mairie"
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "RessourceWeb",
+                  "attributes": {
+                    "URL": "https://lannuaire.service-public.gouv.fr/navigation/mairie"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "OuSAdresser",
+              "attributes": {
+                "ID": "R3",
+                "sve": "non",
+                "type": "Local personnalisé sur SP"
+              },
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Titre",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Services du département"
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "PivotLocal",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "cg"
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "RessourceWeb",
+                  "attributes": {
+                    "URL": "https://lannuaire.service-public.gouv.fr/navigation/cg"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "OuSAdresser",
+              "attributes": {
+                "ID": "R55465",
+                "sve": "non",
+                "type": "Local personnalisé sur SP"
+              },
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Titre",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Direction interdépartementale des routes (Dir)"
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "PivotLocal",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "did_routes"
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "RessourceWeb",
+                  "attributes": {
+                    "URL": "https://lannuaire.service-public.gouv.fr/navigation/did_routes"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "OuSAdresser",
+              "attributes": {
+                "ID": "R79596",
+                "sve": "non",
+                "type": "National"
+              },
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Titre",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Voies navigables de France"
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "RessourceWeb",
+                  "attributes": {
+                    "URL": "https://www.vnf.fr/vnf/accueil/contact/"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Paragraphe",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Le maire, lorsqu’il n’est pas juridiquement compétent, peut saisir l’administration compétente pour demander l’enlèvement."
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Paragraphe",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "La désignation de l’entreprise chargée de la collecte et de l’élimination des cadavres d’animaux relève de la compétence de l’État. Dans chaque département, la "
                 },
                 {
                   "type": "element",
@@ -468,158 +971,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Parfois ces informations sont reprises dans un arrêté préfectoral affiché en mairie."
-                }
-              ]
-            },
-            {
-              "type": "element",
-              "name": "TitreFlottant",
-              "children": [
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Qui doit demander l’enlèvement de l'animal mort à la société d'équarrissage ?"
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "element",
-              "name": "Paragraphe",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Le propriétaire de l’animal, s’il est connu."
-                }
-              ]
-            },
-            {
-              "type": "element",
-              "name": "Paragraphe",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Si le propriétaire est inconnu ou s’il s’agit d’un animal sauvage mort :"
-                }
-              ]
-            },
-            {
-              "type": "element",
-              "name": "Liste",
-              "attributes": {
-                "type": "puce"
-              },
-              "children": [
-                {
-                  "type": "element",
-                  "name": "Item",
-                  "children": [
-                    {
-                      "type": "element",
-                      "name": "Paragraphe",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "Sur un terrain privé : le propriétaire du terrain"
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Item",
-                  "children": [
-                    {
-                      "type": "element",
-                      "name": "Paragraphe",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "Sur un espace public communal ou une voie publique communale : le maire de la commune"
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Item",
-                  "children": [
-                    {
-                      "type": "element",
-                      "name": "Paragraphe",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "En bordure d’une route départementale : le service en charge des routes du Conseil départemental"
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Item",
-                  "children": [
-                    {
-                      "type": "element",
-                      "name": "Paragraphe",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "En bordure d’une route nationale ou d’une autoroute non concédée : la direction interdépartementale des routes"
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Item",
-                  "children": [
-                    {
-                      "type": "element",
-                      "name": "Paragraphe",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "En bordure d’une autoroute concédée : la société concessionnaire"
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Item",
-                  "children": [
-                    {
-                      "type": "element",
-                      "name": "Paragraphe",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "En bordure d’un canal : Voies Navigables de France."
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "element",
-              "name": "Paragraphe",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Le maire, lorsqu’il n’est pas juridiquement compétent, peut saisir l’administration compétente pour demander l’enlèvement."
+                  "text": "L'identité et les coordonnées de ce prestataire sont fournies par un arrêté préfectoral qui doit être affiché dans les mairies du département."
                 }
               ]
             }

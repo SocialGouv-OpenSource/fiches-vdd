@@ -1404,6 +1404,55 @@
                       }
                     }
                   ]
+                },
+                {
+                  "type": "element",
+                  "name": "ANoter",
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "Titre",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "À noter"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Les correspondants TPE PME de la Banque de France font partie du "
+                        },
+                        {
+                          "type": "element",
+                          "name": "MiseEnEvidence",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "LienExterne",
+                              "attributes": {
+                                "URL": "https://conseillers-entreprises.service-public.gouv.fr/aide-entreprise/accueil/demande/tresorerie?mtm_campaign=entreprendre&mtm_kwd=F22316-contenu-fiche"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Service Public Conseillers entreprises"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": ". Ce service vous permet d'être rappelé directement par le bon conseiller près de chez vous, en coordination avec d'autres conseillers en mesure de vous aider (CCI, CMA, Urssaf, DGFIP)."
+                        }
+                      ]
+                    }
+                  ]
                 }
               ]
             },
@@ -2133,6 +2182,55 @@
                         {
                           "type": "text",
                           "text": "Banque de France"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "ANoter",
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "Titre",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "À noter"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Pour évaluer la pertinence de saisir la médiation du crédit par rapport à votre situation, vous pouvez utiliser le "
+                        },
+                        {
+                          "type": "element",
+                          "name": "MiseEnEvidence",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "LienExterne",
+                              "attributes": {
+                                "URL": "https://conseillers-entreprises.service-public.gouv.fr/aide-entreprise/accueil/demande/tresorerie?mtm_campaign=entreprendre&mtm_kwd=F22316-contenu-fiche"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Service Public Conseillers entreprises"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": ". Vous serez rappelé par le correspondant TPE-PME de la Banque de France, de votre département, qui vous conseillera."
                         }
                       ]
                     }

@@ -1061,7 +1061,7 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Demander l'aide au recouvrement"
+                                  "text": "Demander en ligne l'aide au recouvrement du Fonds de garantie des victimes (Sarvi)"
                                 }
                               ]
                             },
@@ -1309,7 +1309,7 @@
                                       "type": "element",
                                       "name": "LienExterne",
                                       "attributes": {
-                                        "URL": "https://www.fondsdegarantie.fr/wp-content/uploads/2020/03/Certificat-de-non-recours2.pdf"
+                                        "URL": "file:///C:/Users/BV0204AA/Downloads/SARVI-Notice-detaillee-annexes-V12%20(2).pdf"
                                       },
                                       "children": [
                                         {
@@ -2322,7 +2322,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Demander l'aide au recouvrement"
+                  "text": "Demander en ligne l'aide au recouvrement du Fonds de garantie des victimes (Sarvi)"
                 }
               ]
             },
@@ -2359,7 +2359,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Demander l'aide au recouvrement"
+                  "text": "Fonds de garantie des victimes - Sarvi : demande d'aide au recouvrement :"
                 }
               ]
             },
@@ -2489,7 +2489,7 @@
           "attributes": {
             "type": "Information pratique",
             "ID": "R32266",
-            "URL": "https://www.fondsdegarantie.fr/wp-content/uploads/2020/03/Certificat-de-non-recours2.pdf",
+            "URL": "file:///C:/Users/BV0204AA/Downloads/SARVI-Notice-detaillee-annexes-V12%20(2).pdf",
             "audience": "Particuliers"
           },
           "children": [
@@ -2499,7 +2499,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Exemple de certificat de non recours à fournir au Sarvi"
+                  "text": "Comment constituer un dossier Sarvi et bénéficier de l’aide au recouvrement ?"
                 }
               ]
             },
@@ -2569,7 +2569,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "FAQ sur le Sarvi"
+                  "text": "FAQ sur les fonds de garantie des victimes (notamment Sarvi)"
                 }
               ]
             },

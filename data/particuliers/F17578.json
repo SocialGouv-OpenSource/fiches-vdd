@@ -2293,7 +2293,7 @@
                             },
                             {
                               "type": "text",
-                              "text": "...) pour les projets de rénovation énergétique."
+                              "text": ",...) pour les projets de rénovation énergétique."
                             }
                           ]
                         },
@@ -6960,25 +6960,7 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Vous pouvez remplir votre "
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "LienInterne",
-                                  "attributes": {
-                                    "LienPublication": "R69828",
-                                    "type": "Sigle"
-                                  },
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "DAACT"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "text": " par internet ou sur un formulaire papier."
+                                  "text": "Vous pouvez remplir votre DACCT par internet ou sur un formulaire papier."
                                 }
                               ]
                             },
@@ -7068,7 +7050,26 @@
                                           "children": [
                                             {
                                               "type": "text",
-                                              "text": "Selon votre commune, vous êtes obligé d’utiliser un autre service en ligne. Pour le connaitre, vous devez contacter votre mairie."
+                                              "text": "Selon votre commune, vous êtes obligé d’utiliser un autre service en ligne. Pour le connaitre, vous devez contacter votre mairie. Par exemple : à Paris, il s’agit du "
+                                            },
+                                            {
+                                              "type": "element",
+                                              "name": "LienInterne",
+                                              "attributes": {
+                                                "LienPublication": "R66455",
+                                                "type": "Téléservice",
+                                                "audience": "Particuliers"
+                                              },
+                                              "children": [
+                                                {
+                                                  "type": "text",
+                                                  "text": "Basu"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "type": "text",
+                                              "text": "."
                                             }
                                           ]
                                         },
@@ -7107,107 +7108,6 @@
                                               "attributes": {
                                                 "URL": "https://lannuaire.service-public.gouv.fr/navigation/mairie"
                                               }
-                                            }
-                                          ]
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "type": "element",
-                                      "name": "Exemple",
-                                      "children": [
-                                        {
-                                          "type": "element",
-                                          "name": "Titre",
-                                          "children": [
-                                            {
-                                              "type": "text",
-                                              "text": "Exemple"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "type": "element",
-                                          "name": "Paragraphe",
-                                          "children": [
-                                            {
-                                              "type": "text",
-                                              "text": "Pour Paris, il s’agit du "
-                                            },
-                                            {
-                                              "type": "element",
-                                              "name": "LienInterne",
-                                              "attributes": {
-                                                "LienPublication": "R65617",
-                                                "type": "Acronyme"
-                                              },
-                                              "children": [
-                                                {
-                                                  "type": "text",
-                                                  "text": "Basu"
-                                                }
-                                              ]
-                                            },
-                                            {
-                                              "type": "text",
-                                              "text": " :"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "type": "element",
-                                          "name": "ServiceEnLigne",
-                                          "attributes": {
-                                            "ID": "R66455",
-                                            "URL": "https://teleservices.paris.fr/demarchesurbanisme/jsp/site/Portal.jsp?page=accueil",
-                                            "audience": "Particuliers",
-                                            "type": "Téléservice"
-                                          },
-                                          "children": [
-                                            {
-                                              "type": "element",
-                                              "name": "Titre",
-                                              "children": [
-                                                {
-                                                  "type": "text",
-                                                  "text": "Bureau accueil et service à l'usager (Basu) de Paris : guichet électronique unique"
-                                                }
-                                              ]
-                                            },
-                                            {
-                                              "type": "element",
-                                              "name": "Source",
-                                              "attributes": {
-                                                "ID": "R30894"
-                                              },
-                                              "children": [
-                                                {
-                                                  "type": "text",
-                                                  "text": "Ville de Paris"
-                                                }
-                                              ]
-                                            },
-                                            {
-                                              "type": "element",
-                                              "name": "Introduction",
-                                              "children": [
-                                                {
-                                                  "type": "element",
-                                                  "name": "Texte",
-                                                  "children": [
-                                                    {
-                                                      "type": "element",
-                                                      "name": "Paragraphe",
-                                                      "children": [
-                                                        {
-                                                          "type": "text",
-                                                          "text": "Guichet électronique unique pour toutes vos démarches d'urbanisme à Paris : préparer votre dossier, suivre vos demandes et déclarer vos chantiers."
-                                                        }
-                                                      ]
-                                                    }
-                                                  ]
-                                                }
-                                              ]
                                             }
                                           ]
                                         }
@@ -7303,25 +7203,7 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "Selon votre projet et son emplacement, vous devez joindre à votre "
-                                        },
-                                        {
-                                          "type": "element",
-                                          "name": "LienInterne",
-                                          "attributes": {
-                                            "LienPublication": "R69828",
-                                            "type": "Sigle"
-                                          },
-                                          "children": [
-                                            {
-                                              "type": "text",
-                                              "text": "DAACT"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "type": "text",
-                                          "text": " des attestations certifiant le respect de certaines règles de construction :"
+                                          "text": "Selon votre projet et son emplacement, vous devez joindre à votre DAACT des attestations certifiant le respect de certaines règles de construction :"
                                         }
                                       ]
                                     },
@@ -7460,21 +7342,7 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Vous pouvez transmettre votre "
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "LienInterne",
-                                  "attributes": {
-                                    "LienPublication": "R69828",
-                                    "type": "Sigle"
-                                  },
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "DAACT"
-                                    }
-                                  ]
+                                  "text": "Vous pouvez transmettre votre DAACT "
                                 },
                                 {
                                   "type": "element",
@@ -7646,25 +7514,7 @@
                                     },
                                     {
                                       "type": "text",
-                                      "text": " doit obligatoirement transmettre sa "
-                                    },
-                                    {
-                                      "type": "element",
-                                      "name": "LienInterne",
-                                      "attributes": {
-                                        "LienPublication": "R69828",
-                                        "type": "Sigle"
-                                      },
-                                      "children": [
-                                        {
-                                          "type": "text",
-                                          "text": "DAACT"
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "type": "text",
-                                      "text": " par internet si le projet se situe dans une commune de plus de 3 500 habitants."
+                                      "text": " doit obligatoirement transmettre sa DAACT par internet si le projet se situe dans une commune de plus de 3 500 habitants."
                                     }
                                   ]
                                 }
@@ -7697,25 +7547,7 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "Si votre commune est raccordée, vous télétransmettez votre "
-                                        },
-                                        {
-                                          "type": "element",
-                                          "name": "LienInterne",
-                                          "attributes": {
-                                            "LienPublication": "R69828",
-                                            "type": "Sigle"
-                                          },
-                                          "children": [
-                                            {
-                                              "type": "text",
-                                              "text": "DAACT"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "type": "text",
-                                          "text": " via "
+                                          "text": "Si votre commune est raccordée, vous télétransmettez votre DAACT via "
                                         },
                                         {
                                           "type": "element",
@@ -7794,108 +7626,26 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "Vous devez utiliser le service en ligne spécifique de votre mairie."
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "type": "element",
-                                      "name": "Exemple",
-                                      "children": [
-                                        {
-                                          "type": "element",
-                                          "name": "Titre",
-                                          "children": [
-                                            {
-                                              "type": "text",
-                                              "text": "Exemple"
-                                            }
-                                          ]
+                                          "text": "Vous devez utiliser le service en ligne spécifique de votre mairie. Par exemple : à Paris, il s’agit du "
                                         },
                                         {
                                           "type": "element",
-                                          "name": "Paragraphe",
-                                          "children": [
-                                            {
-                                              "type": "text",
-                                              "text": "Pour Paris, il s’agit du "
-                                            },
-                                            {
-                                              "type": "element",
-                                              "name": "LienInterne",
-                                              "attributes": {
-                                                "LienPublication": "R65617",
-                                                "type": "Acronyme"
-                                              },
-                                              "children": [
-                                                {
-                                                  "type": "text",
-                                                  "text": "Basu"
-                                                }
-                                              ]
-                                            },
-                                            {
-                                              "type": "text",
-                                              "text": " :"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "type": "element",
-                                          "name": "ServiceEnLigne",
+                                          "name": "LienInterne",
                                           "attributes": {
-                                            "ID": "R66455",
-                                            "URL": "https://teleservices.paris.fr/demarchesurbanisme/jsp/site/Portal.jsp?page=accueil",
-                                            "audience": "Particuliers",
-                                            "type": "Téléservice"
+                                            "LienPublication": "R66455",
+                                            "type": "Téléservice",
+                                            "audience": "Particuliers"
                                           },
                                           "children": [
                                             {
-                                              "type": "element",
-                                              "name": "Titre",
-                                              "children": [
-                                                {
-                                                  "type": "text",
-                                                  "text": "Bureau accueil et service à l'usager (Basu) de Paris : guichet électronique unique"
-                                                }
-                                              ]
-                                            },
-                                            {
-                                              "type": "element",
-                                              "name": "Source",
-                                              "attributes": {
-                                                "ID": "R30894"
-                                              },
-                                              "children": [
-                                                {
-                                                  "type": "text",
-                                                  "text": "Ville de Paris"
-                                                }
-                                              ]
-                                            },
-                                            {
-                                              "type": "element",
-                                              "name": "Introduction",
-                                              "children": [
-                                                {
-                                                  "type": "element",
-                                                  "name": "Texte",
-                                                  "children": [
-                                                    {
-                                                      "type": "element",
-                                                      "name": "Paragraphe",
-                                                      "children": [
-                                                        {
-                                                          "type": "text",
-                                                          "text": "Guichet électronique unique pour toutes vos démarches d'urbanisme à Paris : préparer votre dossier, suivre vos demandes et déclarer vos chantiers."
-                                                        }
-                                                      ]
-                                                    }
-                                                  ]
-                                                }
-                                              ]
+                                              "type": "text",
+                                              "text": "Basu"
                                             }
                                           ]
+                                        },
+                                        {
+                                          "type": "text",
+                                          "text": "."
                                         }
                                       ]
                                     }
@@ -7921,25 +7671,7 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "Votre mairie peut vous indiquer un e-mail sur lequel envoyer votre "
-                                        },
-                                        {
-                                          "type": "element",
-                                          "name": "LienInterne",
-                                          "attributes": {
-                                            "LienPublication": "R69828",
-                                            "type": "Sigle"
-                                          },
-                                          "children": [
-                                            {
-                                              "type": "text",
-                                              "text": "DAACT"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "type": "text",
-                                          "text": " par voie électronique."
+                                          "text": "Votre mairie peut vous indiquer un e-mail sur lequel envoyer votre DAACT par voie électronique."
                                         }
                                       ]
                                     }
@@ -8096,7 +7828,7 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Si vous réalisez votre projet sans autorisation ou s’il est non conforme à l’autorisation obtenue, vous risquez les sanctions cumulatives suivantes :"
+                              "text": "Si vous réalisez votre projet sans les autorisations nécessaires ou s’il est non conforme à l’autorisation d’urbanisme obtenue, vous risquez les sanctions cumulatives suivantes :"
                             }
                           ]
                         },
@@ -8313,7 +8045,41 @@
                                   "children": [
                                     {
                                       "type": "text",
-                                      "text": "6 mois d’emprisonnement en cas de récidive."
+                                      "text": "6 mois d’emprisonnement en cas de récidive"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Remise en état initial des lieux à vos frais (en cas de location, votre "
+                                    },
+                                    {
+                                      "type": "element",
+                                      "name": "LienIntra",
+                                      "attributes": {
+                                        "LienID": "R60878",
+                                        "type": "Définition de glossaire"
+                                      },
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "text": "bailleur"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "text": " peut conserver les travaux réalisés sans vous indemniser)."
                                     }
                                   ]
                                 }
@@ -8495,7 +8261,7 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Vous pouvez également les déclarer à l’aide d’un formulaire à transmettre au centre des impôts fonciers dont vous dépendez :"
+                              "text": "Vous pouvez également les déclarer à l’aide d’un formulaire à transmettre au centre des impôts fonciers dont vous dépendez."
                             }
                           ]
                         },
@@ -10333,7 +10099,7 @@
                             },
                             {
                               "type": "text",
-                              "text": "...) pour les projets de rénovation énergétique."
+                              "text": ",...) pour les projets de rénovation énergétique."
                             }
                           ]
                         },
@@ -15413,25 +15179,7 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Vous pouvez remplir votre "
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "LienInterne",
-                                  "attributes": {
-                                    "LienPublication": "R69828",
-                                    "type": "Sigle"
-                                  },
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "DAACT"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "text": " par internet ou sur un formulaire papier."
+                                  "text": "Vous pouvez remplir votre DACCT par internet ou sur un formulaire papier."
                                 }
                               ]
                             },
@@ -15521,7 +15269,26 @@
                                           "children": [
                                             {
                                               "type": "text",
-                                              "text": "Selon votre commune, vous êtes obligé d’utiliser un autre service en ligne. Pour le connaitre, vous devez contacter votre mairie."
+                                              "text": "Selon votre commune, vous êtes obligé d’utiliser un autre service en ligne. Pour le connaitre, vous devez contacter votre mairie. Par exemple : à Paris, il s’agit du "
+                                            },
+                                            {
+                                              "type": "element",
+                                              "name": "LienInterne",
+                                              "attributes": {
+                                                "LienPublication": "R66455",
+                                                "type": "Téléservice",
+                                                "audience": "Particuliers"
+                                              },
+                                              "children": [
+                                                {
+                                                  "type": "text",
+                                                  "text": "Basu"
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "type": "text",
+                                              "text": "."
                                             }
                                           ]
                                         },
@@ -15560,107 +15327,6 @@
                                               "attributes": {
                                                 "URL": "https://lannuaire.service-public.gouv.fr/navigation/mairie"
                                               }
-                                            }
-                                          ]
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "type": "element",
-                                      "name": "Exemple",
-                                      "children": [
-                                        {
-                                          "type": "element",
-                                          "name": "Titre",
-                                          "children": [
-                                            {
-                                              "type": "text",
-                                              "text": "Exemple"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "type": "element",
-                                          "name": "Paragraphe",
-                                          "children": [
-                                            {
-                                              "type": "text",
-                                              "text": "Pour Paris, il s’agit du "
-                                            },
-                                            {
-                                              "type": "element",
-                                              "name": "LienInterne",
-                                              "attributes": {
-                                                "LienPublication": "R65617",
-                                                "type": "Acronyme"
-                                              },
-                                              "children": [
-                                                {
-                                                  "type": "text",
-                                                  "text": "Basu"
-                                                }
-                                              ]
-                                            },
-                                            {
-                                              "type": "text",
-                                              "text": " :"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "type": "element",
-                                          "name": "ServiceEnLigne",
-                                          "attributes": {
-                                            "ID": "R66455",
-                                            "URL": "https://teleservices.paris.fr/demarchesurbanisme/jsp/site/Portal.jsp?page=accueil",
-                                            "audience": "Particuliers",
-                                            "type": "Téléservice"
-                                          },
-                                          "children": [
-                                            {
-                                              "type": "element",
-                                              "name": "Titre",
-                                              "children": [
-                                                {
-                                                  "type": "text",
-                                                  "text": "Bureau accueil et service à l'usager (Basu) de Paris : guichet électronique unique"
-                                                }
-                                              ]
-                                            },
-                                            {
-                                              "type": "element",
-                                              "name": "Source",
-                                              "attributes": {
-                                                "ID": "R30894"
-                                              },
-                                              "children": [
-                                                {
-                                                  "type": "text",
-                                                  "text": "Ville de Paris"
-                                                }
-                                              ]
-                                            },
-                                            {
-                                              "type": "element",
-                                              "name": "Introduction",
-                                              "children": [
-                                                {
-                                                  "type": "element",
-                                                  "name": "Texte",
-                                                  "children": [
-                                                    {
-                                                      "type": "element",
-                                                      "name": "Paragraphe",
-                                                      "children": [
-                                                        {
-                                                          "type": "text",
-                                                          "text": "Guichet électronique unique pour toutes vos démarches d'urbanisme à Paris : préparer votre dossier, suivre vos demandes et déclarer vos chantiers."
-                                                        }
-                                                      ]
-                                                    }
-                                                  ]
-                                                }
-                                              ]
                                             }
                                           ]
                                         }
@@ -15756,25 +15422,7 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "Selon votre projet et son emplacement, vous devez joindre à votre "
-                                        },
-                                        {
-                                          "type": "element",
-                                          "name": "LienInterne",
-                                          "attributes": {
-                                            "LienPublication": "R69828",
-                                            "type": "Sigle"
-                                          },
-                                          "children": [
-                                            {
-                                              "type": "text",
-                                              "text": "DAACT"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "type": "text",
-                                          "text": " des attestations certifiant le respect de certaines règles de construction :"
+                                          "text": "Selon votre projet et son emplacement, vous devez joindre à votre DAACT des attestations certifiant le respect de certaines règles de construction :"
                                         }
                                       ]
                                     },
@@ -15913,21 +15561,7 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Vous pouvez transmettre votre "
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "LienInterne",
-                                  "attributes": {
-                                    "LienPublication": "R69828",
-                                    "type": "Sigle"
-                                  },
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "DAACT"
-                                    }
-                                  ]
+                                  "text": "Vous pouvez transmettre votre DAACT "
                                 },
                                 {
                                   "type": "element",
@@ -16099,25 +15733,7 @@
                                     },
                                     {
                                       "type": "text",
-                                      "text": " doit obligatoirement transmettre sa "
-                                    },
-                                    {
-                                      "type": "element",
-                                      "name": "LienInterne",
-                                      "attributes": {
-                                        "LienPublication": "R69828",
-                                        "type": "Sigle"
-                                      },
-                                      "children": [
-                                        {
-                                          "type": "text",
-                                          "text": "DAACT"
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "type": "text",
-                                      "text": " par internet si le projet se situe dans une commune de plus de 3 500 habitants."
+                                      "text": " doit obligatoirement transmettre sa DAACT par internet si le projet se situe dans une commune de plus de 3 500 habitants."
                                     }
                                   ]
                                 }
@@ -16150,25 +15766,7 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "Si votre commune est raccordée, vous télétransmettez votre "
-                                        },
-                                        {
-                                          "type": "element",
-                                          "name": "LienInterne",
-                                          "attributes": {
-                                            "LienPublication": "R69828",
-                                            "type": "Sigle"
-                                          },
-                                          "children": [
-                                            {
-                                              "type": "text",
-                                              "text": "DAACT"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "type": "text",
-                                          "text": " via "
+                                          "text": "Si votre commune est raccordée, vous télétransmettez votre DAACT via "
                                         },
                                         {
                                           "type": "element",
@@ -16247,108 +15845,26 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "Vous devez utiliser le service en ligne spécifique de votre mairie."
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "type": "element",
-                                      "name": "Exemple",
-                                      "children": [
-                                        {
-                                          "type": "element",
-                                          "name": "Titre",
-                                          "children": [
-                                            {
-                                              "type": "text",
-                                              "text": "Exemple"
-                                            }
-                                          ]
+                                          "text": "Vous devez utiliser le service en ligne spécifique de votre mairie. Par exemple : à Paris, il s’agit du "
                                         },
                                         {
                                           "type": "element",
-                                          "name": "Paragraphe",
-                                          "children": [
-                                            {
-                                              "type": "text",
-                                              "text": "Pour Paris, il s’agit du "
-                                            },
-                                            {
-                                              "type": "element",
-                                              "name": "LienInterne",
-                                              "attributes": {
-                                                "LienPublication": "R65617",
-                                                "type": "Acronyme"
-                                              },
-                                              "children": [
-                                                {
-                                                  "type": "text",
-                                                  "text": "Basu"
-                                                }
-                                              ]
-                                            },
-                                            {
-                                              "type": "text",
-                                              "text": " :"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "type": "element",
-                                          "name": "ServiceEnLigne",
+                                          "name": "LienInterne",
                                           "attributes": {
-                                            "ID": "R66455",
-                                            "URL": "https://teleservices.paris.fr/demarchesurbanisme/jsp/site/Portal.jsp?page=accueil",
-                                            "audience": "Particuliers",
-                                            "type": "Téléservice"
+                                            "LienPublication": "R66455",
+                                            "type": "Téléservice",
+                                            "audience": "Particuliers"
                                           },
                                           "children": [
                                             {
-                                              "type": "element",
-                                              "name": "Titre",
-                                              "children": [
-                                                {
-                                                  "type": "text",
-                                                  "text": "Bureau accueil et service à l'usager (Basu) de Paris : guichet électronique unique"
-                                                }
-                                              ]
-                                            },
-                                            {
-                                              "type": "element",
-                                              "name": "Source",
-                                              "attributes": {
-                                                "ID": "R30894"
-                                              },
-                                              "children": [
-                                                {
-                                                  "type": "text",
-                                                  "text": "Ville de Paris"
-                                                }
-                                              ]
-                                            },
-                                            {
-                                              "type": "element",
-                                              "name": "Introduction",
-                                              "children": [
-                                                {
-                                                  "type": "element",
-                                                  "name": "Texte",
-                                                  "children": [
-                                                    {
-                                                      "type": "element",
-                                                      "name": "Paragraphe",
-                                                      "children": [
-                                                        {
-                                                          "type": "text",
-                                                          "text": "Guichet électronique unique pour toutes vos démarches d'urbanisme à Paris : préparer votre dossier, suivre vos demandes et déclarer vos chantiers."
-                                                        }
-                                                      ]
-                                                    }
-                                                  ]
-                                                }
-                                              ]
+                                              "type": "text",
+                                              "text": "Basu"
                                             }
                                           ]
+                                        },
+                                        {
+                                          "type": "text",
+                                          "text": "."
                                         }
                                       ]
                                     }
@@ -16374,25 +15890,7 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "Votre mairie peut vous indiquer un e-mail sur lequel envoyer votre "
-                                        },
-                                        {
-                                          "type": "element",
-                                          "name": "LienInterne",
-                                          "attributes": {
-                                            "LienPublication": "R69828",
-                                            "type": "Sigle"
-                                          },
-                                          "children": [
-                                            {
-                                              "type": "text",
-                                              "text": "DAACT"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "type": "text",
-                                          "text": " par voie électronique."
+                                          "text": "Votre mairie peut vous indiquer un e-mail sur lequel envoyer votre DAACT par voie électronique."
                                         }
                                       ]
                                     }
@@ -16549,7 +16047,7 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Si vous réalisez votre projet sans autorisation ou s’il est non conforme à l’autorisation obtenue, vous risquez les sanctions cumulatives suivantes :"
+                              "text": "Si vous réalisez votre projet sans les autorisations nécessaires ou s’il est non conforme à l’autorisation d’urbanisme obtenue, vous risquez les sanctions cumulatives suivantes :"
                             }
                           ]
                         },
@@ -16766,7 +16264,41 @@
                                   "children": [
                                     {
                                       "type": "text",
-                                      "text": "6 mois d’emprisonnement en cas de récidive."
+                                      "text": "6 mois d’emprisonnement en cas de récidive"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Remise en état initial des lieux à vos frais (en cas de location, votre "
+                                    },
+                                    {
+                                      "type": "element",
+                                      "name": "LienIntra",
+                                      "attributes": {
+                                        "LienID": "R60878",
+                                        "type": "Définition de glossaire"
+                                      },
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "text": "bailleur"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "text": " peut conserver les travaux réalisés sans vous indemniser)."
                                     }
                                   ]
                                 }
@@ -16948,7 +16480,7 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Vous pouvez également les déclarer à l’aide d’un formulaire à transmettre au centre des impôts fonciers dont vous dépendez :"
+                              "text": "Vous pouvez également les déclarer à l’aide d’un formulaire à transmettre au centre des impôts fonciers dont vous dépendez."
                             }
                           ]
                         },
@@ -20129,6 +19661,41 @@
                     {
                       "type": "text",
                       "text": "Code de l’urbanisme : article L481-1"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Definition",
+          "attributes": {
+            "ID": "R60878"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Bailleur"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Texte",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Propriétaire d'un bien immobilier qui le met en location. Il peut être une personne physique (particulier, entrepreneur individuel) ou morale (banque, société, etc.)."
                     }
                   ]
                 }

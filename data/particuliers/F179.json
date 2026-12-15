@@ -635,6 +635,79 @@
         },
         {
           "type": "element",
+          "name": "Avertissement",
+          "attributes": {
+            "ID": "R80066",
+            "date": "2026-12-11"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Généralisation du service national des quitus"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Texte",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "MiseEnEvidence",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "À compter du 5 janvier 2027"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": ", la compétence du service national des quitus est généralisée à tous les départements concernés par le quitus fiscal. C’est ce que prévoit "
+                    },
+                    {
+                      "type": "element",
+                      "name": "LienExterne",
+                      "attributes": {
+                        "URL": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055233617"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "l’arrêté du 30 novembre 2026 modifiant l’arrêté du 4 août 2021 portant création du service national des quitus"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": "."
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Cette page fera l’objet d’une mise à jour dès l’entrée en vigueur de ces nouvelles dispositions."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
           "name": "Introduction",
           "children": [
             {

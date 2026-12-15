@@ -10842,7 +10842,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Quelle autorisation d'urbanisme déposer pour faire des travaux de réparation de toiture ?"
+                  "text": "Quelles sont les règles d’urbanisme à respecter pour faire des travaux de réparation de toiture ?"
                 }
               ]
             }
@@ -10862,7 +10862,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Quelle autorisation d'urbanisme déposer pour faire un agrandissement extérieur ou une surélévation ?"
+                  "text": "Quelles sont les règles d'urbanisme à respecter pour agrandir par l’extérieur ou surélever une construction existante ?"
                 }
               ]
             }

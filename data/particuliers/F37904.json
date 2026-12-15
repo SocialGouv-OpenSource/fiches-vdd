@@ -7171,22 +7171,7 @@
                             },
                             {
                               "type": "text",
-                              "text": " (Europe), qui centralise les "
-                            },
-                            {
-                              "type": "element",
-                              "name": "LienInterne",
-                              "attributes": {
-                                "LienPublication": "R32840",
-                                "type": "Outil de recherche",
-                                "audience": "Particuliers"
-                              },
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "offres d'emploi dans l'Union européenne"
-                                }
-                              ]
+                              "text": " (Europe), qui centralise les offres d'emploi dans l'Union européenne"
                             }
                           ]
                         }

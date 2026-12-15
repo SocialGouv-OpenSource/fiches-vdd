@@ -19,7 +19,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Modèle de certificat de travail"
+              "text": "Établir un certificat de travail"
             }
           ]
         },
@@ -49,7 +49,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Ce document doit être remis au salarié par l'employeur à la date du dernier jour du contrat. Il est dû au salarié pour tout type de contrat de travail (CDI, CDD...), quel que soit le motif de la rupture (démission, licenciement...)."
+              "text": "Établir un certificat de travail - Modèle de document"
             }
           ]
         },
@@ -79,7 +79,7 @@
           "children": [
             {
               "type": "text",
-              "text": "modified 2020-02-06"
+              "text": "modified 2026-12-11"
             }
           ]
         },
@@ -224,7 +224,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Modèle de certificat de travail"
+                  "text": "Établir un certificat de travail"
                 }
               ]
             }
@@ -290,38 +290,10 @@
         },
         {
           "type": "element",
-          "name": "Texte",
-          "children": [
-            {
-              "type": "element",
-              "name": "Paragraphe",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Ce document doit être remis au salarié par l'employeur à la date du dernier jour du contrat. Il est dû au salarié pour tout type de contrat de travail (CDI, CDD...), quel que soit le motif de la rupture (démission, licenciement...)."
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "element",
           "name": "LienWeb",
           "attributes": {
             "URL": "https://www.service-public.gouv.fr/simulateur/calcul/CertificatTravail"
-          },
-          "children": [
-            {
-              "type": "element",
-              "name": "Source",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Direction de l'information légale et administrative (Dila) - Premier ministre"
-                }
-              ]
-            }
-          ]
+          }
         },
         {
           "type": "element",

@@ -414,6 +414,99 @@
         },
         {
           "type": "element",
+          "name": "Texte",
+          "children": [
+            {
+              "type": "element",
+              "name": "ASavoir",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Titre",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "À savoir"
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Les 20 examens médicaux obligatoires de santé de l’enfant sont tous notés dans le "
+                    },
+                    {
+                      "type": "element",
+                      "name": "LienInterne",
+                      "attributes": {
+                        "LienPublication": "F810",
+                        "type": "Fiche d'information conditionnée",
+                        "audience": "Particuliers"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "carnet de santé de l’enfant"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": ". Ce dernier est obligatoirement  remis aux parents avant la sortie. Y figure notamment l’examen de santé réalisé avant le 8"
+                    },
+                    {
+                      "type": "element",
+                      "name": "Exposant",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "eme"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": " jour de vie. La partie surveillance médicale du carnet de santé débute avec l’examen à réaliser au cours de la 2"
+                    },
+                    {
+                      "type": "element",
+                      "name": "Exposant",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "eme"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": " semaine,  ce 1"
+                    },
+                    {
+                      "type": "element",
+                      "name": "Exposant",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "er"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": " rendez vous de l’enfant est précisé aux parents pour qu’ils prennent rendez-vous."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
           "name": "ListeSituations",
           "attributes": {
             "affichage": "onglet"

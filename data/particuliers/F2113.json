@@ -730,21 +730,151 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "Vous devez "
-                    },
+                      "text": "Vous devez créer un compte pour accéder à l’application Bafa-BAFD :"
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "ServiceEnLigne",
+                  "attributes": {
+                    "ID": "R77314",
+                    "URL": "https://bafa-bafd.jeunes.gouv.fr",
+                    "audience": "Particuliers",
+                    "type": "Téléservice"
+                  },
+                  "children": [
                     {
                       "type": "element",
-                      "name": "MiseEnEvidence",
+                      "name": "Titre",
                       "children": [
                         {
                           "type": "text",
-                          "text": "télécharger l’application Bafa-BAFD"
+                          "text": "Créer un compte pour s’inscrire au Bafa ou au BAFD"
                         }
                       ]
                     },
                     {
+                      "type": "element",
+                      "name": "Source",
+                      "attributes": {
+                        "ID": "R30704"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Ministère chargé de la jeunesse"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "ASavoir",
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "Titre",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "À savoir"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Ajoutez une "
+                        },
+                        {
+                          "type": "element",
+                          "name": "MiseEnEvidence",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "copie recto/verso de votre pièce d'identité"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": " dans votre application pour valider votre inscription."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
                       "type": "text",
-                      "text": " sur votre smartphone."
+                      "text": "Pour accéder au service, vous devez utiliser l’un des moyens suivants :"
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Liste",
+                  "attributes": {
+                    "type": "puce"
+                  },
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "Item",
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Connexion avec vos identifiants (mail et mot de passe)."
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Item",
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Identification via "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienIntra",
+                              "attributes": {
+                                "LienID": "R48788",
+                                "type": "Définition de glossaire"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "FranceConnect"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": "."
+                            }
+                          ]
+                        }
+                      ]
                     }
                   ]
                 },
@@ -906,111 +1036,6 @@
                               "text": "Renouvellement de votre qualification \"surveillance des baignades\" Bafa (tous les 5 ans)."
                             }
                           ]
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Pour accéder au service, vous devez utiliser l’un des moyens suivants :"
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Liste",
-                  "attributes": {
-                    "type": "puce"
-                  },
-                  "children": [
-                    {
-                      "type": "element",
-                      "name": "Item",
-                      "children": [
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "Identification via "
-                            },
-                            {
-                              "type": "element",
-                              "name": "LienIntra",
-                              "attributes": {
-                                "LienID": "R48788",
-                                "type": "Définition de glossaire"
-                              },
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "FranceConnect"
-                                }
-                              ]
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "Item",
-                      "children": [
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "Création d’un compte Candidat et connexion avec vos identifiants (mail et mot de passe)."
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "ASavoir",
-                  "children": [
-                    {
-                      "type": "element",
-                      "name": "Titre",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "À savoir"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "Paragraphe",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "Pensez à ajouter une "
-                        },
-                        {
-                          "type": "element",
-                          "name": "MiseEnEvidence",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "copie recto/verso de votre pièce d'identité"
-                            }
-                          ]
-                        },
-                        {
-                          "type": "text",
-                          "text": " dans votre application pour valider votre inscription."
                         }
                       ]
                     }

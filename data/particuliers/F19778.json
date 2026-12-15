@@ -1859,23 +1859,8 @@
                                               "name": "Paragraphe",
                                               "children": [
                                                 {
-                                                  "type": "element",
-                                                  "name": "LienInterne",
-                                                  "attributes": {
-                                                    "LienPublication": "F12136",
-                                                    "type": "Fiche Question-réponse conditionnée",
-                                                    "audience": "Particuliers"
-                                                  },
-                                                  "children": [
-                                                    {
-                                                      "type": "text",
-                                                      "text": "Si vous êtes en France pour y chercher un emploi"
-                                                    }
-                                                  ]
-                                                },
-                                                {
                                                   "type": "text",
-                                                  "text": " et que vous y restez pour ce seul motif, vous ne pouvez pas bénéficier du RSA."
+                                                  "text": "Si vous êtes en France pour y chercher un emploi et que vous y restez pour ce seul motif, vous ne pouvez pas bénéficier du RSA."
                                                 }
                                               ]
                                             }
@@ -8015,23 +8000,8 @@
                                               "name": "Paragraphe",
                                               "children": [
                                                 {
-                                                  "type": "element",
-                                                  "name": "LienInterne",
-                                                  "attributes": {
-                                                    "LienPublication": "F12136",
-                                                    "type": "Fiche Question-réponse conditionnée",
-                                                    "audience": "Particuliers"
-                                                  },
-                                                  "children": [
-                                                    {
-                                                      "type": "text",
-                                                      "text": "si vous êtes en France pour y chercher un emploi"
-                                                    }
-                                                  ]
-                                                },
-                                                {
                                                   "type": "text",
-                                                  "text": " et que vous y restez pour ce seul motif, vous ne pouvez pas bénéficier du RSA."
+                                                  "text": "si vous êtes en France pour y chercher un emploi et que vous y restez pour ce seul motif, vous ne pouvez pas bénéficier du RSA."
                                                 }
                                               ]
                                             }

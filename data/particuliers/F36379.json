@@ -1366,7 +1366,25 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Personne bénéficiant de la protection internationale."
+                              "text": "Personne bénéficiant de la "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienIntra",
+                              "attributes": {
+                                "LienID": "R59358",
+                                "type": "Définition de glossaire"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "protection internationale"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": "."
                             }
                           ]
                         }
@@ -5748,6 +5766,41 @@
                     {
                       "type": "text",
                       "text": "Lien juridique entre un enfant et son père et/ou sa mère"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Definition",
+          "attributes": {
+            "ID": "R59358"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Protection internationale - Etranger"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Texte",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Comprend le statut de réfugié et la protection subsidiaire"
                     }
                   ]
                 }

@@ -80,7 +80,7 @@
           "children": [
             {
               "type": "text",
-              "text": "modified 2025-04-15"
+              "text": "modified 2026-12-11"
             }
           ]
         },
@@ -120,7 +120,7 @@
           "children": [
             {
               "type": "text",
-              "text": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006071154/LEGISCTA000006167427/, https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006071154/LEGISCTA000006182889/#LEGISCTA000006182889, https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006575706, https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006071154/LEGISCTA000006182903/, https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006071154/LEGISCTA000006193100/, https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006071154/LEGISCTA000006193101/"
+              "text": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000021331521, https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006575311, https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006071154/LEGISCTA000006182889/#LEGISCTA000006182889, https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006575706, https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006071154/LEGISCTA000006182903/, https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006071154/LEGISCTA000006193100/, https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006071154/LEGISCTA000006193101/"
             }
           ]
         },
@@ -729,7 +729,31 @@
                     },
                     {
                       "type": "text",
-                      "text": " d'une personne soupçonnée d'une "
+                      "text": " d'une personne "
+                    },
+                    {
+                      "type": "element",
+                      "name": "MiseEnEvidence",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "soupçonnée d'une "
+                        },
+                        {
+                          "type": "element",
+                          "name": "LienIntra",
+                          "attributes": {
+                            "LienID": "R10272",
+                            "type": "Définition de glossaire"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "infraction pénale"
+                            }
+                          ]
+                        }
+                      ]
                     },
                     {
                       "type": "element",
@@ -737,17 +761,25 @@
                       "attributes": {
                         "LienID": "R10272",
                         "type": "Définition de glossaire"
-                      },
+                      }
+                    },
+                    {
+                      "type": "text",
+                      "text": " lorsqu'elle encourt une "
+                    },
+                    {
+                      "type": "element",
+                      "name": "MiseEnEvidence",
                       "children": [
                         {
                           "type": "text",
-                          "text": "infraction pénale"
+                          "text": "peine de prison"
                         }
                       ]
                     },
                     {
                       "type": "text",
-                      "text": " lorsqu'elle encourt une peine de prison. La personne placée sous contrôle judiciaire "
+                      "text": ". La personne placée sous contrôle judiciaire "
                     },
                     {
                       "type": "element",
@@ -779,7 +811,7 @@
                     },
                     {
                       "type": "text",
-                      "text": " ou dans l'attente du procès pénal. Nous vous donnons les informations utiles."
+                      "text": " ou dans l'attente du procès pénal. Nous vous présentons les informations utiles."
                     }
                   ]
                 }
@@ -1154,6 +1186,10 @@
                       "name": "Paragraphe",
                       "children": [
                         {
+                          "type": "text",
+                          "text": "Un mineur peut être "
+                        },
+                        {
                           "type": "element",
                           "name": "LienInterne",
                           "attributes": {
@@ -1164,7 +1200,7 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Un mineur peut être placé sous contrôle judiciaire"
+                              "text": "placé sous contrôle judiciaire"
                             }
                           ]
                         },
@@ -1274,9 +1310,13 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "garantir la présence de la personne devant le juge."
+                          "text": "garantir la présence de la personne devant le juge"
                         }
                       ]
+                    },
+                    {
+                      "type": "text",
+                      "text": "."
                     }
                   ]
                 },
@@ -1449,7 +1489,7 @@
                     },
                     {
                       "type": "text",
-                      "text": ", c'est-à-dire en attente de son jugement par "
+                      "text": ", c'est-à-dire en attente de son jugement par le "
                     },
                     {
                       "type": "element",
@@ -1460,13 +1500,13 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "le tribunal correctionnel"
+                          "text": "tribunal correctionnel"
                         }
                       ]
                     },
                     {
                       "type": "text",
-                      "text": " après une enquête dirigée par le "
+                      "text": " après une procédure dirigée par le "
                     },
                     {
                       "type": "element",
@@ -1687,7 +1727,7 @@
                                   "children": [
                                     {
                                       "type": "text",
-                                      "text": "Si le juge d'instruction estime que le contrôle judiciaire n'est pas suffisant pour les besoins de l'information judiciaire, il peut demander la "
+                                      "text": "Si le juge d'instruction estime que le contrôle judiciaire n'est pas suffisant, il peut demander la "
                                     },
                                     {
                                       "type": "element",
@@ -1734,33 +1774,13 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "faire appel de la décision"
+                                          "text": "faire appel de cette décision"
                                         }
                                       ]
                                     },
                                     {
                                       "type": "text",
-                                      "text": " de placement sous contrôle judiciaire."
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "Paragraphe",
-                                  "children": [
-                                    {
-                                      "type": "element",
-                                      "name": "MiseEnEvidence",
-                                      "children": [
-                                        {
-                                          "type": "text",
-                                          "text": "L'appel"
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "type": "text",
-                                      "text": " se fait dans les "
+                                      "text": ". L’appel est à effectuer par une déclaration auprès du greffier du juge qui a rendu la décision dans un délai de "
                                     },
                                     {
                                       "type": "element",
@@ -1788,7 +1808,7 @@
                                     },
                                     {
                                       "type": "text",
-                                      "text": " par une déclaration auprès du greffier du juge qui a rendu la décision."
+                                      "text": " de la décision."
                                     }
                                   ]
                                 },
@@ -1918,7 +1938,7 @@
                                   "children": [
                                     {
                                       "type": "text",
-                                      "text": "Le juge qui accepte la demande de mise en liberté ou qui ne prolonge pas la détention provisoire peut placer la personne "
+                                      "text": "Le juge qui accepte la demande de mise en liberté ou qui ne prolonge pas la détention provisoire peut rendre une décision de placement "
                                     },
                                     {
                                       "type": "element",
@@ -1942,7 +1962,7 @@
                                   "children": [
                                     {
                                       "type": "text",
-                                      "text": "Cette décision peut être faire appel. "
+                                      "text": "La personne libérée peut "
                                     },
                                     {
                                       "type": "element",
@@ -1950,13 +1970,13 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "L'appel"
+                                          "text": "faire appel de la décision"
                                         }
                                       ]
                                     },
                                     {
                                       "type": "text",
-                                      "text": " se fait dans les "
+                                      "text": " de placement sous contrôle judiciaire (par exemple pour contester une des obligations du contrôle judiciaire). L’appel est à effectuer par une déclaration auprès du greffier du juge qui a rendu la décision dans un délai de "
                                     },
                                     {
                                       "type": "element",
@@ -1964,29 +1984,19 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "10 jours "
+                                          "text": "10 jours à compter de la "
                                         },
                                         {
                                           "type": "element",
-                                          "name": "MiseEnEvidence",
+                                          "name": "LienIntra",
+                                          "attributes": {
+                                            "LienID": "R14732",
+                                            "type": "Définition de glossaire"
+                                          },
                                           "children": [
                                             {
                                               "type": "text",
-                                              "text": "à compter de la "
-                                            },
-                                            {
-                                              "type": "element",
-                                              "name": "LienIntra",
-                                              "attributes": {
-                                                "LienID": "R14732",
-                                                "type": "Définition de glossaire"
-                                              },
-                                              "children": [
-                                                {
-                                                  "type": "text",
-                                                  "text": "notification"
-                                                }
-                                              ]
+                                              "text": "notification"
                                             }
                                           ]
                                         }
@@ -1994,7 +2004,7 @@
                                     },
                                     {
                                       "type": "text",
-                                      "text": " de la décision par une déclaration auprès du greffier du juge qui a rendu la décision."
+                                      "text": " de la décision."
                                     }
                                   ]
                                 },
@@ -2079,114 +2089,58 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Un prévenu peut être placé sous contrôle judiciaire dans l'attente de l'audience à laquelle il doit être jugé."
-                                }
-                              ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "Paragraphe",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "Il peut s'agir d'une audience de "
+                                  "text": "Le prévenu, en attente de jugement, peut être placé sous contrôle judiciaire, dans le cadre d’une procédure de "
                                 },
                                 {
                                   "type": "element",
-                                  "name": "MiseEnEvidence",
-                                  "children": [
-                                    {
-                                      "type": "element",
-                                      "name": "LienInterne",
-                                      "attributes": {
-                                        "LienPublication": "F32129",
-                                        "type": "Fiche d'information conditionnée",
-                                        "audience": "Particuliers"
-                                      },
-                                      "children": [
-                                        {
-                                          "type": "text",
-                                          "text": "comparution immédiate"
-                                        }
-                                      ]
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "text": ", qui permet au procureur de faire "
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "MiseEnEvidence",
+                                  "name": "LienInterne",
+                                  "attributes": {
+                                    "LienPublication": "F32129",
+                                    "type": "Fiche d'information conditionnée",
+                                    "audience": "Particuliers"
+                                  },
                                   "children": [
                                     {
                                       "type": "text",
-                                      "text": "juger en urgence"
+                                      "text": "comparution immédiate"
                                     }
                                   ]
                                 },
                                 {
                                   "type": "text",
-                                  "text": " le prévenu juste après sa garde à vue."
-                                }
-                              ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "Paragraphe",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "Il peut aussi s'agir d'une audience suite à une "
+                                  "text": ", de "
                                 },
                                 {
                                   "type": "element",
-                                  "name": "MiseEnEvidence",
-                                  "children": [
-                                    {
-                                      "type": "element",
-                                      "name": "LienInterne",
-                                      "attributes": {
-                                        "LienPublication": "F33849",
-                                        "type": "Fiche Question-réponse conditionnée",
-                                        "audience": "Particuliers"
-                                      },
-                                      "children": [
-                                        {
-                                          "type": "text",
-                                          "text": "convocation sur procès-verbal"
-                                        }
-                                      ]
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "text": ". Dans ce cas, le prévenu est jugé dans un délai maximum de "
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "MiseEnEvidence",
+                                  "name": "LienInterne",
+                                  "attributes": {
+                                    "LienPublication": "F34924",
+                                    "type": "Fiche Question-réponse conditionnée",
+                                    "audience": "Particuliers"
+                                  },
                                   "children": [
                                     {
                                       "type": "text",
-                                      "text": "6 mois après sa "
-                                    },
+                                      "text": "comparution à délai différé"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "text": " ou de "
+                                },
+                                {
+                                  "type": "element",
+                                  "name": "LienInterne",
+                                  "attributes": {
+                                    "LienPublication": "F33849",
+                                    "type": "Fiche Question-réponse conditionnée",
+                                    "audience": "Particuliers"
+                                  },
+                                  "children": [
                                     {
-                                      "type": "element",
-                                      "name": "LienInterne",
-                                      "attributes": {
-                                        "LienPublication": "F14837",
-                                        "type": "Fiche d'information conditionnée",
-                                        "audience": "Particuliers"
-                                      },
-                                      "children": [
-                                        {
-                                          "type": "text",
-                                          "text": "garde à vue"
-                                        }
-                                      ]
+                                      "type": "text",
+                                      "text": "convocation sur procès-verbal"
                                     }
                                   ]
                                 },
@@ -2202,7 +2156,7 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Il peut aussi s'agir d'un prévenu en attente de son procès après une information judiciaire."
+                                  "text": "Le prévenu peut aussi être placé sous contrôle judiciaire après une information judiciaire."
                                 }
                               ]
                             }
@@ -2226,6 +2180,22 @@
                                     {
                                       "type": "text",
                                       "text": "\nComparution immédiate"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "element",
+                                  "name": "Aide",
+                                  "children": [
+                                    {
+                                      "type": "element",
+                                      "name": "Paragraphe",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "text": "Procédure qui permet de juger immédiatement une personne à l’issue de sa garde à vue lorsque l’affaire est en état d’être jugée."
+                                        }
+                                      ]
                                     }
                                   ]
                                 },
@@ -2259,7 +2229,7 @@
                                     },
                                     {
                                       "type": "text",
-                                      "text": "du prévenu."
+                                      "text": " du prévenu."
                                     }
                                   ]
                                 },
@@ -2268,18 +2238,22 @@
                                   "name": "Paragraphe",
                                   "children": [
                                     {
+                                      "type": "text",
+                                      "text": "Le "
+                                    },
+                                    {
                                       "type": "element",
                                       "name": "MiseEnEvidence",
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "Le juge des libertés et de la détention "
+                                          "text": "juge des libertés et de la détention"
                                         }
                                       ]
                                     },
                                     {
                                       "type": "text",
-                                      "text": "est saisi et doit "
+                                      "text": " est saisi et doit "
                                     },
                                     {
                                       "type": "element",
@@ -2349,6 +2323,22 @@
                                 },
                                 {
                                   "type": "element",
+                                  "name": "Aide",
+                                  "children": [
+                                    {
+                                      "type": "element",
+                                      "name": "Paragraphe",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "text": "Procédure qui permet au procureur de la République de faire convoquer un prévenu devant le tribunal correctionnel à une date ultérieure. L’audience doit avoir lieu dans un délai maximum de 6 mois."
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "element",
                                   "name": "Paragraphe",
                                   "children": [
                                     {
@@ -2360,19 +2350,8 @@
                                       "name": "MiseEnEvidence",
                                       "children": [
                                         {
-                                          "type": "element",
-                                          "name": "LienInterne",
-                                          "attributes": {
-                                            "LienPublication": "F33849",
-                                            "type": "Fiche Question-réponse conditionnée",
-                                            "audience": "Particuliers"
-                                          },
-                                          "children": [
-                                            {
-                                              "type": "text",
-                                              "text": "convocation sur procès-verbal."
-                                            }
-                                          ]
+                                          "type": "text",
+                                          "text": "convocation sur procès-verbal."
                                         }
                                       ]
                                     }
@@ -2383,12 +2362,16 @@
                                   "name": "Paragraphe",
                                   "children": [
                                     {
+                                      "type": "text",
+                                      "text": "Le "
+                                    },
+                                    {
                                       "type": "element",
                                       "name": "MiseEnEvidence",
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "Le juge des libertés et de la détention"
+                                          "text": "juge des libertés et de la détention"
                                         }
                                       ]
                                     },
@@ -2405,6 +2388,185 @@
                                     {
                                       "type": "text",
                                       "text": "Le juge peut accepter ou refuser la mise en place du contrôle judiciaire."
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Cas",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Titre",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "\nComparution à délai différé"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "element",
+                                  "name": "Aide",
+                                  "children": [
+                                    {
+                                      "type": "element",
+                                      "name": "Paragraphe",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "text": "Procédure qui permet au procureur de la République de faire convoquer un prévenu devant le tribunal correctionnel sous un délai maximum de 2 mois dans l’attente des résultats des dernières investigations (l’affaire n’est pas en état pour une comparution immédiate)."
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Le procureur de la République peut demander le placement sous contrôle judiciaire du prévenu lors de la mise en place d’une procédure de comparution à délai différé."
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Le "
+                                    },
+                                    {
+                                      "type": "element",
+                                      "name": "MiseEnEvidence",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "text": "juge des libertés et de la détention"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "text": " doit rendre sa décision après avoir entendu le prévenu et son avocat."
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Le prévenu peut "
+                                    },
+                                    {
+                                      "type": "element",
+                                      "name": "MiseEnEvidence",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "text": "faire appel de la décision"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "text": " de placement sous contrôle judiciaire."
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "L’appel est à effectuer par une déclaration auprès du greffier du tribunal qui a rendu la décision dans un délai de "
+                                    },
+                                    {
+                                      "type": "element",
+                                      "name": "MiseEnEvidence",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "text": "10 jours à compter de la "
+                                        },
+                                        {
+                                          "type": "element",
+                                          "name": "LienIntra",
+                                          "attributes": {
+                                            "LienID": "R14732",
+                                            "type": "Définition de glossaire"
+                                          },
+                                          "children": [
+                                            {
+                                              "type": "text",
+                                              "text": "notification"
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "text": " de la décision."
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "element",
+                                  "name": "OuSAdresser",
+                                  "attributes": {
+                                    "ID": "R30",
+                                    "sve": "non",
+                                    "type": "Local"
+                                  },
+                                  "children": [
+                                    {
+                                      "type": "element",
+                                      "name": "Titre",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "text": "Tribunal judiciaire ou tribunal de proximité"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "element",
+                                      "name": "RessourceWeb",
+                                      "attributes": {
+                                        "URL": "https://www.justice.fr/recherche/annuaires"
+                                      }
+                                    },
+                                    {
+                                      "type": "element",
+                                      "name": "Source",
+                                      "attributes": {
+                                        "ID": "R30663"
+                                      },
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "text": "Ministère chargé de la justice"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "L'appel est examiné par la chambre de l'instruction de la cour d'appel."
                                     }
                                   ]
                                 }
@@ -2470,7 +2632,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "La personne sous contrôle judiciaire "
+                      "text": "La personne placée sous contrôle judiciaire "
                     },
                     {
                       "type": "element",
@@ -2478,13 +2640,13 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "doit respecter des obligations et des interdictions"
+                          "text": "doit respecter les obligations et les interdictions"
                         }
                       ]
                     },
                     {
                       "type": "text",
-                      "text": " prévues par la loi."
+                      "text": " fixées par le juge."
                     }
                   ]
                 },
@@ -2494,7 +2656,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "Le juge décide lesquelles sont nécessaires "
+                      "text": "Parmi les obligations et interdictions listées dans la loi, le juge décide lesquelles sont nécessaires "
                     },
                     {
                       "type": "element",
@@ -2575,18 +2737,22 @@
                       "name": "Paragraphe",
                       "children": [
                         {
+                          "type": "text",
+                          "text": "Le juge peut mettre en place les "
+                        },
+                        {
                           "type": "element",
                           "name": "MiseEnEvidence",
                           "children": [
                             {
                               "type": "text",
-                              "text": "Les interdictions "
+                              "text": "interdictions"
                             }
                           ]
                         },
                         {
                           "type": "text",
-                          "text": "possibles sont les suivantes :"
+                          "text": " suivantes :"
                         }
                       ]
                     },
@@ -2607,7 +2773,7 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Sortir de certaines limites territoriales fixées par le juge"
+                                  "text": "Sortir de certaines limites territoriales"
                                 }
                               ]
                             }
@@ -2623,7 +2789,7 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "S’absenter du domicile sauf aux conditions fixées par le juge"
+                                  "text": "S’absenter de son lieu de résidence sauf à certaines conditions"
                                 }
                               ]
                             }
@@ -2639,7 +2805,7 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Se rendre dans certains lieux déterminés par le juge, y compris le domicile de la famille en cas de violences familiales"
+                                  "text": "Se rendre dans certains lieux déterminés, y compris au domicile de la famille et ses abords en cas de violences familiales"
                                 }
                               ]
                             }
@@ -2655,7 +2821,7 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Participer à des manifestations sur la voie publique dans des lieux déterminés par le juge."
+                                  "text": "Participer à des manifestations sur la voie publique dans des lieux déterminés."
                                 }
                               ]
                             }
@@ -2668,18 +2834,22 @@
                       "name": "Paragraphe",
                       "children": [
                         {
+                          "type": "text",
+                          "text": "Le juge peut mettre en place les "
+                        },
+                        {
                           "type": "element",
                           "name": "MiseEnEvidence",
                           "children": [
                             {
                               "type": "text",
-                              "text": "Les obligations"
+                              "text": "obligations"
                             }
                           ]
                         },
                         {
                           "type": "text",
-                          "text": " possibles sont les suivantes :"
+                          "text": " suivantes :"
                         }
                       ]
                     },
@@ -2716,7 +2886,7 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Quitter le domicile de la famille en cas de violences familiales"
+                                  "text": "Résider ailleurs qu’au domicile de la famille en cas de violences familiales"
                                 }
                               ]
                             }
@@ -2768,7 +2938,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "La personne sous contrôle judiciaire peut être "
+                          "text": "Le contrôle et la surveillance d’une personne placée sous contrôle judiciaire sont assurés par la mise en place "
                         },
                         {
                           "type": "element",
@@ -2776,13 +2946,13 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "contrôlée par des interdictions et des obligations"
+                              "text": "d’interdictions et d’obligations"
                             }
                           ]
                         },
                         {
                           "type": "text",
-                          "text": " déterminées par le juge."
+                          "text": "."
                         }
                       ]
                     },
@@ -2791,18 +2961,22 @@
                       "name": "Paragraphe",
                       "children": [
                         {
+                          "type": "text",
+                          "text": "Le juge peut mettre en place les "
+                        },
+                        {
                           "type": "element",
                           "name": "MiseEnEvidence",
                           "children": [
                             {
                               "type": "text",
-                              "text": "Les interdictions"
+                              "text": "interdictions"
                             }
                           ]
                         },
                         {
                           "type": "text",
-                          "text": " possibles sont les suivantes :"
+                          "text": " suivantes :"
                         }
                       ]
                     },
@@ -2823,7 +2997,7 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Rencontrer certaines personnes déterminées par le juge, notamment la victime de violences commises au sein du couple (contrôle possible à l'aide d'un dispositif électronique mobile anti-rapprochement)"
+                                  "text": "Rencontrer et rentrer en contact avec certaines personnes, notamment la victime de violences commises au sein du couple (contrôle possible à l'aide d'un dispositif électronique mobile anti-rapprochement)"
                                 }
                               ]
                             }
@@ -2864,7 +3038,7 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Exercer une activité en lien avec des mineurs."
+                                  "text": "Exercer une activité impliquant un contact habituel avec des mineurs."
                                 }
                               ]
                             }
@@ -2877,18 +3051,22 @@
                       "name": "Paragraphe",
                       "children": [
                         {
+                          "type": "text",
+                          "text": "Le juge peut demander à la personne de respecter les "
+                        },
+                        {
                           "type": "element",
                           "name": "MiseEnEvidence",
                           "children": [
                             {
                               "type": "text",
-                              "text": "Les obligations"
+                              "text": "obligations"
                             }
                           ]
                         },
                         {
                           "type": "text",
-                          "text": " possibles sont les suivantes :"
+                          "text": " suivantes :"
                         }
                       ]
                     },
@@ -2939,57 +3117,12 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Se soumettre à un suivi socio-éducatif (activité professionnelle ou formation)"
+                                  "text": "Se soumettre à un suivi socio-éducatif (activité professionnelle ou formation) destiné à permettre la réinsertion"
                                 }
                               ]
                             }
                           ]
                         },
-                        {
-                          "type": "element",
-                          "name": "Item",
-                          "children": [
-                            {
-                              "type": "element",
-                              "name": "Paragraphe",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "Se soumettre à un suivi médical."
-                                }
-                              ]
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "Paragraphe",
-                      "children": [
-                        {
-                          "type": "element",
-                          "name": "MiseEnEvidence",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "Le suivi médical"
-                            }
-                          ]
-                        },
-                        {
-                          "type": "text",
-                          "text": " comprend les obligations suivantes :"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "Liste",
-                      "attributes": {
-                        "type": "puce"
-                      },
-                      "children": [
                         {
                           "type": "element",
                           "name": "Item",
@@ -3016,7 +3149,23 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Se soumettre à une prise en charge sanitaire, sociale ou psychologique en matière de violences familiales."
+                                  "text": "Se soumettre à une prise en charge sanitaire, sociale ou psychologique en matière de violences familiales"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Item",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Respecter les conditions d’une prise en charge sanitaire, sociale, éducative ou psychologique destinée à permettre l’acquisition des valeurs de la citoyenneté."
                                 }
                               ]
                             }
@@ -3092,7 +3241,21 @@
                         },
                         {
                           "type": "text",
-                          "text": ", c'est-à-dire le paiement d'une certaine somme d'argent par la personne sous contrôle judiciaire. "
+                          "text": ", c'est-à-dire le paiement d'une certaine somme d'argent par la personne sous contrôle judiciaire."
+                        },
+                        {
+                          "type": "element",
+                          "name": "MiseEnEvidence"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Le juge doit "
                         },
                         {
                           "type": "element",
@@ -3100,13 +3263,27 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Le juge doit déterminer le montant de cette somme"
+                              "text": "déterminer le montant"
                             }
                           ]
                         },
                         {
                           "type": "text",
-                          "text": " à verser et doit la répartir en 2 parties :"
+                          "text": " de cette somme à verser et doit la répartir en "
+                        },
+                        {
+                          "type": "element",
+                          "name": "MiseEnEvidence",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "2 parties"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": " :"
                         }
                       ]
                     },
@@ -3191,7 +3368,7 @@
                                 },
                                 {
                                   "type": "text",
-                                  "text": " de la victime en cas de condamnation. Cette somme d'argent est rendue à la personne si elle n'est pas condamnée."
+                                  "text": " de la victime, puis aux amendes, en cas de condamnation. Cette somme d'argent est rendue à la personne si elle n'est pas condamnée."
                                 }
                               ]
                             }
@@ -3229,7 +3406,7 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": " de justifier du paiement des charges familiales "
+                              "text": " de justifier, notamment, du paiement des charges familiales "
                             }
                           ]
                         },
@@ -3391,12 +3568,16 @@
                       "name": "Paragraphe",
                       "children": [
                         {
+                          "type": "text",
+                          "text": "Les "
+                        },
+                        {
                           "type": "element",
                           "name": "MiseEnEvidence",
                           "children": [
                             {
                               "type": "text",
-                              "text": "Les autres interdictions"
+                              "text": "autres interdictions"
                             }
                           ]
                         },
@@ -3423,7 +3604,37 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Conduire un véhicule ou conduire certains véhicules avec l'obligation de remettre le permis de conduire si besoin"
+                                  "text": "Conduire tous les véhicule ou certains véhicules avec l'obligation de remettre le permis de conduire si besoin"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Item",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Conduire un véhicule qui ne serait pas équipé d’un dispositif "
+                                },
+                                {
+                                  "type": "element",
+                                  "name": "LienIntra",
+                                  "attributes": {
+                                    "LienID": "R69432",
+                                    "type": "Définition de glossaire"
+                                  },
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "d’éthylotest antidémarrage"
+                                    }
+                                  ]
                                 }
                               ]
                             }
@@ -3440,6 +3651,22 @@
                                 {
                                   "type": "text",
                                   "text": "Détenir ou porter une arme"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Item",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Utiliser les comptes d’accès à des plateformes en ligne (réseaux sociaux par exemple) pour une durée maximale de 6 mois et pour certaines infractions uniquement"
                                 }
                               ]
                             }
@@ -3647,7 +3874,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "La procédure diffère selon si la personne est "
+                      "text": "La procédure diffère selon que la personne est "
                     },
                     {
                       "type": "element",
@@ -3672,7 +3899,7 @@
                     },
                     {
                       "type": "text",
-                      "text": " dans une information judiciaire ou si elle est en attente de jugement en tant que "
+                      "text": " dans une information judiciaire ou qu’elle est en attente de jugement en tant que "
                     },
                     {
                       "type": "element",
@@ -3752,9 +3979,13 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "un délai de 5 jours à compter de la demande."
+                          "text": "un délai de 5 jours à compter de la demande"
                         }
                       ]
+                    },
+                    {
+                      "type": "text",
+                      "text": "."
                     }
                   ]
                 },
@@ -3855,9 +4086,13 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "lettre recommandée avec avis de réception adressée au juge d'instruction."
+                                  "text": "lettre recommandée avec avis de réception adressée au juge d'instruction"
                                 }
                               ]
+                            },
+                            {
+                              "type": "text",
+                              "text": "."
                             }
                           ]
                         },
@@ -3918,7 +4153,7 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Le mis en examen "
+                              "text": "La personne mise en examen "
                             },
                             {
                               "type": "element",
@@ -3940,7 +4175,21 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "10 jours à compter de la notification"
+                                  "text": "10 jours à compter de la "
+                                },
+                                {
+                                  "type": "element",
+                                  "name": "LienIntra",
+                                  "attributes": {
+                                    "LienID": "R14732",
+                                    "type": "Définition de glossaire"
+                                  },
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "notification"
+                                    }
+                                  ]
                                 }
                               ]
                             },
@@ -3964,9 +4213,13 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "déclaration auprès du greffier du juge qui a rendu la décision."
+                                  "text": "déclaration auprès du greffier du juge qui a rendu la décision"
                                 }
                               ]
+                            },
+                            {
+                              "type": "text",
+                              "text": "."
                             }
                           ]
                         },
@@ -4000,7 +4253,25 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "En fin d'information judiciaire, le juge d'instruction peut décider de maintenir la personne sous contrôle judiciaire jusqu'au jugement devant le tribunal correctionnel ou la cour d'assises. Dans ce cas, la demande de modification du contrôle judiciaire doit être faite à la juridiction de jugement."
+                                  "text": "La demande de modification du contrôle judiciaire doit être adressée au "
+                                },
+                                {
+                                  "type": "element",
+                                  "name": "LienInterne",
+                                  "attributes": {
+                                    "LienPublication": "R65618",
+                                    "type": "Sigle"
+                                  },
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "JLD"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "text": " quand l’information judiciaire est terminée et que la personne est en attente de son procès. Le juge d’instruction n’est plus compétent pour traiter la demande."
                                 }
                               ]
                             }
@@ -4068,9 +4339,13 @@
                                 },
                                 {
                                   "type": "text",
-                                  "text": " du tribunal qui va juger l'affaire."
+                                  "text": " du tribunal qui va juger l'affaire"
                                 }
                               ]
+                            },
+                            {
+                              "type": "text",
+                              "text": "."
                             }
                           ]
                         },
@@ -4104,7 +4379,7 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Quand le prévenu ou son avocat ne réside pas dans le ressort du tribunal, "
+                              "text": "Quand le prévenu ou son avocat ne réside pas dans le ressort du tribunal, la demande peut se faire par "
                             },
                             {
                               "type": "element",
@@ -4112,13 +4387,13 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "la demande peut se faire par lettre recommandée avec avis de réception"
+                                  "text": "lettre recommandée avec avis de réception adressée au JLD"
                                 }
                               ]
                             },
                             {
                               "type": "text",
-                              "text": " adressée au JLD."
+                              "text": "."
                             }
                           ]
                         },
@@ -4224,6 +4499,32 @@
                               "text": " auprès du greffier du JLD qui a rendu la décision."
                             }
                           ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Attention",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Titre",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Attention"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Le tribunal correctionnel est compétent pour traiter une demande de modification du contrôle judiciaire faite au cours d’une audience."
+                                }
+                              ]
+                            }
+                          ]
                         }
                       ]
                     },
@@ -4269,9 +4570,13 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "chambre de l'instruction de la cour d'appel."
+                                  "text": "chambre de l'instruction de la cour d'appel"
                                 }
                               ]
+                            },
+                            {
+                              "type": "text",
+                              "text": "."
                             }
                           ]
                         },
@@ -4402,9 +4707,13 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": " chambre de l'instruction."
+                                  "text": " chambre de l'instruction"
                                 }
                               ]
+                            },
+                            {
+                              "type": "text",
+                              "text": "."
                             }
                           ]
                         },
@@ -4466,27 +4775,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "Quand une personne sous contrôle judiciaire "
-                    },
-                    {
-                      "type": "element",
-                      "name": "MiseEnEvidence",
-                      "children": [
-                        {
-                          "type": "element",
-                          "name": "MiseEnEvidence",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "ne respecte pas volontairement"
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "text",
-                      "text": " ses obligations, elle risque "
+                      "text": "Quand une personne ne "
                     },
                     {
                       "type": "element",
@@ -4494,57 +4783,13 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "la "
-                        },
-                        {
-                          "type": "element",
-                          "name": "Expression",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "révocation"
-                            }
-                          ]
+                          "text": "respecte pas volontairement"
                         }
                       ]
                     },
                     {
                       "type": "text",
-                      "text": " de son contrôle judiciaire."
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "La "
-                    },
-                    {
-                      "type": "element",
-                      "name": "Expression",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "révocation"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "text",
-                      "text": " du contrôle judiciaire est une décision du juge qui met fin au contrôle judiciaire et conduit à la détention provisoire."
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Si une information judiciaire est en cours, le juge d'instruction peut prendre un "
+                      "text": " les obligations de son contrôle judiciaire, le juge peut prendre un "
                     },
                     {
                       "type": "element",
@@ -4586,7 +4831,45 @@
                     },
                     {
                       "type": "text",
-                      "text": "pour obliger la personne à comparaître devant le "
+                      "text": " et éventuellement "
+                    },
+                    {
+                      "type": "element",
+                      "name": "MiseEnEvidence",
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "LienIntra",
+                          "attributes": {
+                            "LienID": "R74206",
+                            "type": "Définition de glossaire"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "révoquer"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": " le contrôle judiciaire"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": "."
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Le juge d’instruction (pour un mis en examen), ou le procureur de la République (pour un prévenu), peut décider de saisir le "
                     },
                     {
                       "type": "element",
@@ -4604,12 +4887,16 @@
                     },
                     {
                       "type": "text",
-                      "text": " qui doit décider de la placer ou non en "
+                      "text": " pour "
                     },
                     {
                       "type": "element",
                       "name": "MiseEnEvidence",
                       "children": [
+                        {
+                          "type": "text",
+                          "text": "demander le placement de la personne en "
+                        },
                         {
                           "type": "element",
                           "name": "LienInterne",
@@ -4639,31 +4926,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "S’il n’y a pas d’information judiciaire en cours, le mandat peut être délivré par le JLD ou la juridiction de jugement selon les cas."
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Si la personne est en "
-                    },
-                    {
-                      "type": "element",
-                      "name": "MiseEnEvidence",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "attente de son procès"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "text",
-                      "text": ", c'est le procureur de la République qui demande le placement en détention provisoire. Le JLD peut modifier les obligations du contrôle judiciaire ou placer la personne sous "
+                      "text": "Après un débat contradictoire, le JLD peut placer la personne en détention provisoire. Dans le cas contraire il peut à nouveau mettre en place un contrôle judiciaire ou placer la personne sous "
                     },
                     {
                       "type": "element",
@@ -4736,7 +4999,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "Le contrôle judiciaire du mis en examen peut prendre fin "
+                      "text": "Le contrôle judiciaire de la personne mise en examen peut prendre fin "
                     },
                     {
                       "type": "element",
@@ -4814,9 +5077,13 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "prend fin avec le procès."
+                          "text": "prend fin avec le procès"
                         }
                       ]
+                    },
+                    {
+                      "type": "text",
+                      "text": "."
                     }
                   ]
                 },
@@ -4868,14 +5135,6 @@
                                   ]
                                 },
                                 {
-                                  "type": "element",
-                                  "name": "LienIntra",
-                                  "attributes": {
-                                    "LienID": "R52092",
-                                    "type": "Définition de glossaire"
-                                  }
-                                },
-                                {
                                   "type": "text",
                                   "text": " ou lorsqu'elle est clôturée."
                                 }
@@ -4910,31 +5169,31 @@
                                   "children": [
                                     {
                                       "type": "text",
-                                      "text": "La mainlevée du contrôle judiciaire, c'est-à-dire sa suppression, peut intervenir "
+                                      "text": "La personne mise en examen peut demander que soit mis fin au contrôle judiciaire ("
                                     },
                                     {
                                       "type": "element",
-                                      "name": "MiseEnEvidence",
+                                      "name": "Expression",
                                       "children": [
                                         {
-                                          "type": "text",
-                                          "text": "à tout moment de la procédure"
+                                          "type": "element",
+                                          "name": "LienIntra",
+                                          "attributes": {
+                                            "LienID": "R77373",
+                                            "type": "Définition de glossaire"
+                                          },
+                                          "children": [
+                                            {
+                                              "type": "text",
+                                              "text": "mainlevée"
+                                            }
+                                          ]
                                         }
                                       ]
                                     },
                                     {
                                       "type": "text",
-                                      "text": "."
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "Paragraphe",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "La mainlevée peut intervenir à l'initiative du juge d'instruction, à la demande du Procureur de la République ou à la demande de la personne mise en examen."
+                                      "text": ") à tout moment de la procédure."
                                     }
                                   ]
                                 },
@@ -4976,9 +5235,13 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "un délai de 5 jours à compter de la demande."
+                                          "text": "un délai de 5 jours à compter de la demande"
                                         }
                                       ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "text": "."
                                     }
                                   ]
                                 },
@@ -5005,6 +5268,32 @@
                                       "text": "la chambre de l'instruction de la cour d'appel."
                                     }
                                   ]
+                                },
+                                {
+                                  "type": "element",
+                                  "name": "ANoter",
+                                  "children": [
+                                    {
+                                      "type": "element",
+                                      "name": "Titre",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "text": "À noter"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "element",
+                                      "name": "Paragraphe",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "text": "La mainlevée peut également être ordonnée à l'initiative du juge d'instruction ou à la demande du procureur de la République."
+                                        }
+                                      ]
+                                    }
+                                  ]
                                 }
                               ]
                             },
@@ -5028,7 +5317,7 @@
                                   "children": [
                                     {
                                       "type": "text",
-                                      "text": "Lorsque le juge clôture l'information judiciaire, il peut rendre une décision de "
+                                      "text": "Lorsque le juge d’instruction clôture l'information judiciaire, il peut rendre une décision de "
                                     },
                                     {
                                       "type": "element",
@@ -5064,9 +5353,13 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "non-lieu, le contrôle judiciaire se termine."
+                                          "text": "non-lieu, le contrôle judiciaire se termine"
                                         }
                                       ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "text": "."
                                     }
                                   ]
                                 },
@@ -5098,9 +5391,13 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "quand la personne concernée doit être jugée."
+                                          "text": "quand la personne concernée doit être jugée"
                                         }
                                       ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "text": "."
                                     }
                                   ]
                                 },
@@ -5132,9 +5429,13 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": " maintenu jusqu'au procès."
+                                          "text": " maintenu jusqu'au procès"
                                         }
                                       ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "text": "."
                                     }
                                   ]
                                 },
@@ -5166,13 +5467,13 @@
                                       "children": [
                                         {
                                           "type": "text",
-                                          "text": "prend fin."
+                                          "text": "prend fin"
                                         }
                                       ]
                                     },
                                     {
                                       "type": "text",
-                                      "text": " Toutefois, le juge d'instruction peut "
+                                      "text": ". Toutefois, le juge d'instruction peut "
                                     },
                                     {
                                       "type": "element",
@@ -5186,7 +5487,7 @@
                                     },
                                     {
                                       "type": "text",
-                                      "text": "jusqu'au procès par une décision à part qui doit indiquer les motifs du maintien."
+                                      "text": "jusqu'au procès. Dans ce cas, le juge doit rendre une décision spécifique dans laquelle il doit expliquer les raisons du maintien sous contrôle judiciaire."
                                     }
                                   ]
                                 }
@@ -5207,30 +5508,6 @@
                             {
                               "type": "text",
                               "text": "\nPrévenu ou accusé"
-                            }
-                          ]
-                        },
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "Le prévenu ou l'accusé "
-                            },
-                            {
-                              "type": "element",
-                              "name": "MiseEnEvidence",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "peut demander la mainlevée"
-                                }
-                              ]
-                            },
-                            {
-                              "type": "text",
-                              "text": " du contrôle judiciaire, auprès de la juridiction de jugement."
                             }
                           ]
                         },
@@ -5264,7 +5541,7 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Toutefois, en cas de condamnation à un"
+                              "text": "Toutefois, en cas de condamnation à un emprisonnement sans sursis ou "
                             },
                             {
                               "type": "element",
@@ -5281,7 +5558,7 @@
                                   "children": [
                                     {
                                       "type": "text",
-                                      "text": "sursis avec mise à l'épreuve"
+                                      "text": "avec sursis probatoire"
                                     }
                                   ]
                                 },
@@ -5308,6 +5585,32 @@
                             {
                               "type": "text",
                               "text": " issues du contrôle judiciaire."
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "ANoter",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Titre",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "À noter"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Le prévenu peut demander la suppression de toutes les obligations de son contrôle judiciaire au tribunal avant l’audience de jugement."
+                                }
+                              ]
                             }
                           ]
                         }
@@ -5610,8 +5913,8 @@
           "name": "Reference",
           "attributes": {
             "type": "Texte de référence",
-            "URL": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006071154/LEGISCTA000006167427/",
-            "ID": "R2136"
+            "URL": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000021331521",
+            "ID": "R80040"
           },
           "children": [
             {
@@ -5620,7 +5923,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Code de procédure pénale : articles 137 à 150"
+                  "text": "Code de procédure pénale : article 137"
                 }
               ]
             },
@@ -5630,7 +5933,38 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Placement sous contrôle judiciaire"
+                  "text": "Possibilité d’un contrôle judiciaire pour un mis en examen"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Reference",
+          "attributes": {
+            "type": "Texte de référence",
+            "URL": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006575311",
+            "ID": "R80039"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Code de procédure pénale : article 137-2"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Complement",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Compétence du juge d’instruction ou du JLD"
                 }
               ]
             }
@@ -5723,7 +6057,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Convocation par procès-verbal (article 394) et comparution immédiate (article 396)"
+                  "text": "Convocation par procès-verbal (article 394), comparution immédiate (article 396), comparution à délai différé (article 397-1-1)"
                 }
               ]
             }
@@ -6341,6 +6675,41 @@
           "type": "element",
           "name": "Definition",
           "attributes": {
+            "ID": "R69432"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Ethylotest antidémarrage (EAD)"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Texte",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Appareil homologué de mesure d'alcool dans l'air expiré associé au système de démarrage du véhicule. Il empêche le démarrage du véhicule si le taux légal autorisé d'alcoolémie programmé dans l'appareil est dépassé."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Definition",
+          "attributes": {
             "ID": "R54911"
           },
           "children": [
@@ -6400,6 +6769,76 @@
                     {
                       "type": "text",
                       "text": "Décision du juge d'instruction qui ordonne aux forces de l'ordre d'emmener devant lui une personne mise en examen"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Definition",
+          "attributes": {
+            "ID": "R74206"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Révocation (procédure pénale)"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Texte",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Décision du juge qui met fin au contrôle judiciaire, à l’assignation à résidence ou à l’assignation à résidence sous surveillance électronique et qui conduit à la détention provisoire"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Definition",
+          "attributes": {
+            "ID": "R77373"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Mainlevée"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Texte",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Décision qui met fin de manière anticipée à l’exécution d’une mesure"
                     }
                   ]
                 }
@@ -6493,6 +6932,26 @@
                 {
                   "type": "text",
                   "text": "Convocation par procès-verbal (CPPV) : quelles sont les règles ?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "QuestionReponse",
+          "attributes": {
+            "ID": "F34924",
+            "audience": "Particuliers"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Qu'est-ce qu'une comparution à délai différé ?"
                 }
               ]
             }

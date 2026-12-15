@@ -990,6 +990,33 @@
                       ]
                     }
                   ]
+                },
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Pour être accompagné dans la modification de votre entreprise individuelle commerciale ou artisanale, vous pouvez utiliser le "
+                    },
+                    {
+                      "type": "element",
+                      "name": "LienExterne",
+                      "attributes": {
+                        "URL": "https://conseillers-entreprises.service-public.gouv.fr/aide-entreprise/contactez-nous/demande/formalites-entreprise?mtm_campaign=entreprendre&mtm_kwd=F36250-fiche-contenu"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Service Public Conseillers entreprises"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": ". Il permet d'être rappelé directement par le conseiller formalités compétent près de chez vous (CCI, CMA)."
+                    }
+                  ]
                 }
               ]
             }

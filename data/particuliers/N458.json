@@ -49,7 +49,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Temps de travail dans le secteur privé : Durée du travail, Repos, Aménagement du temps de travail, Réduction du temps de travail, Heures supplémentaires, équivalence et astreintes"
+              "text": "Temps de travail dans le secteur privé : Durée du travail, Repos, Aménagement du temps de travail, Réduction du temps de travail, Heures supplémentaires, équivalence et astreintes, Autre"
             }
           ]
         },
@@ -79,7 +79,7 @@
           "children": [
             {
               "type": "text",
-              "text": "modified 2026-11-16"
+              "text": "modified 2026-12-11"
             }
           ]
         },
@@ -533,6 +533,38 @@
                 {
                   "type": "text",
                   "text": "Astreintes"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "SousDossier",
+          "attributes": {
+            "ID": "N458-6"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Autre"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Fiche",
+              "attributes": {
+                "ID": "F39809"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Journée de solidarité"
                 }
               ]
             }

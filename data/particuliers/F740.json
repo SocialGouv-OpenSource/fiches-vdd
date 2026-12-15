@@ -80,7 +80,7 @@
           "children": [
             {
               "type": "text",
-              "text": "modified 2026-01-01"
+              "text": "modified 2026-12-10"
             }
           ]
         },
@@ -383,7 +383,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "Vous vous demandez comment peut se traiter la dépendance aux drogues (exemples : cannabis, héroïne, cocaïne) ? La toxicomanie peut peut se traiter à l'initiative de la personne toxicomane elle-même ou à la suite d'un signalement d'un professionnel (médecin ou assistante sociale). La justice peut aussi ordonner des soins. Nous vous présentons les informations à connaître."
+                      "text": "Vous vous demandez comment peut se traiter la dépendance aux drogues (exemples : cannabis, héroïne, cocaïne) ? La toxicomanie peut se traiter à l'initiative de la personne toxicomane elle-même ou à la suite d'un signalement d'un professionnel (médecin ou assistante sociale). La justice peut aussi ordonner des soins. Nous vous présentons les informations à connaître."
                     }
                   ]
                 }
@@ -441,253 +441,62 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "2 services médicaux spécialisés peuvent guider le toxicomane."
+                          "text": "Deux services médicaux spécialisés peuvent guider le toxicomane."
                         }
                       ]
                     },
                     {
                       "type": "element",
-                      "name": "BlocCas",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Les "
+                        },
+                        {
+                          "type": "element",
+                          "name": "MiseEnEvidence",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "centres de soins, d'accompagnement et de prévention en addictologie (CSAPA)"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": " permettent de faire le point avec un professionnel sur les difficultés rencontrées."
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Ils assurent à l’usager et à son entourage :"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Liste",
                       "attributes": {
-                        "affichage": "radio"
+                        "type": "puce"
                       },
                       "children": [
                         {
                           "type": "element",
-                          "name": "Cas",
+                          "name": "Item",
                           "children": [
                             {
                               "type": "element",
-                              "name": "Titre",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "\nCentres de soins, d'accompagnement et de prévention en addictologie (CSAPA)"
-                                }
-                              ]
-                            },
-                            {
-                              "type": "element",
                               "name": "Paragraphe",
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Les CSAPA permettent de faire le point avec un professionnel sur les difficultés rencontrées."
-                                }
-                              ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "Paragraphe",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "Ils proposent un accompagnement vers :"
-                                }
-                              ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "Liste",
-                              "attributes": {
-                                "type": "puce"
-                              },
-                              "children": [
-                                {
-                                  "type": "element",
-                                  "name": "Item",
-                                  "children": [
-                                    {
-                                      "type": "element",
-                                      "name": "Paragraphe",
-                                      "children": [
-                                        {
-                                          "type": "text",
-                                          "text": "L'arrêt de drogues"
-                                        }
-                                      ]
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "Item",
-                                  "children": [
-                                    {
-                                      "type": "element",
-                                      "name": "Paragraphe",
-                                      "children": [
-                                        {
-                                          "type": "text",
-                                          "text": "Ou la consommation modérée de drogues"
-                                        }
-                                      ]
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "Item",
-                                  "children": [
-                                    {
-                                      "type": "element",
-                                      "name": "Paragraphe",
-                                      "children": [
-                                        {
-                                          "type": "text",
-                                          "text": "Ou un traitement de substitution (pour les personnes dépendantes aux opiacés)."
-                                        }
-                                      ]
-                                    }
-                                  ]
-                                }
-                              ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "Paragraphe",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "L'usager peut choisir l'accompagnement qui lui convient le mieux."
-                                }
-                              ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "Paragraphe",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "Il peut notamment opter pour un sevrage :"
-                                }
-                              ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "Liste",
-                              "attributes": {
-                                "type": "puce"
-                              },
-                              "children": [
-                                {
-                                  "type": "element",
-                                  "name": "Item",
-                                  "children": [
-                                    {
-                                      "type": "element",
-                                      "name": "Paragraphe",
-                                      "children": [
-                                        {
-                                          "type": "text",
-                                          "text": "Ambulatoire (c'est-à-dire sans hospitalisation)"
-                                        }
-                                      ]
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "Item",
-                                  "children": [
-                                    {
-                                      "type": "element",
-                                      "name": "Paragraphe",
-                                      "children": [
-                                        {
-                                          "type": "text",
-                                          "text": "Ou hospitalier en étant accueilli dans un service partenaire."
-                                        }
-                                      ]
-                                    }
-                                  ]
-                                }
-                              ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "Paragraphe",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "L'accompagnement proposé par le CSAPA peut se poursuivre durant toute la durée du sevrage, y compris hospitalier, et au-delà."
-                                }
-                              ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "Paragraphe",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "En effet, la personne sevrée peut continuer à être accueillie dans le cadre d'entretiens ou d'ateliers spécifiques visant à consolider son arrêt."
-                                }
-                              ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "OuSAdresser",
-                              "attributes": {
-                                "ID": "R41570",
-                                "sve": "non",
-                                "type": "National"
-                              },
-                              "children": [
-                                {
-                                  "type": "element",
-                                  "name": "Titre",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "Services spécialisés d'aide aux toxicomanes"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "RessourceWeb",
-                                  "attributes": {
-                                    "URL": "http://www.drogues-info-service.fr/Adresses-utiles"
-                                  }
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "Source",
-                                  "attributes": {
-                                    "ID": "R30860"
-                                  },
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "Mission interministérielle de lutte contre les drogues et les conduites addictives (Mildeca)"
-                                    }
-                                  ]
-                                }
-                              ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "ASavoir",
-                              "children": [
-                                {
-                                  "type": "element",
-                                  "name": "Titre",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "À savoir"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "Paragraphe",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "L'entourage d'un toxicomane peut aussi s'adresser à un CSAPA."
-                                    }
-                                  ]
+                                  "text": "L'accueil, l'information, l'évaluation médicale, psychologique et sociale et l'orientation"
                                 }
                               ]
                             }
@@ -695,88 +504,213 @@
                         },
                         {
                           "type": "element",
-                          "name": "Cas",
+                          "name": "Item",
                           "children": [
                             {
                               "type": "element",
-                              "name": "Titre",
+                              "name": "Paragraphe",
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "\nStructures hospitalières"
+                                  "text": "La réduction des risques associés à la consommation de substances"
                                 }
                               ]
-                            },
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Item",
+                          "children": [
                             {
                               "type": "element",
                               "name": "Paragraphe",
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Il existe également une prise en charge ambulatoire dans des structures hospitalières (unités hospitalières d'addictologie)."
+                                  "text": "La prise en charge médicale, psychologique, sociale et éducative (diagnostic, prestations de soins, accès aux droits sociaux et aide à l'insertion ou à la réinsertion)."
                                 }
                               ]
-                            },
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "L'usager peut choisir l'accompagnement qui lui convient le mieux."
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Il peut notamment opter pour un sevrage ambulatoire (c'est-à-dire sans hospitalisation) ou hospitalier en étant accueilli dans un service partenaire."
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "L'accompagnement proposé par le CSAPA se réalise tout au long de son parcours de soin autant que de besoin."
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "L'entourage d'un toxicomane peut aussi s'adresser à un CSAPA."
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "OuSAdresser",
+                      "attributes": {
+                        "ID": "R41570",
+                        "sve": "non",
+                        "type": "National"
+                      },
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "Titre",
+                          "children": [
                             {
-                              "type": "element",
-                              "name": "Paragraphe",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "Ces structures sont de plus ou moins grande importance."
-                                }
-                              ]
-                            },
+                              "type": "text",
+                              "text": "Services spécialisés d'aide aux toxicomanes"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "RessourceWeb",
+                          "attributes": {
+                            "URL": "http://www.drogues-info-service.fr/Adresses-utiles"
+                          }
+                        },
+                        {
+                          "type": "element",
+                          "name": "Source",
+                          "attributes": {
+                            "ID": "R30860"
+                          },
+                          "children": [
                             {
-                              "type": "element",
-                              "name": "Paragraphe",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "Elles proposent des consultations externes, du type de ce que peuvent proposer les CSAPA."
-                                }
-                              ]
-                            },
+                              "type": "text",
+                              "text": "Mission interministérielle de lutte contre les drogues et les conduites addictives (Mildeca)"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Il existe "
+                        },
+                        {
+                          "type": "element",
+                          "name": "MiseEnEvidence",
+                          "children": [
                             {
-                              "type": "element",
-                              "name": "OuSAdresser",
-                              "attributes": {
-                                "ID": "R41570",
-                                "sve": "non",
-                                "type": "National"
-                              },
-                              "children": [
-                                {
-                                  "type": "element",
-                                  "name": "Titre",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "Services spécialisés d'aide aux toxicomanes"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "RessourceWeb",
-                                  "attributes": {
-                                    "URL": "http://www.drogues-info-service.fr/Adresses-utiles"
-                                  }
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "Source",
-                                  "attributes": {
-                                    "ID": "R30860"
-                                  },
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "Mission interministérielle de lutte contre les drogues et les conduites addictives (Mildeca)"
-                                    }
-                                  ]
-                                }
-                              ]
+                              "type": "text",
+                              "text": "également"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": " une prise en charge ambulatoire dans des"
+                        },
+                        {
+                          "type": "element",
+                          "name": "MiseEnEvidence",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": " structures hospitalières"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": " (unités hospitalières d'addictologie)."
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Ces structures sont de plus ou moins grande importance."
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Elles proposent des consultations externes, du type de ce que peuvent proposer les CSAPA."
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "OuSAdresser",
+                      "attributes": {
+                        "ID": "R41570",
+                        "sve": "non",
+                        "type": "National"
+                      },
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "Titre",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Services spécialisés d'aide aux toxicomanes"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "RessourceWeb",
+                          "attributes": {
+                            "URL": "http://www.drogues-info-service.fr/Adresses-utiles"
+                          }
+                        },
+                        {
+                          "type": "element",
+                          "name": "Source",
+                          "attributes": {
+                            "ID": "R30860"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Mission interministérielle de lutte contre les drogues et les conduites addictives (Mildeca)"
                             }
                           ]
                         }
@@ -810,7 +744,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Les Caarud :"
+                          "text": "Les Caarud assurent :"
                         }
                       ]
                     },
@@ -831,7 +765,7 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Proposent une information et un conseil personnalisé pour usagers de drogues"
+                                  "text": "L'accueil collectif et individuel, l'information et le conseil personnalisé pour usagers de drogues"
                                 }
                               ]
                             }
@@ -847,7 +781,21 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Assurent un accueil collectif et individuel"
+                                  "text": "Le soutien aux usagers dans l'accès aux soins (aide à l'hygiène, accès aux soins de 1"
+                                },
+                                {
+                                  "type": "element",
+                                  "name": "Exposant",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "ère"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "text": " nécessité, orientation vers le système de soins, incitation au dépistage des infections transmissibles)"
                                 }
                               ]
                             }
@@ -863,7 +811,7 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Mettent à disposition du matériel de prévention des infections"
+                                  "text": "Le soutien aux usagers dans l'accès aux droits, l'accès au logement et à l'insertion ou la réinsertion professionnelle"
                                 }
                               ]
                             }
@@ -879,39 +827,7 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Développent des actions de médiation sociale pour assurer une bonne intégration dans le quartier et prévenir les nuisances liées à l'usage de drogues"
-                                }
-                              ]
-                            }
-                          ]
-                        },
-                        {
-                          "type": "element",
-                          "name": "Item",
-                          "children": [
-                            {
-                              "type": "element",
-                              "name": "Paragraphe",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "Peuvent délivrer certains médicaments (exemple : eau pour préparations injectables)"
-                                }
-                              ]
-                            }
-                          ]
-                        },
-                        {
-                          "type": "element",
-                          "name": "Item",
-                          "children": [
-                            {
-                              "type": "element",
-                              "name": "Paragraphe",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "Assurent un soutien aux usagers (exemples : soutien dans l'accès aux soins, accès aux droits, accès au logement et à l'insertion ou réinsertion professionnelle)."
+                                  "text": "La mise à disposition de matériel de prévention des infections."
                                 }
                               ]
                             }
@@ -925,7 +841,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Il est possible de trouver un Caarud notamment en fonction de son lieu d'habitation :"
+                          "text": "Il est possible de trouver un Caarud notamment en fonction de son lieu d'habitation."
                         }
                       ]
                     },
@@ -1069,7 +985,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Le but est d'aider les personnes majeures usagers de drogues qui veulent des conseils pour réduire les risques (exemple : surdose, infection)."
+                          "text": "Le but est d'aider les personnes majeures usagers de drogues qui veulent des conseils pour réduire les risques (exemples : surdose, infection)."
                         }
                       ]
                     },
@@ -1287,7 +1203,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "La suite diffère selon que l'examen révèle ou non une dépendance."
+                      "text": "La suite diffère selon que l'examen révèle ou non une dépendance :"
                     }
                   ]
                 },
@@ -1352,70 +1268,13 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "soit par un"
+                                  "text": "par un"
                                 }
                               ]
                             },
                             {
                               "type": "text",
-                              "text": " :"
-                            }
-                          ]
-                        },
-                        {
-                          "type": "element",
-                          "name": "Liste",
-                          "attributes": {
-                            "type": "puce"
-                          },
-                          "children": [
-                            {
-                              "type": "element",
-                              "name": "Item",
-                              "children": [
-                                {
-                                  "type": "element",
-                                  "name": "Paragraphe",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "Médecin choisi par le directeur général de l'ARS"
-                                    }
-                                  ]
-                                }
-                              ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "Item",
-                              "children": [
-                                {
-                                  "type": "element",
-                                  "name": "Paragraphe",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "Dispensaire d'hygiène sociale"
-                                    }
-                                  ]
-                                }
-                              ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "Item",
-                              "children": [
-                                {
-                                  "type": "element",
-                                  "name": "Paragraphe",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "Établissement agréé, public ou privé."
-                                    }
-                                  ]
-                                }
-                              ]
+                              "text": " médecin choisi par le directeur général de l'ARS ou un dispensaire d'hygiène sociale ou un établissement agréé, public ou privé."
                             }
                           ]
                         }

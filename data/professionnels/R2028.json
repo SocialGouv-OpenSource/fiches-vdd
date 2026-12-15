@@ -80,7 +80,7 @@
           "children": [
             {
               "type": "text",
-              "text": "modified 2026-11-03"
+              "text": "modified 2026-12-01"
             }
           ]
         },
@@ -963,40 +963,6 @@
           "type": "element",
           "name": "FicheLiee",
           "attributes": {
-            "ID": "F37925",
-            "audience": "Particuliers",
-            "type": "Fiche Question-réponse conditionnée"
-          },
-          "children": [
-            {
-              "type": "element",
-              "name": "Titre",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Faut-il une autorisation d'urbanisme pour construire un balcon ?"
-                }
-              ]
-            },
-            {
-              "type": "element",
-              "name": "Dossier",
-              "attributes": {
-                "ID": "N319"
-              },
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Autorisations d'urbanisme"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "element",
-          "name": "FicheLiee",
-          "attributes": {
             "ID": "F37923",
             "audience": "Particuliers",
             "type": "Fiche Question-réponse conditionnée"
@@ -1303,74 +1269,6 @@
           "type": "element",
           "name": "FicheLiee",
           "attributes": {
-            "ID": "F36767",
-            "audience": "Particuliers",
-            "type": "Fiche Question-réponse conditionnée"
-          },
-          "children": [
-            {
-              "type": "element",
-              "name": "Titre",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Quelle autorisation d'urbanisme déposer pour faire des travaux de réparation de toiture ?"
-                }
-              ]
-            },
-            {
-              "type": "element",
-              "name": "Dossier",
-              "attributes": {
-                "ID": "N319"
-              },
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Autorisations d'urbanisme"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "element",
-          "name": "FicheLiee",
-          "attributes": {
-            "ID": "F36777",
-            "audience": "Particuliers",
-            "type": "Fiche Question-réponse conditionnée"
-          },
-          "children": [
-            {
-              "type": "element",
-              "name": "Titre",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Quelle autorisation d'urbanisme déposer pour faire un agrandissement extérieur ou une surélévation ?"
-                }
-              ]
-            },
-            {
-              "type": "element",
-              "name": "Dossier",
-              "attributes": {
-                "ID": "N319"
-              },
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Autorisations d'urbanisme"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "element",
-          "name": "FicheLiee",
-          "attributes": {
             "ID": "F662",
             "audience": "Professionnels",
             "type": "Fiche Question-réponse conditionnée"
@@ -1519,74 +1417,6 @@
                 {
                   "type": "text",
                   "text": "Quelle autorisation d'urbanisme faut-il déposer pour installer un boîtier extérieur de climatisation ou de pompe à chaleur ?"
-                }
-              ]
-            },
-            {
-              "type": "element",
-              "name": "Dossier",
-              "attributes": {
-                "ID": "N319"
-              },
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Autorisations d'urbanisme"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "element",
-          "name": "FicheLiee",
-          "attributes": {
-            "ID": "F36766",
-            "audience": "Particuliers",
-            "type": "Fiche Question-réponse conditionnée"
-          },
-          "children": [
-            {
-              "type": "element",
-              "name": "Titre",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Quelle autorisation d'urbanisme faut-il déposer pour installer une fenêtre de toit ?"
-                }
-              ]
-            },
-            {
-              "type": "element",
-              "name": "Dossier",
-              "attributes": {
-                "ID": "N319"
-              },
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Autorisations d'urbanisme"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "element",
-          "name": "FicheLiee",
-          "attributes": {
-            "ID": "F36779",
-            "audience": "Particuliers",
-            "type": "Fiche Question-réponse conditionnée"
-          },
-          "children": [
-            {
-              "type": "element",
-              "name": "Titre",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Quelle autorisation d'urbanisme faut-il déposer pour ravaler ou repeindre une façade ?"
                 }
               ]
             },
@@ -1779,6 +1609,40 @@
           "type": "element",
           "name": "FicheLiee",
           "attributes": {
+            "ID": "F36777",
+            "audience": "Particuliers",
+            "type": "Fiche Question-réponse conditionnée"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Quelles sont les règles d'urbanisme à respecter pour agrandir par l’extérieur ou surélever une construction existante ?"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Dossier",
+              "attributes": {
+                "ID": "N319"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Autorisations d'urbanisme"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "FicheLiee",
+          "attributes": {
             "ID": "F36762",
             "audience": "Particuliers",
             "type": "Fiche Question-réponse conditionnée"
@@ -1813,6 +1677,40 @@
           "type": "element",
           "name": "FicheLiee",
           "attributes": {
+            "ID": "F37925",
+            "audience": "Particuliers",
+            "type": "Fiche Question-réponse conditionnée"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Quelles sont les règles d’urbanisme à respecter pour construire un balcon ?"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Dossier",
+              "attributes": {
+                "ID": "N319"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Autorisations d'urbanisme"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "FicheLiee",
+          "attributes": {
             "ID": "F36961",
             "audience": "Particuliers",
             "type": "Fiche Question-réponse conditionnée"
@@ -1825,6 +1723,40 @@
                 {
                   "type": "text",
                   "text": "Quelles sont les règles d’urbanisme à respecter pour construire un garage ?"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Dossier",
+              "attributes": {
+                "ID": "N319"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Autorisations d'urbanisme"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "FicheLiee",
+          "attributes": {
+            "ID": "F36767",
+            "audience": "Particuliers",
+            "type": "Fiche Question-réponse conditionnée"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Quelles sont les règles d’urbanisme à respecter pour faire des travaux de réparation de toiture ?"
                 }
               ]
             },
@@ -1915,6 +1847,40 @@
           "type": "element",
           "name": "FicheLiee",
           "attributes": {
+            "ID": "F36766",
+            "audience": "Particuliers",
+            "type": "Fiche Question-réponse conditionnée"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Quelles sont les règles d’urbanisme à respecter pour installer une fenêtre de toit ?"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Dossier",
+              "attributes": {
+                "ID": "N319"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Autorisations d'urbanisme"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "FicheLiee",
+          "attributes": {
             "ID": "F36798",
             "audience": "Particuliers",
             "type": "Fiche Question-réponse conditionnée"
@@ -1927,6 +1893,40 @@
                 {
                   "type": "text",
                   "text": "Quelles sont les règles d’urbanisme à respecter pour poser des panneaux solaires sur un toit ?"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Dossier",
+              "attributes": {
+                "ID": "N319"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Autorisations d'urbanisme"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "FicheLiee",
+          "attributes": {
+            "ID": "F36779",
+            "audience": "Particuliers",
+            "type": "Fiche Question-réponse conditionnée"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Quelles sont les règles d’urbanisme à respecter pour ravaler ou repeindre une façade ?"
                 }
               ]
             },

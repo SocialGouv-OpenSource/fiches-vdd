@@ -1299,7 +1299,7 @@
                                   "type": "element",
                                   "name": "LienExterne",
                                   "attributes": {
-                                    "URL": "https://www.tresor.economie.gouv.fr/banque-assurance-finance/finance-sociale-et-solidaire/agrement-esus"
+                                    "URL": "https://www.economie.gouv.fr/entreprises/trouver-des-aides-et-des-financements/les-aides-et-financements-pour-developper-son-entreprise/economie-sociale-et-solidaire-quest-ce-que"
                                   },
                                   "children": [
                                     {
@@ -8165,7 +8165,7 @@
                                   "type": "element",
                                   "name": "LienExterne",
                                   "attributes": {
-                                    "URL": "https://www.tresor.economie.gouv.fr/banque-assurance-finance/finance-sociale-et-solidaire/agrement-esus"
+                                    "URL": "https://www.economie.gouv.fr/entreprises/trouver-des-aides-et-des-financements/les-aides-et-financements-pour-developper-son-entreprise/economie-sociale-et-solidaire-quest-ce-que"
                                   },
                                   "children": [
                                     {
@@ -9335,7 +9335,7 @@
                                   "type": "element",
                                   "name": "LienExterne",
                                   "attributes": {
-                                    "URL": "https://www.tresor.economie.gouv.fr/banque-assurance-finance/finance-sociale-et-solidaire/agrement-esus"
+                                    "URL": "https://www.economie.gouv.fr/entreprises/trouver-des-aides-et-des-financements/les-aides-et-financements-pour-developper-son-entreprise/economie-sociale-et-solidaire-quest-ce-que"
                                   },
                                   "children": [
                                     {
@@ -11992,7 +11992,7 @@
                                   "type": "element",
                                   "name": "LienExterne",
                                   "attributes": {
-                                    "URL": "https://www.tresor.economie.gouv.fr/banque-assurance-finance/finance-sociale-et-solidaire/agrement-esus"
+                                    "URL": "https://www.economie.gouv.fr/entreprises/trouver-des-aides-et-des-financements/les-aides-et-financements-pour-developper-son-entreprise/economie-sociale-et-solidaire-quest-ce-que"
                                   },
                                   "children": [
                                     {
@@ -13037,7 +13037,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "Vous avez un projet, une difficulté, une question du quotidien ? <br/> Simple et gratuit : vous êtes rappelé(e) dans les 5 jours par LE conseiller qui peut vous aider."
+                      "text": "Vous avez un projet, une difficulté, une question du quotidien Simple et gratuit : vous êtes rappelé(e) dans les 5 jours par LE conseiller qui peut vous aider."
                     }
                   ]
                 }
@@ -13917,7 +13917,7 @@
           "attributes": {
             "type": "Information pratique",
             "ID": "R67126",
-            "URL": "https://www.tresor.economie.gouv.fr/banque-assurance-finance/finance-sociale-et-solidaire/agrement-esus",
+            "URL": "https://www.economie.gouv.fr/entreprises/trouver-des-aides-et-des-financements/les-aides-et-financements-pour-developper-son-entreprise/economie-sociale-et-solidaire-quest-ce-que",
             "audience": "Professionnels"
           },
           "children": [

@@ -10,7 +10,7 @@
         "ID": "F15234",
         "type": "Fiche d'information conditionnée",
         "xsi:noNamespaceSchemaLocation": "../Schemas/3.4/Publication.xsd",
-        "dateDerniereModificationImportante": "2025-04-01T00:00:00",
+        "dateDerniereModificationImportante": "2026-12-11T00:00:00",
         "spUrl": "https://www.service-public.gouv.fr/particuliers/vosdroits/F15234"
       },
       "children": [
@@ -20,7 +20,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Foyer d'hébergement pour travailleurs handicapés"
+              "text": "Foyer d'hébergement des travailleurs handicapés (FHTH)"
             }
           ]
         },
@@ -50,7 +50,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Les foyers d'hébergement pour travailleurs handicapés proposent un hébergement et un accompagnement aux adultes ayant une activité professionnelle."
+              "text": "Les foyers d'hébergement des travailleurs handicapés(FHTH) proposent un hébergement et un accompagnement aux adultes ayant une activité professionnelle."
             }
           ]
         },
@@ -80,7 +80,7 @@
           "children": [
             {
               "type": "text",
-              "text": "modified 2025-04-01"
+              "text": "modified 2026-12-11"
             }
           ]
         },
@@ -120,7 +120,7 @@
           "children": [
             {
               "type": "text",
-              "text": "https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006190130, https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006190129"
+              "text": "https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006190129"
             }
           ]
         },
@@ -247,7 +247,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Foyer d'hébergement pour travailleurs handicapés"
+                  "text": "Foyer d'hébergement des travailleurs handicapés (FHTH)"
                 }
               ]
             }
@@ -450,25 +450,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "Vous êtes travailleur en situation de handicap et avez besoin d'être logé dans un cadre de vie adapté ? Vous pouvez être logé en foyer d'hébergement pour travailleurs handicapés. Le foyer d'hébergement est souvent annexé à un établissement et service d'accompagnement par le travail (Ésat). Il n'est pas médicalisé. Pour y être admis, vous devez avoir obtenu la reconnaissance de la qualité de travailleur handicapé (RQTH) accordée par la "
-                    },
-                    {
-                      "type": "element",
-                      "name": "LienInterne",
-                      "attributes": {
-                        "LienPublication": "R31150",
-                        "type": "Sigle"
-                      },
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "CDAPH"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "text",
-                      "text": ". Nous vous présentons les informations à connaître."
+                      "text": "Vous êtes travailleur en situation de handicap et avez besoin d'être logé dans un cadre de vie adapté ? Vous pouvez être logé en foyer d'hébergement des travailleurs handicapés (FHTH). Le foyer d'hébergement est souvent annexé à un établissement et service d'accompagnement par le travail (Ésat). Il n'est pas médicalisé. Nous vous présentons les informations à connaître."
                     }
                   ]
                 }
@@ -494,7 +476,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Qu'est-ce qu'un foyer d'hébergement pour travailleurs handicapés ?"
+                          "text": "Qu'est-ce qu'un foyer d’hébergement des travailleurs handicapés ?"
                         }
                       ]
                     }
@@ -506,7 +488,35 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "Le foyer d'hébergement pour travailleurs handicapés est destiné à l'hébergement et à l'accompagnement des adultes en situation de handicap qui exercent une activité professionnelle."
+                      "text": "Le foyer d'hébergement des travailleurs handicapés est destiné à "
+                    },
+                    {
+                      "type": "element",
+                      "name": "MiseEnEvidence",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "l'hébergement"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": " et à "
+                    },
+                    {
+                      "type": "element",
+                      "name": "MiseEnEvidence",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "l'accompagnement"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": " des adultes en situation de handicap qui exercent une activité professionnelle."
                     }
                   ]
                 },
@@ -526,7 +536,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "Le foyer d'hébergement est souvent annexé à un "
+                      "text": "Le foyer d’hébergement est souvent annexé à un "
                     },
                     {
                       "type": "element",
@@ -539,7 +549,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Ésat"
+                          "text": "établissement et service d'accompagnement par le travail (Ésat)"
                         }
                       ]
                     },
@@ -555,7 +565,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "Il n'est pas médicalisé. Les soins médicaux, en cas de besoin, sont réalisés par des médecins libéraux."
+                      "text": "Le foyer d’hébergement n’assure pas de prise en charge médicale."
                     }
                   ]
                 }
@@ -575,7 +585,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Quelles sont les conditions d'admission en foyer de travailleurs handicapés ?"
+                          "text": "Quelles sont les conditions d’admission en foyer d’hébergement des travailleurs handicapés ?"
                         }
                       ]
                     }
@@ -587,7 +597,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "Pour pouvoir être admis dans un foyer d'hébergement pour travailleurs handicapés, vous devez remplir les conditions suivantes :"
+                      "text": "Vous devez remplir les 3 conditions suivantes :"
                     }
                   ]
                 },
@@ -626,38 +636,7 @@
                             },
                             {
                               "type": "text",
-                              "text": " (ou avoir un titre de séjour valide si vous êtes de nationalité étrangère)"
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "Item",
-                      "children": [
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "Avoir obtenu la "
-                            },
-                            {
-                              "type": "element",
-                              "name": "LienInterne",
-                              "attributes": {
-                                "LienPublication": "F1650",
-                                "type": "Fiche Question-réponse conditionnée",
-                                "audience": "Particuliers"
-                              },
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "RQTH"
-                                }
-                              ]
+                              "text": ", ou résider régulièrement en France (c’est-à-dire avoir un titre de séjour valide)"
                             }
                           ]
                         }
@@ -689,7 +668,7 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Avoir obtenu une décision de la CDAPH vous orientant vers une foyer d’hébergement pour travailleurs handicapés."
+                              "text": "Avoir obtenu une décision de la commission des droits pour l'autonomie des personnes handicapées (CDAPH) de la maison départementale des personnes handicapées (MDPH) vous orientant vers un foyer d’hébergement des travailleurs handicapés."
                             }
                           ]
                         }
@@ -713,7 +692,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Quelle est la démarche pour être accueilli en foyer de travailleurs handicapés ?"
+                          "text": "Quelle est la démarche pour être accueilli en foyer d’hébergement des travailleurs handicapés ?"
                         }
                       ]
                     }
@@ -725,7 +704,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "Vous devez faire votre demande d'accueil auprès de la maison départementale des personnes handicapées (MDPH) de votre département."
+                      "text": "Vous devez adresser votre demande à la MDPH de votre département."
                     }
                   ]
                 },
@@ -1099,7 +1078,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "La CDAPH se réunit ensuite pour étudier la demande et prendre une décision sur votre orientation en foyer d'hébergement."
+                      "text": "La CDAPH étudie ensuite votre demande et se prononce sur votre orientation vers un foyer d'hébergement des travailleurs handicapés."
                     }
                   ]
                 },
@@ -1109,7 +1088,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "Sa réponse intervient généralement dans un délai de 4 mois à partir de la date de dépôt de votre demande."
+                      "text": "Sa décision intervient généralement dans un délai de 4 mois à partir du dépôt de votre demande."
                     }
                   ]
                 },
@@ -1119,7 +1098,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "En l'absence de réponse au-delà de 4 mois, votre demande est considérée comme rejetée."
+                      "text": "En l'absence de réponse à la fin de ce délai, votre demande est considérée comme rejetée."
                     }
                   ]
                 },
@@ -1129,111 +1108,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "Ce n'est qu'une fois que vous avez obtenu une réponse favorable de la CDAPH que vous pouvez directement faire votre demande d'admission auprès d'un foyer d'hébergement pour travailleurs handicapés. La liste de ces structures est disponible auprès de votre mairie."
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "OuSAdresser",
-                  "attributes": {
-                    "ID": "R1",
-                    "sve": "non",
-                    "type": "Local personnalisé sur SP"
-                  },
-                  "children": [
-                    {
-                      "type": "element",
-                      "name": "Titre",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "Mairie"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "PivotLocal",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "mairie"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "RessourceWeb",
-                      "attributes": {
-                        "URL": "https://lannuaire.service-public.gouv.fr/navigation/mairie"
-                      }
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "element",
-              "name": "Chapitre",
-              "children": [
-                {
-                  "type": "element",
-                  "name": "Titre",
-                  "children": [
-                    {
-                      "type": "element",
-                      "name": "Paragraphe",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "Quels recours si la demande d'admission en foyer de travailleurs handicapés est refusée ?"
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Si vous n'êtes pas d'accord avec la décision de la CDAPH, vous devez dans un 1"
-                    },
-                    {
-                      "type": "element",
-                      "name": "Exposant",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "er"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "text",
-                      "text": " temps faire un recours préalable auprès d'elle."
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Pour cela, vous devez adresser un courrier à la CDAPH en expliquant pourquoi vous n'êtes pas d'accord avec sa décision. Vous devez joindre le courrier vous informant de la décision. Vous pouvez joindre des documents complémentaires si vous le jugez nécessaire."
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Vous pouvez adresser votre courrier par voie postale ou bien le déposer à l'accueil de votre MDPH."
+                      "text": "Après avoir obtenu une décision d’orientation de la CDAPH vers un foyer d’hébergement des travailleurs handicapés, vous pouvez demander votre admission auprès d’un ou plusieurs établissements. La liste de ces structures peut notamment être obtenue auprès de votre MDPH."
                     }
                   ]
                 },
@@ -1274,14 +1149,97 @@
                       }
                     }
                   ]
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Chapitre",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Titre",
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "La décision de refus de la CDAPH d’orienter vers un foyer d’hébergement des travailleurs handicapés peut-elle faire l’objet d’un recours ?"
+                        }
+                      ]
+                    }
+                  ]
                 },
                 {
                   "type": "element",
                   "name": "Paragraphe",
                   "children": [
                     {
+                      "type": "element",
+                      "name": "MiseEnEvidence",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Oui"
+                        }
+                      ]
+                    },
+                    {
                       "type": "text",
-                      "text": "La CDAPH a 2 mois pour vous répondre après réception de votre courrier."
+                      "text": ", la décision de refus de la CDAPH peut faire l’objet d’un "
+                    },
+                    {
+                      "type": "element",
+                      "name": "LienInterne",
+                      "attributes": {
+                        "LienPublication": "F2474",
+                        "type": "Fiche d'information conditionnée",
+                        "audience": "Particuliers"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "recours administratif préalable obligatoire (Rapo)"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": " auprès de la "
+                    },
+                    {
+                      "type": "element",
+                      "name": "LienInterne",
+                      "attributes": {
+                        "LienPublication": "R62622",
+                        "type": "Sigle"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "MDPH"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": ". Ce recours doit être exercé "
+                    },
+                    {
+                      "type": "element",
+                      "name": "MiseEnEvidence",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "avant tout recours devant le tribunal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": "."
                     }
                   ]
                 },
@@ -1291,7 +1249,73 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "Si vous n'êtes toujours pas d'accord avec la décision CDAPH, vous pouvez contester cette décision auprès du "
+                      "text": "Le RAPO doit être déposé dans un délai de "
+                    },
+                    {
+                      "type": "element",
+                      "name": "MiseEnEvidence",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "2 mois"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": " à partir de la réception de la décision contestée. Cette décision doit être jointe à votre recours."
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "L’absence de réponse de la CDAPH pendant plus de 2 mois vaut décision implicite de rejet."
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "À partir de cette décision ("
+                    },
+                    {
+                      "type": "element",
+                      "name": "LienIntra",
+                      "attributes": {
+                        "LienID": "R54334",
+                        "type": "Définition de glossaire"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "explicite"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": " ou implicite), vous avez "
+                    },
+                    {
+                      "type": "element",
+                      "name": "MiseEnEvidence",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "2 mois"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": " pour faire un recours devant le "
                     },
                     {
                       "type": "element",
@@ -1310,37 +1334,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "."
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Vous avez 2 mois pour adresser un courrier au tribunal après avoir reçu la réponse CDAPH à votre recours préalable."
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Vous devez joindre le courrier reçu suite à votre recours préalable auprès de la CDAPH."
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Vous pouvez adresser votre courrier par voie postale ou bien le déposer à l'accueil du tribunal."
+                      "text": " du lieu de votre résidence."
                     }
                   ]
                 }
@@ -1360,7 +1354,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "À combien s'élèvent les frais d'accueil en foyer pour travailleurs handicapés ?"
+                          "text": "À combien s'élèvent les frais d'accueil en foyer d’hébergement des travailleurs handicapés ?"
                         }
                       ]
                     }
@@ -1410,7 +1404,21 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "Néanmoins, un minimum de revenu est laissé à votre disposition."
+                      "text": "Toutefois, un "
+                    },
+                    {
+                      "type": "element",
+                      "name": "MiseEnEvidence",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "minimum de revenu"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": " est laissé à votre disposition. Il correspond au ⅓ de vos revenus d’activité. Certaines situations, notamment les stages de formation professionnelle ou de rééducation professionnelle sont assimilées à une activité pour le calcul de ce minimum."
                     }
                   ]
                 },
@@ -1420,17 +1428,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "Ce minimum de revenu est équivalent au ⅓ de vos ressources issues de votre travail ou assimilé (stage de formation professionnelle ou de rééducation professionnelle ou situation de chômage indemnisé)."
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Ce montant laissé à votre disposition doit être au minimum égal à "
+                      "text": "Ce montant ne peut pas être inférieur à "
                     },
                     {
                       "type": "element",
@@ -1444,7 +1442,26 @@
                     },
                     {
                       "type": "text",
-                      "text": " de l'allocation aux adultes handicapés (AAH), soit "
+                      "text": " du montant de "
+                    },
+                    {
+                      "type": "element",
+                      "name": "LienInterne",
+                      "attributes": {
+                        "LienPublication": "F12242",
+                        "type": "Fiche d'information conditionnée",
+                        "audience": "Particuliers"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "l'allocation aux adultes handicapés (AAH)"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": ", soit "
                     },
                     {
                       "type": "element",
@@ -1468,7 +1485,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "Le minimum de revenu laissé à votre disposition est augmenté de "
+                      "text": "Il est augmenté de "
                     },
                     {
                       "type": "element",
@@ -1482,7 +1499,7 @@
                     },
                     {
                       "type": "text",
-                      "text": " du montant de l'AAH, soit "
+                      "text": " du montant de l’AAH, soit "
                     },
                     {
                       "type": "element",
@@ -1496,7 +1513,7 @@
                     },
                     {
                       "type": "text",
-                      "text": " si vous prenez au moins 5 des principaux repas au cours d'une semaine à l'extérieur du foyer."
+                      "text": " si vous prenez régulièrement à l’extérieur du foyer au moins 5 des principaux repas au cours d'une semaine."
                     }
                   ]
                 },
@@ -1506,7 +1523,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "Si vous devez assumer la responsabilité d'un parent pendant votre hébergement, le minimum de revenu laissé à votre disposition est augmenté de l'une ou l'autre de ces sommes :"
+                      "text": "Si vous devez assumer la responsabilité de l’entretien de votre famille pendant la durée de votre hébergement, ce montant est augmenté de l’une des sommes suivantes :"
                     }
                   ]
                 },
@@ -1537,7 +1554,7 @@
                             },
                             {
                               "type": "text",
-                              "text": " du montant de l'AAH, soit "
+                              "text": " du montant de l’AAH, soit "
                             },
                             {
                               "type": "element",
@@ -1551,7 +1568,7 @@
                             },
                             {
                               "type": "text",
-                              "text": ", si vous êtes marié sans enfant et si votre époux(se) ne travaille pas pour un motif reconnu par la CDAPH"
+                              "text": ", si vous êtes marié, sans enfant et que votre époux ou épouse n’exerce pas d’activité professionnelle pour un motif reconnu par la CDAPH"
                             }
                           ]
                         }
@@ -1577,7 +1594,7 @@
                             },
                             {
                               "type": "text",
-                              "text": " du montant de l'AAH, soit "
+                              "text": " du montant de l’AAH, soit "
                             },
                             {
                               "type": "element",
@@ -1591,7 +1608,7 @@
                             },
                             {
                               "type": "text",
-                              "text": " par enfant ou par "
+                              "text": " par enfant ou "
                             },
                             {
                               "type": "element",
@@ -1743,37 +1760,6 @@
               "attributes": {
                 "URL": "https://lannuaire.service-public.gouv.fr/recherche?whoWhat=MDPH&where="
               }
-            }
-          ]
-        },
-        {
-          "type": "element",
-          "name": "Reference",
-          "attributes": {
-            "type": "Texte de référence",
-            "URL": "https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006190130",
-            "ID": "R15236"
-          },
-          "children": [
-            {
-              "type": "element",
-              "name": "Titre",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Code de l'action sociale et des familles : articles R344-29 à R344-33"
-                }
-              ]
-            },
-            {
-              "type": "element",
-              "name": "Complement",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Contribution aux frais d'hébergement"
-                }
-              ]
             }
           ]
         },
@@ -2051,6 +2037,41 @@
           "type": "element",
           "name": "Definition",
           "attributes": {
+            "ID": "R54334"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Décision explicite"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Texte",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Décision clairement exprimée par écrit"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Definition",
+          "attributes": {
             "ID": "R12668"
           },
           "children": [
@@ -2075,42 +2096,6 @@
                     {
                       "type": "text",
                       "text": "Personne dont on est issu (parent, grand-parent, arrière-grand-parent...)"
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "element",
-          "name": "Abreviation",
-          "attributes": {
-            "ID": "R31150",
-            "type": "Sigle"
-          },
-          "children": [
-            {
-              "type": "element",
-              "name": "Titre",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "CDAPH"
-                }
-              ]
-            },
-            {
-              "type": "element",
-              "name": "Texte",
-              "children": [
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Commission des droits pour l'autonomie des personnes handicapées"
                     }
                   ]
                 }

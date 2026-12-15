@@ -835,26 +835,24 @@
                                 },
                                 {
                                   "type": "text",
-                                  "text": ". Un "
+                                  "text": ". Vous pouvez vérifier la distance domicile-travail sur le "
                                 },
                                 {
                                   "type": "element",
-                                  "name": "LienInterne",
+                                  "name": "LienExterne",
                                   "attributes": {
-                                    "LienPublication": "R77469",
-                                    "type": "Simulateur",
-                                    "audience": "Particuliers"
+                                    "URL": "https://cartes.gouv.fr/explorer-les-cartes/"
                                   },
                                   "children": [
                                     {
                                       "type": "text",
-                                      "text": "calculateur"
+                                      "text": "site cartes.gouv.fr"
                                     }
                                   ]
                                 },
                                 {
                                   "type": "text",
-                                  "text": " permet de vérifier la distance domicile-travail."
+                                  "text": "."
                                 }
                               ]
                             }
@@ -2916,41 +2914,6 @@
         },
         {
           "type": "element",
-          "name": "ServiceEnLigne",
-          "attributes": {
-            "ID": "R77469",
-            "URL": "https://www.primealaconversion.gouv.fr/dboneco/#/calculateur/distance",
-            "audience": "Particuliers",
-            "type": "Simulateur"
-          },
-          "children": [
-            {
-              "type": "element",
-              "name": "Titre",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Calculer la distance domicile-travail"
-                }
-              ]
-            },
-            {
-              "type": "element",
-              "name": "Source",
-              "attributes": {
-                "ID": "R30658"
-              },
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Ministère chargé de l'environnement"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "element",
           "name": "PourEnSavoirPlus",
           "attributes": {
             "type": "Information pratique",
@@ -3259,6 +3222,41 @@
                 {
                   "type": "text",
                   "text": "Agence de services et de paiement (ASP)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "PourEnSavoirPlus",
+          "attributes": {
+            "type": "Information pratique",
+            "ID": "R56442",
+            "URL": "https://cartes.gouv.fr/explorer-les-cartes/",
+            "audience": "Particuliers"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Portail cartes.gouv.fr"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Source",
+              "attributes": {
+                "ID": "R30658"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Ministère chargé de l'environnement"
                 }
               ]
             }

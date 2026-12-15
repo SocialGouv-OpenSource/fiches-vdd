@@ -1247,12 +1247,102 @@
                                 },
                                 {
                                   "type": "text",
-                                  "text": ")"
+                                  "text": ")."
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "LienInterne",
+                                  "attributes": {
+                                    "LienPublication": "R55882",
+                                    "type": "Acronyme"
+                                  },
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "BPI"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "text": " France met à disposition un simulateur pour savoir si le régime du micro-entrepreneur est adapté au projet de l’entrepreneur :"
                                 }
                               ]
                             }
                           ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "ServiceEnLigne",
+                      "attributes": {
+                        "ID": "R80002",
+                        "URL": "https://bpifrance-creation.fr/boiteaoutils/test-regime-micro-entrepreneur-est-il-fait-vous",
+                        "audience": "Professionnels",
+                        "type": "Simulateur"
+                      },
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "Titre",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Tester si le régime du micro-entrepreneur est adapté"
+                            }
+                          ]
                         },
+                        {
+                          "type": "element",
+                          "name": "Source",
+                          "attributes": {
+                            "ID": "R30690"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Bpifrance Création"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Introduction",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Texte",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Ce simulateur permet au porteur de projet de vérifier que le régime micro-entrepreneur est adapté à sa situation."
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Liste",
+                      "attributes": {
+                        "type": "puce"
+                      },
+                      "children": [
                         {
                           "type": "element",
                           "name": "Item",
@@ -1272,113 +1362,113 @@
                                   ]
                                 }
                               ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "Paragraphe",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "Il faut créer une société : ce peut être une société par actions simplifiée ("
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "LienInterne",
-                                  "attributes": {
-                                    "LienPublication": "F37366",
-                                    "type": "Fiche d'information conditionnée",
-                                    "audience": "Professionnels"
-                                  },
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "SAS"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "text": "), une société à responsabilité limitée ("
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "LienInterne",
-                                  "attributes": {
-                                    "LienPublication": "F37411",
-                                    "type": "Fiche d'information conditionnée",
-                                    "audience": "Professionnels"
-                                  },
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "SARL"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "text": "), une société anonyme ("
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "LienInterne",
-                                  "attributes": {
-                                    "LienPublication": "F37402",
-                                    "type": "Fiche d'information conditionnée",
-                                    "audience": "Professionnels"
-                                  },
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "SA"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "text": "),une société en commandite simple ("
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "LienInterne",
-                                  "attributes": {
-                                    "LienPublication": "F37390",
-                                    "type": "Fiche d'information conditionnée",
-                                    "audience": "Professionnels"
-                                  },
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "SCS"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "text": ") ou une société en commandite par actions ("
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "LienInterne",
-                                  "attributes": {
-                                    "LienPublication": "F37386",
-                                    "type": "Fiche d'information conditionnée",
-                                    "audience": "Professionnels"
-                                  },
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "SCA"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "text": ")."
-                                }
-                              ]
                             }
                           ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Il faut créer une société : ce peut être une société par actions simplifiée ("
+                        },
+                        {
+                          "type": "element",
+                          "name": "LienInterne",
+                          "attributes": {
+                            "LienPublication": "F37366",
+                            "type": "Fiche d'information conditionnée",
+                            "audience": "Professionnels"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "SAS"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": "), une société à responsabilité limitée ("
+                        },
+                        {
+                          "type": "element",
+                          "name": "LienInterne",
+                          "attributes": {
+                            "LienPublication": "F37411",
+                            "type": "Fiche d'information conditionnée",
+                            "audience": "Professionnels"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "SARL"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": "), une société anonyme ("
+                        },
+                        {
+                          "type": "element",
+                          "name": "LienInterne",
+                          "attributes": {
+                            "LienPublication": "F37402",
+                            "type": "Fiche d'information conditionnée",
+                            "audience": "Professionnels"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "SA"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": "),une société en commandite simple ("
+                        },
+                        {
+                          "type": "element",
+                          "name": "LienInterne",
+                          "attributes": {
+                            "LienPublication": "F37390",
+                            "type": "Fiche d'information conditionnée",
+                            "audience": "Professionnels"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "SCS"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": ") ou une société en commandite par actions ("
+                        },
+                        {
+                          "type": "element",
+                          "name": "LienInterne",
+                          "attributes": {
+                            "LienPublication": "F37386",
+                            "type": "Fiche d'information conditionnée",
+                            "audience": "Professionnels"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "SCA"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": ")."
                         }
                       ]
                     },
@@ -5401,9 +5491,99 @@
                                   "text": ")"
                                 }
                               ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "LienInterne",
+                                  "attributes": {
+                                    "LienPublication": "R55882",
+                                    "type": "Acronyme"
+                                  },
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "BPI"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "text": "France met à disposition un simulateur pour savoir si le régime du micro-entrepreneur est adapté au projet de l’entrepreneur :"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "ServiceEnLigne",
+                      "attributes": {
+                        "ID": "R80002",
+                        "URL": "https://bpifrance-creation.fr/boiteaoutils/test-regime-micro-entrepreneur-est-il-fait-vous",
+                        "audience": "Professionnels",
+                        "type": "Simulateur"
+                      },
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "Titre",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Tester si le régime du micro-entrepreneur est adapté"
                             }
                           ]
                         },
+                        {
+                          "type": "element",
+                          "name": "Source",
+                          "attributes": {
+                            "ID": "R30690"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Bpifrance Création"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Introduction",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Texte",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Ce simulateur permet au porteur de projet de vérifier que le régime micro-entrepreneur est adapté à sa situation."
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Liste",
+                      "attributes": {
+                        "type": "puce"
+                      },
+                      "children": [
                         {
                           "type": "element",
                           "name": "Item",
@@ -5423,94 +5603,94 @@
                                   ]
                                 }
                               ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "Paragraphe",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "Il faut créer une société : ce peut être une société par actions simplifiée ("
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "LienInterne",
-                                  "attributes": {
-                                    "LienPublication": "F37366",
-                                    "type": "Fiche d'information conditionnée",
-                                    "audience": "Professionnels"
-                                  },
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "SAS"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "text": "), une société à responsabilité limitée ("
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "LienInterne",
-                                  "attributes": {
-                                    "LienPublication": "F37411",
-                                    "type": "Fiche d'information conditionnée",
-                                    "audience": "Professionnels"
-                                  },
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "SARL"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "text": "), une société anonyme ("
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "LienInterne",
-                                  "attributes": {
-                                    "LienPublication": "F37402",
-                                    "type": "Fiche d'information conditionnée",
-                                    "audience": "Professionnels"
-                                  },
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "SA"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "text": "), ou une société en commandite par actions ("
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "LienInterne",
-                                  "attributes": {
-                                    "LienPublication": "F37386",
-                                    "type": "Fiche d'information conditionnée",
-                                    "audience": "Professionnels"
-                                  },
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "SCA"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "text": ")."
-                                }
-                              ]
                             }
                           ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Il faut créer une société : ce peut être une société par actions simplifiée ("
+                        },
+                        {
+                          "type": "element",
+                          "name": "LienInterne",
+                          "attributes": {
+                            "LienPublication": "F37366",
+                            "type": "Fiche d'information conditionnée",
+                            "audience": "Professionnels"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "SAS"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": "), une société à responsabilité limitée ("
+                        },
+                        {
+                          "type": "element",
+                          "name": "LienInterne",
+                          "attributes": {
+                            "LienPublication": "F37411",
+                            "type": "Fiche d'information conditionnée",
+                            "audience": "Professionnels"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "SARL"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": "), une société anonyme ("
+                        },
+                        {
+                          "type": "element",
+                          "name": "LienInterne",
+                          "attributes": {
+                            "LienPublication": "F37402",
+                            "type": "Fiche d'information conditionnée",
+                            "audience": "Professionnels"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "SA"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": "), ou une société en commandite par actions ("
+                        },
+                        {
+                          "type": "element",
+                          "name": "LienInterne",
+                          "attributes": {
+                            "LienPublication": "F37386",
+                            "type": "Fiche d'information conditionnée",
+                            "audience": "Professionnels"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "SCA"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": ")."
                         }
                       ]
                     },
@@ -6407,7 +6587,7 @@
                                 },
                                 {
                                   "type": "text",
-                                  "text": ". intégré au régime général. Les 2 premières années d’activité, le chef d’entreprise n’ayant pas de revenu professionnel, ses cotisations provisionnelles sont calculées, à titre provisoire, sur une assiette forfaitaire correspondant à "
+                                  "text": ", intégré au régime général. Les 2 premières années d’activité, le chef d’entreprise n’ayant pas de revenu professionnel, ses cotisations provisionnelles sont calculées, à titre provisoire, sur une assiette forfaitaire correspondant à "
                                 },
                                 {
                                   "type": "element",
@@ -6575,9 +6755,63 @@
                                 },
                                 {
                                   "type": "text",
-                                  "text": ". Si le dirigeant ne perçoit pas de rémunération, aucune cotisation sociale (c’est-à-dire patronale et salariale) n’est due. Le dirigeant ne peut pas bénéficier d’une assurance chômage dans le cadre du régime général. Il peut s’il le souhaite souscrire une assurance chômage complémentaire."
+                                  "text": ". Si le dirigeant ne perçoit pas de rémunération, aucune cotisation sociale n’est due. Le dirigeant ne peut pas bénéficier d’une assurance chômage dans le cadre du régime général. Il peut s’il le souhaite souscrire une assurance chômage complémentaire."
                                 }
                               ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "ANoter",
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "Titre",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "À noter"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "L’affiliation au régime général ne s’applique qu’à l’exercice du "
+                            },
+                            {
+                              "type": "element",
+                              "name": "MiseEnEvidence",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "mandat social"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": ". Ce sont les rémunérations perçues en contrepartie de ce mandat qui sont soumises aux cotisations du régime général. Pour l’"
+                            },
+                            {
+                              "type": "element",
+                              "name": "MiseEnEvidence",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "activité libérale proprement dite"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": ", et pour ses revenus tirés de l’exercice de sa profession, le professionnel libéral relève du régime de la sécurité sociale des indépendants."
                             }
                           ]
                         }
@@ -8976,23 +9210,18 @@
                                           "children": [
                                             {
                                               "type": "text",
-                                              "text": "régime de la micro-entreprise."
+                                              "text": "régime de la micro-entreprise"
                                             }
                                           ]
+                                        },
+                                        {
+                                          "type": "text",
+                                          "text": "."
                                         }
                                       ]
                                     }
                                   ]
-                                }
-                              ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "Liste",
-                              "attributes": {
-                                "type": "puce"
-                              },
-                              "children": [
+                                },
                                 {
                                   "type": "element",
                                   "name": "Item",
@@ -10981,6 +11210,78 @@
                     },
                     {
                       "type": "element",
+                      "name": "ANoter",
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "Titre",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "À noter"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "L’affiliation au régime général ne s’applique qu’à l’exercice du "
+                            },
+                            {
+                              "type": "element",
+                              "name": "MiseEnEvidence",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "mandat social"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": ". Ce sont les rémunérations perçues en contrepartie de ce mandat qui sont soumises aux cotisations du régime général. Pour l’"
+                            },
+                            {
+                              "type": "element",
+                              "name": "MiseEnEvidence",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "activité libérale proprement dite"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": ", et pour ses revenus tirés de l’exercice de sa profession, le professionnel libéral relève du régime de la sécurité sociale des indépendants et, pour la retraite, de la section professionnelle compétente de la "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienInterne",
+                              "attributes": {
+                                "LienPublication": "R53480",
+                                "type": "Acronyme"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Cnavpl"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": "."
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
                       "name": "Liste",
                       "attributes": {
                         "type": "puce"
@@ -11769,16 +12070,7 @@
                                           ]
                                         }
                                       ]
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "Liste",
-                                  "attributes": {
-                                    "type": "puce"
-                                  },
-                                  "children": [
+                                    },
                                     {
                                       "type": "element",
                                       "name": "Item",
@@ -13726,6 +14018,41 @@
           "type": "element",
           "name": "ServiceEnLigne",
           "attributes": {
+            "ID": "R80002",
+            "URL": "https://bpifrance-creation.fr/boiteaoutils/test-regime-micro-entrepreneur-est-il-fait-vous",
+            "audience": "Professionnels",
+            "type": "Simulateur"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Tester si le régime du micro-entrepreneur est adapté"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Source",
+              "attributes": {
+                "ID": "R30690"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Bpifrance Création"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "ServiceEnLigne",
+          "attributes": {
             "ID": "R71957",
             "URL": "https://mon-entreprise.urssaf.fr/assistants/choix-du-statut",
             "audience": "Professionnels",
@@ -14307,6 +14634,42 @@
           "type": "element",
           "name": "Abreviation",
           "attributes": {
+            "ID": "R55882",
+            "type": "Acronyme"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "BPI"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Texte",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Banque publique d'investissement"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Abreviation",
+          "attributes": {
             "ID": "R38677",
             "type": "Sigle"
           },
@@ -14667,6 +15030,42 @@
           "type": "element",
           "name": "Abreviation",
           "attributes": {
+            "ID": "R53480",
+            "type": "Acronyme"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Cnavpl"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Texte",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Caisse nationale d'assurance vieillesse des professions libérales"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Abreviation",
+          "attributes": {
             "ID": "R53241",
             "type": "Acronyme"
           },
@@ -14728,42 +15127,6 @@
                     {
                       "type": "text",
                       "text": "Chiffre d'affaires hors taxes"
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "element",
-          "name": "Abreviation",
-          "attributes": {
-            "ID": "R53480",
-            "type": "Acronyme"
-          },
-          "children": [
-            {
-              "type": "element",
-              "name": "Titre",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Cnavpl"
-                }
-              ]
-            },
-            {
-              "type": "element",
-              "name": "Texte",
-              "children": [
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Caisse nationale d'assurance vieillesse des professions libérales"
                     }
                   ]
                 }

@@ -79,7 +79,7 @@
           "children": [
             {
               "type": "text",
-              "text": "modified 2025-01-03"
+              "text": "modified 2026-12-09"
             }
           ]
         },
@@ -1258,7 +1258,7 @@
                     },
                     {
                       "type": "text",
-                      "text": " par mois (hors frais d'incidents bancaires). Avec cette offre, le tarif de 9 frais d’incidents bancaires sont limités à "
+                      "text": " par mois (hors frais d'incidents bancaires). Avec cette offre, le tarif de 9 frais d’incidents bancaires est limité à "
                     },
                     {
                       "type": "element",
@@ -1594,6 +1594,54 @@
                         {
                           "type": "text",
                           "text": "Si vous ne respectez pas les règles contractuelles de l'autorisation de découvert, la banque peut résilier votre autorisation de découvert."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "VoirAussi",
+          "attributes": {
+            "important": "non"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Fiche",
+              "attributes": {
+                "ID": "F31423",
+                "audience": "Particuliers"
+              },
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Titre",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Autorisation de découvert bancaire"
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Theme",
+                  "attributes": {
+                    "ID": "N19803"
+                  },
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "Titre",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Argent - Impôts - Consommation"
                         }
                       ]
                     }

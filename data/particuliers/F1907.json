@@ -578,6 +578,38 @@
                   ]
                 }
               ]
+            },
+            {
+              "type": "element",
+              "name": "SousDossier",
+              "attributes": {
+                "ID": "N458-6"
+              },
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Titre",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Autre"
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Fiche",
+                  "attributes": {
+                    "ID": "F39809"
+                  },
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Journée de solidarité"
+                    }
+                  ]
+                }
+              ]
             }
           ]
         },

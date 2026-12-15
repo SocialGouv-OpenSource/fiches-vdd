@@ -20,7 +20,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Fichier des interdits d’acquisition et de détention d’Armes (Finiada)"
+              "text": "Fichier des interdits d’acquisition et de détention d’armes (Finiada)"
             }
           ]
         },
@@ -247,7 +247,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Fichier des interdits d’acquisition et de détention d’Armes (Finiada)"
+                  "text": "Fichier des interdits d’acquisition et de détention d’armes (Finiada)"
                 }
               ]
             }
@@ -402,7 +402,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Fichier des interdits d’acquisition et de détention d’Armes (Finiada)"
+                  "text": "Fichier des interdits d’acquisition et de détention d’armes (Finiada)"
                 }
               ]
             }
@@ -422,7 +422,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "Qu’est-ce que le Finiada ? Il s’’agit d’un fichier qui centralise les informations sur les "
+                      "text": "Le Finiada est un fichier qui centralise les informations sur les "
                     },
                     {
                       "type": "element",
@@ -1602,7 +1602,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "."
+                      "text": " :"
                     }
                   ]
                 },

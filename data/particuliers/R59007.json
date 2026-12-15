@@ -20,7 +20,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Demander l'aide au recouvrement"
+              "text": "Demander en ligne l'aide au recouvrement du Fonds de garantie des victimes (Sarvi)"
             }
           ]
         },
@@ -50,7 +50,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Permet le dépôt en ligne d'une demande au Service d'aide au recouvrement des victimes d'infraction (Sarvi). À savoir : Il est nécessaire de se créer un compte à l’aide d’une adresse mail."
+              "text": "Permet le dépôt en ligne d'une demande au Service d'aide au recouvrement des victimes d'infraction (Sarvi), puis d’être informé de l’état d’avancement de cette demande. À savoir : Il est nécessaire de se créer un compte à l’aide d’une adresse mail."
             }
           ]
         },
@@ -215,7 +215,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Demander l'aide au recouvrement"
+                  "text": "Demander en ligne l'aide au recouvrement du Fonds de garantie des victimes (Sarvi)"
                 }
               ]
             }
@@ -260,7 +260,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Permet le dépôt en ligne d'une demande au Service d'aide au recouvrement des victimes d'infraction (Sarvi)."
+                  "text": "Permet le dépôt en ligne d'une demande au Service d'aide au recouvrement des victimes d'infraction (Sarvi), puis d’être informé de l’état d’avancement de cette demande."
                 }
               ]
             },

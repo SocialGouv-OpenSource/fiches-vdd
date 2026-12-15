@@ -1594,6 +1594,33 @@
                 },
                 {
                   "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Pour être accompagné dans le développement d'une nouvelle activité, vous pouvez utiliser le "
+                    },
+                    {
+                      "type": "element",
+                      "name": "LienExterne",
+                      "attributes": {
+                        "URL": "https://conseillers-entreprises.service-public.gouv.fr/aide-entreprise/accueil/demande/nouvelle-offre-produit-service?mtm_campaign=entreprendre&mtm_kwd=F36227-fiche-contenu"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Service Public Conseillers entreprises"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": ". Il permet d'être rappelé directement par les conseillers en mesure de vous aider, près de chez vous (CCI, CMA, Maison des professions libérales)."
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
                   "name": "Lien",
                   "children": [
                     {

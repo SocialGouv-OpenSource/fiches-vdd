@@ -10,7 +10,7 @@
         "ID": "F1604",
         "type": "Fiche d'information conditionnée",
         "xsi:noNamespaceSchemaLocation": "../Schemas/3.4/Publication.xsd",
-        "dateDerniereModificationImportante": "2025-11-26T00:00:00",
+        "dateDerniereModificationImportante": "2026-12-10T00:00:00",
         "spUrl": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1604"
       },
       "children": [
@@ -80,7 +80,7 @@
           "children": [
             {
               "type": "text",
-              "text": "modified 2026-02-02"
+              "text": "modified 2026-12-10"
             }
           ]
         },
@@ -120,7 +120,7 @@
           "children": [
             {
               "type": "text",
-              "text": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006070239/LEGISCTA000006164059/, https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006070239/LEGISCTA000006164083/#LEGIARTI000042012956, https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052533291, https://www.legifrance.gouv.fr/circulaire/id/45648, https://www.legifrance.gouv.fr/loda/id/JORFTEXT000044614224/"
+              "text": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006070239/LEGISCTA000006164059/, https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006070239/LEGISCTA000006164083/#LEGIARTI000042012956, https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052533291, https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222133, https://www.legifrance.gouv.fr/circulaire/id/45648, https://www.legifrance.gouv.fr/loda/id/JORFTEXT000044614224/"
             }
           ]
         },
@@ -724,7 +724,7 @@
                     },
                     {
                       "type": "text",
-                      "text": " de vote. Faire cette démarche "
+                      "text": " de vote "
                     },
                     {
                       "type": "element",
@@ -732,13 +732,43 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "au plus tôt"
+                          "text": "au plus tard le vendredi précédant"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "MiseEnEvidence",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "chaque"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "MiseEnEvidence",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "tour de"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "MiseEnEvidence",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "scrutin à minuit"
                         }
                       ]
                     },
                     {
                       "type": "text",
-                      "text": " vous assure de pouvoir voter par procuration le jour du vote. La situation varie selon que vous faites la démarche "
+                      "text": ". La démarche varie selon que vous faites la demande "
                     },
                     {
                       "type": "element",
@@ -6175,23 +6205,9 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "le plus tôt possible"
+                                  "text": "au plus tard le vendredi précédant chaque tour de scrutin à minuit."
                                 }
                               ]
-                            },
-                            {
-                              "type": "text",
-                              "text": ", à cause des délais d'acheminement et de traitement de la procuration."
-                            }
-                          ]
-                        },
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "En effet, vous risquez de ne pas pouvoir voter si la mairie ne reçoit pas votre procuration à temps ou si elle n'a pas le temps nécessaire pour la prendre en compte."
                             }
                           ]
                         }
@@ -11181,23 +11197,9 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "le plus tôt possible"
+                                  "text": "au plus tard le vendredi précédant chaque tour de scrutin à minuit."
                                 }
                               ]
-                            },
-                            {
-                              "type": "text",
-                              "text": ", à cause des délais d'acheminement et de traitement de la procuration."
-                            }
-                          ]
-                        },
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "En effet, vous risquez de ne pas pouvoir voter si le consulat (ou l'ambassade) ne reçoit pas votre procuration à temps, ou s'il n'a pas de le temps suffisant pour la prendre en compte."
                             }
                           ]
                         }
@@ -12996,6 +12998,27 @@
                 {
                   "type": "text",
                   "text": "Décret n° 2025-1059 du 3 novembre 2025 relatif à la dématérialisation complète de l'établissement et de la résiliation d'une procuration et portant diverses modifications du code électoral"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Reference",
+          "attributes": {
+            "type": "Texte de référence",
+            "URL": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222133",
+            "ID": "R80038"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Décret n° 2026-1137 du 9 décembre 2026 relatif à l'élection du Président de la République et au vote par procuration"
                 }
               ]
             }

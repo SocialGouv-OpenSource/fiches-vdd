@@ -1,5 +1,5 @@
 {
-  "id": "R32840",
+  "id": "R80002",
   "children": [
     {
       "type": "element",
@@ -7,10 +7,11 @@
       "attributes": {
         "xmlns:dc": "http://purl.org/dc/elements/1.1/",
         "xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
-        "ID": "R32840",
-        "type": "Outil de recherche",
+        "ID": "R80002",
+        "type": "Simulateur",
         "xsi:noNamespaceSchemaLocation": "../Schemas/3.4/ServiceComplementaire.xsd",
-        "spUrl": "https://www.service-public.gouv.fr/particuliers/vosdroits/R32840"
+        "spUrl": "https://entreprendre.service-public.gouv.fr/vosdroits/R80002",
+        "profilsPro": "tout"
       },
       "children": [
         {
@@ -19,7 +20,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Rechercher un emploi en Europe"
+              "text": "Tester si le régime du micro-entrepreneur est adapté"
             }
           ]
         },
@@ -39,7 +40,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Étranger - Europe"
+              "text": "Étapes de vie"
             }
           ]
         },
@@ -49,7 +50,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Permet de rechercher un emploi via le réseau Eures qui réunit les offres d'emploi des agences pour l'emploi des pays européens pouvant intéresser des demandeurs d'emploi d'autres pays."
+              "text": "Ce simulateur permet au porteur de projet de vérifier que le régime micro-entrepreneur est adapté à sa situation."
             }
           ]
         },
@@ -69,7 +70,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Service Public / Direction de l'information légale et administrative (Premier ministre)"
+              "text": "Entreprendre Service Public / Direction de l'information légale et administrative (Premier ministre)"
             }
           ]
         },
@@ -79,7 +80,7 @@
           "children": [
             {
               "type": "text",
-              "text": "modified 2026-04-07"
+              "text": "modified 2026-12-08"
             }
           ]
         },
@@ -89,7 +90,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Outil de recherche"
+              "text": "Simulateur"
             }
           ]
         },
@@ -109,7 +110,7 @@
           "children": [
             {
               "type": "text",
-              "text": "R32840"
+              "text": "R80002"
             }
           ]
         },
@@ -149,7 +150,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Outil de recherche"
+              "text": "Simulateur"
             }
           ]
         },
@@ -159,7 +160,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Particuliers"
+              "text": "Professionnels"
             }
           ]
         },
@@ -181,12 +182,12 @@
               "type": "element",
               "name": "Niveau",
               "attributes": {
-                "ID": "Particuliers"
+                "ID": "Professionnels"
               },
               "children": [
                 {
                   "type": "text",
-                  "text": "Accueil particuliers"
+                  "text": "Accueil professionnels"
                 }
               ]
             },
@@ -208,13 +209,13 @@
               "type": "element",
               "name": "Niveau",
               "attributes": {
-                "ID": "R32840",
-                "type": "Outil de recherche"
+                "ID": "R80002",
+                "type": "Simulateur"
               },
               "children": [
                 {
                   "type": "text",
-                  "text": "Rechercher un emploi en Europe"
+                  "text": "Tester si le régime du micro-entrepreneur est adapté"
                 }
               ]
             }
@@ -224,7 +225,7 @@
           "type": "element",
           "name": "Theme",
           "attributes": {
-            "ID": "N19804"
+            "ID": "N31900"
           },
           "children": [
             {
@@ -233,7 +234,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Étranger - Europe"
+                  "text": "Étapes de vie"
                 }
               ]
             },
@@ -243,7 +244,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Particuliers"
+                  "text": "Professionnels"
                 }
               ]
             }
@@ -251,15 +252,21 @@
         },
         {
           "type": "element",
-          "name": "Texte",
+          "name": "Introduction",
           "children": [
             {
               "type": "element",
-              "name": "Paragraphe",
+              "name": "Texte",
               "children": [
                 {
-                  "type": "text",
-                  "text": "Permet de rechercher un emploi via le réseau Eures qui réunit les offres d'emploi des agences pour l'emploi des pays européens pouvant intéresser des demandeurs d'emploi d'autres pays."
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Ce simulateur permet au porteur de projet de vérifier que le régime micro-entrepreneur est adapté à sa situation."
+                    }
+                  ]
                 }
               ]
             }
@@ -269,7 +276,7 @@
           "type": "element",
           "name": "LienWeb",
           "attributes": {
-            "URL": "https://europa.eu/eures/portal/jv-se/home?lang=fr"
+            "URL": "https://bpifrance-creation.fr/boiteaoutils/test-regime-micro-entrepreneur-est-il-fait-vous"
           },
           "children": [
             {
@@ -278,7 +285,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Commission européenne"
+                  "text": "Bpifrance Création"
                 }
               ]
             }
@@ -288,9 +295,9 @@
           "type": "element",
           "name": "FicheLiee",
           "attributes": {
-            "ID": "F12136",
-            "audience": "Particuliers",
-            "type": "Fiche Question-réponse conditionnée"
+            "ID": "F23844",
+            "audience": "Professionnels",
+            "type": "Fiche d'information conditionnée"
           },
           "children": [
             {
@@ -299,7 +306,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Résident européen : comment chercher du travail en France ?"
+                  "text": "Création d'entreprise : choisir la forme juridique de votre entreprise"
                 }
               ]
             },
@@ -307,12 +314,12 @@
               "type": "element",
               "name": "Dossier",
               "attributes": {
-                "ID": "N105"
+                "ID": "N31901"
               },
               "children": [
                 {
                   "type": "text",
-                  "text": "Entrée d'un étranger en France"
+                  "text": "Je crée"
                 }
               ]
             }

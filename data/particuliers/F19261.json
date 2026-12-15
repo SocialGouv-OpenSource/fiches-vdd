@@ -20,7 +20,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Durée du travail du salarié : convention de forfait en heures ou en jours"
+              "text": "Durée du travail du salarié : convention de forfait en jours ou en heures"
             }
           ]
         },
@@ -80,7 +80,7 @@
           "children": [
             {
               "type": "text",
-              "text": "modified 2026-01-01"
+              "text": "modified 2026-12-11"
             }
           ]
         },
@@ -247,7 +247,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Durée du travail du salarié : convention de forfait en heures ou en jours"
+                  "text": "Durée du travail du salarié : convention de forfait en jours ou en heures"
                 }
               ]
             }
@@ -578,6 +578,38 @@
                   ]
                 }
               ]
+            },
+            {
+              "type": "element",
+              "name": "SousDossier",
+              "attributes": {
+                "ID": "N458-6"
+              },
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Titre",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Autre"
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Fiche",
+                  "attributes": {
+                    "ID": "F39809"
+                  },
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Journée de solidarité"
+                    }
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -605,7 +637,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "La convention de forfait est un document qui prévoit pour le salarié une durée du travail différente de la durée légale ou conventionnelle, sur la base d'un forfait établi "
+                      "text": "La durée du travail peut être forfaitisée, ce qui permet à l'employeur et au salarié de convenir d'une durée de travail forfaitaire en "
                     },
                     {
                       "type": "element",
@@ -613,13 +645,13 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "en heures"
+                          "text": "heures"
                         }
                       ]
                     },
                     {
                       "type": "text",
-                      "text": " (sur la semaine, le mois ou l'année) ou "
+                      "text": " ou en "
                     },
                     {
                       "type": "element",
@@ -627,13 +659,268 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "en jours"
+                          "text": "jours"
                         }
                       ]
                     },
                     {
                       "type": "text",
-                      "text": " (sur l'année). Nous vous présentons les 2 situations."
+                      "text": " par écrit dans un document appelé \""
+                    },
+                    {
+                      "type": "element",
+                      "name": "Expression",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "convention de forfait"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": "\". Le forfait peut être en jours sur l'année ou en heures sur la semaine, le mois ou l'année. La durée du travail est décomptée sur la période déterminée par le forfait et non en heures sur la "
+                    },
+                    {
+                      "type": "element",
+                      "name": "LienIntra",
+                      "attributes": {
+                        "LienID": "R55489",
+                        "type": "Définition de glossaire"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "semaine civile"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": ". Nous faisons un point sur la réglementation qui varie selon le type de forfait."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Questionnaire",
+          "children": [
+            {
+              "type": "element",
+              "name": "Question",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Titre",
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Quel type de convention de forfait avez-vous ?"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Choix",
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "Titre",
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Forfait annuel en jours"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "IntituleSiSelectionne",
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Vous avez une convention de forfait annuel en jours"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "SiSelectionne",
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "affecteVrai",
+                          "attributes": {
+                            "var": "T20880"
+                          }
+                        },
+                        {
+                          "type": "element",
+                          "name": "affecteFaux",
+                          "attributes": {
+                            "var": "T20881"
+                          }
+                        },
+                        {
+                          "type": "element",
+                          "name": "affecteFaux",
+                          "attributes": {
+                            "var": "T20882"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Choix",
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "Titre",
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Forfait annuel en heures"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "IntituleSiSelectionne",
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Vous avez une convention de forfait annuel en heures"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "SiSelectionne",
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "affecteVrai",
+                          "attributes": {
+                            "var": "T20881"
+                          }
+                        },
+                        {
+                          "type": "element",
+                          "name": "affecteFaux",
+                          "attributes": {
+                            "var": "T20880"
+                          }
+                        },
+                        {
+                          "type": "element",
+                          "name": "affecteFaux",
+                          "attributes": {
+                            "var": "T20882"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Choix",
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "Titre",
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Forfait en heures à la semaine ou au mois"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "IntituleSiSelectionne",
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Vous avez une convention de forfait en heures sur la semaine ou le mois"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "SiSelectionne",
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "affecteVrai",
+                          "attributes": {
+                            "var": "T20882"
+                          }
+                        },
+                        {
+                          "type": "element",
+                          "name": "affecteFaux",
+                          "attributes": {
+                            "var": "T20880"
+                          }
+                        },
+                        {
+                          "type": "element",
+                          "name": "affecteFaux",
+                          "attributes": {
+                            "var": "T20881"
+                          }
+                        }
+                      ]
                     }
                   ]
                 }
@@ -658,7 +945,74 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "\nEn jours"
+                      "text": "\nForfait annuel en jours"
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Condition",
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "estVrai",
+                      "attributes": {
+                        "var": "T20880"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Introduction",
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "Texte",
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Le forfait annuel en jours permet de décompter la durée du travail en "
+                            },
+                            {
+                              "type": "element",
+                              "name": "MiseEnEvidence",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "jours sur l'année"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " et non en heures sur la "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienIntra",
+                              "attributes": {
+                                "LienID": "R55489",
+                                "type": "Définition de glossaire"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "semaine civile"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": ". La durée légale du travail (35 heures), les heures supplémentaires et les durées maximales quotidiennes et hebdomadaires ne sont pas applicables aux salariés ayant conclu une convention de forfait en jours sur l'année."
+                            }
+                          ]
+                        }
+                      ]
                     }
                   ]
                 },
@@ -680,7 +1034,7 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Qu'est-ce qu'une convention individuelle de forfait en jours ?"
+                                  "text": "Quels salariés peuvent conclure une convention annuelle de forfait en jours ?"
                                 }
                               ]
                             }
@@ -692,17 +1046,25 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "La convention individuelle de forfait en jours est un document établi par écrit, qui formalise les conditions permettant au salarié de travailler dans le cadre d'un forfait en jours."
-                            }
-                          ]
-                        },
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
+                              "text": "Seuls les salariés suivants peuvent conclure une convention individuelle de forfait en jours sur l'année, dans la limite du nombre de jours fixé par "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienIntra",
+                              "attributes": {
+                                "LienID": "R57077",
+                                "type": "Définition de glossaire"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "accord collectif"
+                                }
+                              ]
+                            },
                             {
                               "type": "text",
-                              "text": "Les conditions applicables au salarié sont fixées :"
+                              "text": " :"
                             }
                           ]
                         },
@@ -723,25 +1085,7 @@
                                   "children": [
                                     {
                                       "type": "text",
-                                      "text": "Soit par un "
-                                    },
-                                    {
-                                      "type": "element",
-                                      "name": "LienIntra",
-                                      "attributes": {
-                                        "LienID": "R57077",
-                                        "type": "Définition de glossaire"
-                                      },
-                                      "children": [
-                                        {
-                                          "type": "text",
-                                          "text": "accord collectif d'entreprise"
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "type": "text",
-                                      "text": " ou d'établissement"
+                                      "text": "Cadres possédant une autonomie dans l'organisation de leur emploi du temps et non soumis à un système de pointage (manuel, automatique ou informatique)"
                                     }
                                   ]
                                 }
@@ -757,43 +1101,7 @@
                                   "children": [
                                     {
                                       "type": "text",
-                                      "text": "Soit par une "
-                                    },
-                                    {
-                                      "type": "element",
-                                      "name": "LienIntra",
-                                      "attributes": {
-                                        "LienID": "R59273",
-                                        "type": "Définition de glossaire"
-                                      },
-                                      "children": [
-                                        {
-                                          "type": "text",
-                                          "text": "convention"
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "type": "text",
-                                      "text": " ou un "
-                                    },
-                                    {
-                                      "type": "element",
-                                      "name": "LienIntra",
-                                      "attributes": {
-                                        "LienID": "R59802",
-                                        "type": "Définition de glossaire"
-                                      },
-                                      "children": [
-                                        {
-                                          "type": "text",
-                                          "text": "accord de branche"
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "type": "text",
-                                      "text": "."
+                                      "text": "Salariés dont la durée du temps de travail ne peut être prédéterminée et qui ont une autonomie dans l'organisation de leur emploi du temps."
                                     }
                                   ]
                                 }
@@ -803,41 +1111,39 @@
                         },
                         {
                           "type": "element",
-                          "name": "Paragraphe",
+                          "name": "Attention",
                           "children": [
                             {
-                              "type": "text",
-                              "text": "L'accord du salarié est obligatoire."
-                            }
-                          ]
-                        },
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "Le salarié doit signer la convention individuelle de forfait."
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "Chapitre",
-                      "children": [
-                        {
-                          "type": "element",
-                          "name": "Titre",
-                          "children": [
+                              "type": "element",
+                              "name": "Titre",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Attention"
+                                }
+                              ]
+                            },
                             {
                               "type": "element",
                               "name": "Paragraphe",
                               "children": [
                                 {
+                                  "type": "element",
+                                  "name": "LienIntra",
+                                  "attributes": {
+                                    "LienID": "R80022",
+                                    "type": "Définition de glossaire"
+                                  },
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Un cadre dirigeant"
+                                    }
+                                  ]
+                                },
+                                {
                                   "type": "text",
-                                  "text": "Quels salariés sont concernés par la convention individuelle de forfait en jours ?"
+                                  "text": " est exclu de la convention individuelle de forfait en jours."
                                 }
                               ]
                             }
@@ -849,46 +1155,40 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Seuls les salariés suivants peuvent conclure une convention individuelle de forfait en jours sur l'année, dans la limite du nombre de jours fixé par l'accord collectif :"
+                              "text": "Pour trouver sa convention collective et son accord d'entreprise, s'il existe, un simulateur est disponible :"
                             }
                           ]
                         },
                         {
                           "type": "element",
-                          "name": "Liste",
+                          "name": "ServiceEnLigne",
                           "attributes": {
-                            "type": "puce"
+                            "ID": "R60805",
+                            "URL": "https://code.travail.gouv.fr/outils/convention-collective?src_url=https://service-public.gouv.fr/particuliers/vosdroits/F78",
+                            "audience": "Particuliers",
+                            "type": "Outil de recherche"
                           },
                           "children": [
                             {
                               "type": "element",
-                              "name": "Item",
+                              "name": "Titre",
                               "children": [
                                 {
-                                  "type": "element",
-                                  "name": "Paragraphe",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "Cadres disposant d'une autonomie dans l'organisation de leur emploi du temps et non soumis à un système de pointage (manuel, automatique ou informatique)"
-                                    }
-                                  ]
+                                  "type": "text",
+                                  "text": "Trouver sa convention collective et son accord d'entreprise s'il existe"
                                 }
                               ]
                             },
                             {
                               "type": "element",
-                              "name": "Item",
+                              "name": "Source",
+                              "attributes": {
+                                "ID": "R30661"
+                              },
                               "children": [
                                 {
-                                  "type": "element",
-                                  "name": "Paragraphe",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "Salariés dont la durée du temps de travail ne peut être prédéterminée et qui disposent d'une autonomie dans l'organisation de leur emploi du temps."
-                                    }
-                                  ]
+                                  "type": "text",
+                                  "text": "Ministère chargé du travail"
                                 }
                               ]
                             }
@@ -910,7 +1210,7 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Quelle est la durée du travail du salarié dans le cas d'une convention individuelle de forfait en jours ?"
+                                  "text": "Comment les entreprises peuvent-elles mettre en place une convention annuelle de forfait en jours ?"
                                 }
                               ]
                             }
@@ -922,7 +1222,294 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "La durée de travail du salarié n'est pas comptabilisée en heures. Le salarié en forfait jours est tenu de travailler un certain nombre de jours dans l'année."
+                              "text": "Les entreprises ayant conclu un "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienIntra",
+                              "attributes": {
+                                "LienID": "R57077",
+                                "type": "Définition de glossaire"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "accord collectif d'entreprise"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " ou d'"
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienIntra",
+                              "attributes": {
+                                "LienID": "R64160",
+                                "type": "Définition de glossaire"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "établissement"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " ou les entreprises soumises à "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienIntra",
+                              "attributes": {
+                                "LienID": "R59273",
+                                "type": "Définition de glossaire"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "convention"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " ou un "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienIntra",
+                              "attributes": {
+                                "LienID": "R59802",
+                                "type": "Définition de glossaire"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "accord de branche"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " le permettant peuvent conclure une convention annuelle de forfait en jours sur l’année."
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "La "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienIntra",
+                              "attributes": {
+                                "LienID": "R62628",
+                                "type": "Définition de glossaire"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "convention"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " de forfait peut être insérée comme clause du contrat de travail ou bien faire l’objet d’un "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienIntra",
+                              "attributes": {
+                                "LienID": "R10829",
+                                "type": "Définition de glossaire"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "avenant"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " au contrat de travail."
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "L'accord écrit du salarié est obligatoire."
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "L'accord collectif doit mentionner les informations suivantes :"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Liste",
+                          "attributes": {
+                            "type": "puce"
+                          },
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Catégories de salariés pouvant conclure une convention individuelle de forfait"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Période de référence du forfait, qui peut être l'"
+                                    },
+                                    {
+                                      "type": "element",
+                                      "name": "LienIntra",
+                                      "attributes": {
+                                        "LienID": "R52114",
+                                        "type": "Définition de glossaire"
+                                      },
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "text": "année civile"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "text": " ou toute autre période de 12 mois consécutifs"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Nombre de jours compris dans le forfait, dans la limite de "
+                                    },
+                                    {
+                                      "type": "element",
+                                      "name": "MiseEnEvidence",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "text": "218 jours"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Caractéristiques principales des conventions individuelles de forfait qui doivent notamment fixer le nombre de jours compris dans le forfait"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Conditions de prise en compte, pour la rémunération des salariés, des absences ainsi que des arrivées et départs en cours de période."
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Chapitre",
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "Titre",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Combien de jours un salarié en convention annuelle de forfait en jours doit-il travailler ?"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Le salarié en forfait jours doit travailler un certain nombre de jours dans l'année. La durée de travail du salarié n'est pas comptabilisée en heures."
                             }
                           ]
                         },
@@ -956,7 +1543,79 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Toutefois, un accord collectif d'entreprise ou d'établissement (ou, sinon, une convention ou un accord de branche) peut fixer un nombre de jours de travail inférieur à 218."
+                              "text": "Toutefois, un "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienIntra",
+                              "attributes": {
+                                "LienID": "R57077",
+                                "type": "Définition de glossaire"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "accord collectif d'entreprise"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " ou d'"
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienIntra",
+                              "attributes": {
+                                "LienID": "R64160",
+                                "type": "Définition de glossaire"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "établissement"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " ou une "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienIntra",
+                              "attributes": {
+                                "LienID": "R59273",
+                                "type": "Définition de glossaire"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "convention"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " ou un "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienIntra",
+                              "attributes": {
+                                "LienID": "R59802",
+                                "type": "Définition de glossaire"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "accord de branche"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " peut fixer un nombre de jours de travail inférieur à 218."
                             }
                           ]
                         },
@@ -966,7 +1625,74 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Le salarié n'est donc pas soumis au respect des durées maximales quotidienne et hebdomadaire de travail."
+                              "text": "L'accord collectif prévoyant la mise en place des conventions de forfait en jours doit prévoir les conditions de prise en compte des absences ainsi que des arrivées et départs en cours de période."
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "ASavoir",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Titre",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "À savoir"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Le "
+                                },
+                                {
+                                  "type": "element",
+                                  "name": "LienInterne",
+                                  "attributes": {
+                                    "LienPublication": "F32428",
+                                    "type": "Fiche d'information conditionnée",
+                                    "audience": "Particuliers"
+                                  },
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "travail à temps partiel"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "text": " ne s’applique pas au salarié en forfait en jours."
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Chapitre",
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "Titre",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Un salarié en convention annuelle de forfait en jours a-t-il droit à des jours de repos supplémentaires ?"
+                                }
+                              ]
                             }
                           ]
                         },
@@ -976,7 +1702,392 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "À l'inverse, il continue de bénéficier des garanties légales prévues en matière de repos "
+                              "text": "Le salarié en forfait jours"
+                            },
+                            {
+                              "type": "element",
+                              "name": "MiseEnEvidence",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": " ne bénéficie pas"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " de jour de réduction du temps de travail (JRTT)."
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Toutefois, dans le cadre de la convention individuelle de forfait, le salarié bénéficie de"
+                            },
+                            {
+                              "type": "element",
+                              "name": "MiseEnEvidence",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": " jours de repos supplémentaires."
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Le calcul du nombre de jours est réalisé dans les conditions suivantes :"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Liste",
+                          "attributes": {
+                            "type": "puce"
+                          },
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Détermination du nombre de jours dans l'année (365 jours)"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Déduction du nombre de jours maximum de travail dans l'année (218 jours)"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Déduction des jours de repos hebdomadaires (nombre de samedi et dimanche) (104 jours)"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Déduction des "
+                                    },
+                                    {
+                                      "type": "element",
+                                      "name": "LienIntra",
+                                      "attributes": {
+                                        "LienID": "R17509",
+                                        "type": "Définition de glossaire"
+                                      },
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "text": "jours ouvrés"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "text": " de congés payés (25 jours)"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Déduction des jours fériés tombant entre le lundi et le vendredi (7 jours)."
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Soit pour l'année 2027 : 365 - 218 - 104 - 25 - 7 = 11."
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Ainsi, pour "
+                            },
+                            {
+                              "type": "element",
+                              "name": "MiseEnEvidence",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "2027"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": ", le nombre de jours de repos supplémentaires pour un salarié ayant une convention de forfait annuel en jours qui prévoit 218 jours de travail est de "
+                            },
+                            {
+                              "type": "element",
+                              "name": "MiseEnEvidence",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "11"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": "."
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "ANoter",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Titre",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "À noter"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Si une catégorie de travailleurs bénéficie de jours fériés supplémentaires compte tenu de leur lieu de travail (par exemple en Haut-Rhin, Bas-Rhin et Moselle), ils doivent être pris en compte pour déterminer le nombre de jours de repos."
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Chapitre",
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "Titre",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Le salarié en convention annuelle de forfait en jours peut-il travailler plus que le nombre de jours fixés dans sa convention ?"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Le salarié bénéficie d'un certain de nombre de jours de repos, prévus à l'avance."
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Toutefois, le salarié peut renoncer à une partie de ses jours de repos. En contrepartie, il bénéficie d'une majoration de son salaire pour les jours de travail supplémentaires."
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Un accord doit alors être établi par écrit entre le salarié et l'employeur. La majoration de salaire est précisée par "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienIntra",
+                              "attributes": {
+                                "LienID": "R10829",
+                                "type": "Définition de glossaire"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "un avenant"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " pour l’année en cours à la convention individuelle de forfait. Son taux est au minimum fixé à "
+                            },
+                            {
+                              "type": "element",
+                              "name": "Valeur",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "10 %"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " de la rémunération horaire brute."
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Si le salarié renonce à une partie des jours de repos, il ne peut pas travailler plus de "
+                            },
+                            {
+                              "type": "element",
+                              "name": "MiseEnEvidence",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "235 jours"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " dans l'année."
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Chapitre",
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "Titre",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Comment est décomptée la durée du travail du salarié en convention annuelle de forfait en jours ?"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "La durée du travail doit être décomptée chaque année par récapitulation du nombre de journées ou demi-journées travaillées par chaque salarié concerné."
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Ce document peut être réalisé sur tous supports et être renseigné par le salarié sous la responsabilité de l'employeur. Ce dernier a l'obligation de le tenir à disposition de l'inspecteur du travail pendant une durée de 3 ans."
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Le salarié bénéficie des garanties légales prévues en matière de repos "
                             },
                             {
                               "type": "element",
@@ -1051,8 +2162,22 @@
                               ]
                             },
                             {
+                              "type": "element",
+                              "name": "LienIntra",
+                              "attributes": {
+                                "LienID": "R33413",
+                                "type": "Définition de glossaire"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "chômés"
+                                }
+                              ]
+                            },
+                            {
                               "type": "text",
-                              "text": " chômés dans l'entreprise. Pour s'assurer du respect de ces garanties, l'employeur doit s'assurer régulièrement :"
+                              "text": " dans l'entreprise. Pour veiller au respect de ces garanties, l'employeur doit s'assurer régulièrement que les conditions suivantes soient réunies :"
                             }
                           ]
                         },
@@ -1073,7 +2198,7 @@
                                   "children": [
                                     {
                                       "type": "text",
-                                      "text": "que la charge de travail du salarié est raisonnable et permet une bonne répartition dans le temps de son travail"
+                                      "text": "Charge de travail du salarié raisonnable qui permet une bonne répartition dans le temps de son travail"
                                     }
                                   ]
                                 }
@@ -1089,7 +2214,7 @@
                                   "children": [
                                     {
                                       "type": "text",
-                                      "text": "et de la bonne articulation entre l'activité professionnelle du salarié et sa vie personnelle."
+                                      "text": "Bonne articulation entre l'activité professionnelle du salarié et sa vie personnelle."
                                     }
                                   ]
                                 }
@@ -1113,7 +2238,7 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Quelles sont les contreparties pour le salarié en convention individuelle de forfait en jours ?"
+                                  "text": "Quelle est la rémunération du salarié en convention annuelle de forfait en jours ?"
                                 }
                               ]
                             }
@@ -1121,467 +2246,203 @@
                         },
                         {
                           "type": "element",
-                          "name": "SousChapitre",
+                          "name": "Paragraphe",
                           "children": [
                             {
-                              "type": "element",
-                              "name": "Titre",
-                              "children": [
-                                {
-                                  "type": "element",
-                                  "name": "Paragraphe",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "Repos du salarié en forfait jours"
-                                    }
-                                  ]
-                                }
-                              ]
+                              "type": "text",
+                              "text": "Un "
                             },
                             {
                               "type": "element",
-                              "name": "Paragraphe",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "Le salarié bénéficie d'un certain de nombre de jours de repos, prévus à l'avance."
-                                }
-                              ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "Paragraphe",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "Toutefois, le salarié peut renoncer à une partie de ses jours de repos."
-                                }
-                              ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "Paragraphe",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "En contrepartie, il bénéficie d'une majoration de son salaire pour les jours de travail supplémentaires. Un accord doit alors être établi par écrit entre le salarié et l'employeur."
-                                }
-                              ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "Paragraphe",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "La majoration de salaire est précisée par un avenant à la convention individuelle de forfait. Son taux est au minimum fixé à 10%."
-                                }
-                              ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "Paragraphe",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "Si le salarié renonce à une partie des jours de repos, il ne peut pas travailler plus de "
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "MiseEnEvidence",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "235 jours"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "text": " dans l'année. Toutefois, l'accord ou la convention applicable dans l'entreprise prévoit une durée différente (supérieure ou inférieure)."
-                                }
-                              ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "Paragraphe",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "Dans tous les cas, le nombre de jours travaillés ne doit pas remettre en cause les garanties du salarié en matière de repos "
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "LienInterne",
-                                  "attributes": {
-                                    "LienPublication": "F990",
-                                    "type": "Fiche d'information conditionnée",
-                                    "audience": "Particuliers"
-                                  },
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "quotidien"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "text": " et "
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "LienInterne",
-                                  "attributes": {
-                                    "LienPublication": "F2327",
-                                    "type": "Fiche d'information conditionnée",
-                                    "audience": "Particuliers"
-                                  },
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "hebdomadaire"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "text": ", de "
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "LienInterne",
-                                  "attributes": {
-                                    "LienPublication": "F2258",
-                                    "type": "Fiche d'information conditionnée",
-                                    "audience": "Particuliers"
-                                  },
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "congés payés"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "text": " et de "
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "LienInterne",
-                                  "attributes": {
-                                    "LienPublication": "F2405",
-                                    "type": "Fiche d'information conditionnée",
-                                    "audience": "Particuliers"
-                                  },
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "jours fériés"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "text": " chômés dans l'entreprise."
-                                }
-                              ]
-                            }
-                          ]
-                        },
-                        {
-                          "type": "element",
-                          "name": "SousChapitre",
-                          "children": [
-                            {
-                              "type": "element",
-                              "name": "Titre",
-                              "children": [
-                                {
-                                  "type": "element",
-                                  "name": "Paragraphe",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "Rémunération du salarié en forfait jours"
-                                    }
-                                  ]
-                                }
-                              ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "Paragraphe",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "La rémunération du salarié doit tenir compte de la charge de travail imposée au salarié en forfait jours."
-                                }
-                              ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "Paragraphe",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "La rémunération du salarié fait l'objet d'un entretien annuel avec l'employeur (sauf conditions différentes prévues par accord ou convention applicable dans l'entreprise)."
-                                }
-                              ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "Paragraphe",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "Si la rémunération est manifestement sans rapport avec les contraintes imposées au salarié, celui-ci peut "
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "LienInterne",
-                                  "attributes": {
-                                    "LienPublication": "F2360",
-                                    "type": "Fiche d'information conditionnée",
-                                    "audience": "Particuliers"
-                                  },
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "saisir le conseil des prud'hommes"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "text": " pour demander une indemnité."
-                                }
-                              ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "Paragraphe",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "Cette indemnité est calculée en fonction du préjudice subi."
-                                }
-                              ]
-                            }
-                          ]
-                        },
-                        {
-                          "type": "element",
-                          "name": "SousChapitre",
-                          "children": [
-                            {
-                              "type": "element",
-                              "name": "Titre",
-                              "children": [
-                                {
-                                  "type": "element",
-                                  "name": "Paragraphe",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "Droits du salarié en forfait jours à des jours de repos supplémentaires"
-                                    }
-                                  ]
-                                }
-                              ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "Paragraphe",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "Le salarié en forfait jours ne bénéficie pas de réduction du temps de travail (RTT)."
-                                }
-                              ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "Paragraphe",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "Toutefois, dans le cadre de la convention individuelle de forfait, le salarié bénéficie de jours de repos supplémentaires."
-                                }
-                              ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "Paragraphe",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "Le calcul du nombre de jours est réalisé dans les conditions suivantes :"
-                                }
-                              ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "Liste",
+                              "name": "LienIntra",
                               "attributes": {
-                                "type": "puce"
+                                "LienID": "R57077",
+                                "type": "Définition de glossaire"
                               },
                               "children": [
                                 {
-                                  "type": "element",
-                                  "name": "Item",
-                                  "children": [
-                                    {
-                                      "type": "element",
-                                      "name": "Paragraphe",
-                                      "children": [
-                                        {
-                                          "type": "text",
-                                          "text": "Détermination du nombre de jours dans l'année"
-                                        }
-                                      ]
-                                    }
-                                  ]
-                                },
+                                  "type": "text",
+                                  "text": "accord collectif d'entreprise"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " ou d'"
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienIntra",
+                              "attributes": {
+                                "LienID": "R64160",
+                                "type": "Définition de glossaire"
+                              },
+                              "children": [
                                 {
-                                  "type": "element",
-                                  "name": "Item",
-                                  "children": [
-                                    {
-                                      "type": "element",
-                                      "name": "Paragraphe",
-                                      "children": [
-                                        {
-                                          "type": "text",
-                                          "text": "Déduction du nombre de jours maximum de travail dans l'année"
-                                        }
-                                      ]
-                                    }
-                                  ]
-                                },
+                                  "type": "text",
+                                  "text": "établissement"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " ou une "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienIntra",
+                              "attributes": {
+                                "LienID": "R59273",
+                                "type": "Définition de glossaire"
+                              },
+                              "children": [
                                 {
-                                  "type": "element",
-                                  "name": "Item",
-                                  "children": [
-                                    {
-                                      "type": "element",
-                                      "name": "Paragraphe",
-                                      "children": [
-                                        {
-                                          "type": "text",
-                                          "text": "Déduction des jours de repos hebdomadaires (nombre de samedi et dimanche)"
-                                        }
-                                      ]
-                                    }
-                                  ]
-                                },
+                                  "type": "text",
+                                  "text": "convention"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " ou un "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienIntra",
+                              "attributes": {
+                                "LienID": "R59802",
+                                "type": "Définition de glossaire"
+                              },
+                              "children": [
                                 {
-                                  "type": "element",
-                                  "name": "Item",
-                                  "children": [
-                                    {
-                                      "type": "element",
-                                      "name": "Paragraphe",
-                                      "children": [
-                                        {
-                                          "type": "text",
-                                          "text": "Déduction des jours ouvrés de congés payés"
-                                        }
-                                      ]
-                                    }
-                                  ]
-                                },
+                                  "type": "text",
+                                  "text": "accord de branche"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " peut prévoir une rémunération minimale pour les salariés en forfait jours."
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "La rémunération du salarié doit tenir compte de la charge de travail imposé."
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "La rémunération ne peut pas être inférieure au "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienInterne",
+                              "attributes": {
+                                "LienPublication": "R31127",
+                                "type": "Acronyme"
+                              },
+                              "children": [
                                 {
-                                  "type": "element",
-                                  "name": "Item",
-                                  "children": [
-                                    {
-                                      "type": "element",
-                                      "name": "Paragraphe",
-                                      "children": [
-                                        {
-                                          "type": "text",
-                                          "text": "Déduction des jours fériés tombant entre le lundi et le vendredi."
-                                        }
-                                      ]
-                                    }
-                                  ]
+                                  "type": "text",
+                                  "text": "Smic"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": "."
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "La rémunération du salarié fait l'objet d'un entretien annuel avec l'employeur (sauf conditions différentes prévues par accord ou convention applicable dans l'entreprise)."
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Si la rémunération est manifestement sans rapport avec les contraintes imposées au salarié, celui-ci peut "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienInterne",
+                              "attributes": {
+                                "LienPublication": "F2360",
+                                "type": "Fiche d'information conditionnée",
+                                "audience": "Particuliers"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "saisir le conseil des prud'hommes"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " pour demander une indemnité pour le préjudice subi."
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Pour trouver sa convention collective et son accord d'entreprise s'il existe, un simulateur est disponible :"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "ServiceEnLigne",
+                          "attributes": {
+                            "ID": "R60805",
+                            "URL": "https://code.travail.gouv.fr/outils/convention-collective?src_url=https://service-public.gouv.fr/particuliers/vosdroits/F78",
+                            "audience": "Particuliers",
+                            "type": "Outil de recherche"
+                          },
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Titre",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Trouver sa convention collective et son accord d'entreprise s'il existe"
                                 }
                               ]
                             },
                             {
                               "type": "element",
-                              "name": "Paragraphe",
+                              "name": "Source",
+                              "attributes": {
+                                "ID": "R30661"
+                              },
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Soit pour l'année 2026 : 365 - (218 + 104 + 25 + 9) = 9."
-                                }
-                              ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "Paragraphe",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "Ainsi, pour "
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "MiseEnEvidence",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "2026"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "text": ", le nombre de jours de repos supplémentaires pour un salarié au forfait jour est de "
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "MiseEnEvidence",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "9"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "text": "."
-                                }
-                              ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "ANoter",
-                              "children": [
-                                {
-                                  "type": "element",
-                                  "name": "Titre",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "À noter"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "Paragraphe",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "Si une catégorie de travailleurs bénéficie de jours fériés supplémentaires compte tenu de leur lieu de travail (par exemple en Alsace -Moselle), ils doivent être pris en compte pour déterminer le nombre de jours de repos."
-                                    }
-                                  ]
+                                  "text": "Ministère chargé du travail"
                                 }
                               ]
                             }
@@ -1603,7 +2464,42 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "\nEn heures"
+                      "text": "\nForfait annuel en heures"
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Condition",
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "estVrai",
+                      "attributes": {
+                        "var": "T20881"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Introduction",
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "Texte",
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Le forfait annuel en heures permet de décompter la durée du travail en heures sur l’année. Le contingent légal annuel d'heures supplémentaires ne s'applique pas aux salariés soumis à un forfait en heures sur l'année."
+                            }
+                          ]
+                        }
+                      ]
                     }
                   ]
                 },
@@ -1625,7 +2521,7 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Qu'est-ce qu'une convention de forfait en heures ?"
+                                  "text": "Quels salariés peuvent conclure une convention annuelle de forfait en heures ?"
                                 }
                               ]
                             }
@@ -1637,79 +2533,7 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Une convention de forfait en heures permet d'intégrer, dans la durée de travail d'un salarié, et sur une période prédéterminée, un certain nombre d'heures supplémentaires prévisibles."
-                            }
-                          ]
-                        },
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "Si l'entreprise a une forte activité en fin d'année, il est possible, par exemple, de signer une convention prévoyant à l'avance le paiement au salarié de 15 heures supplémentaires sur le mois de décembre."
-                            }
-                          ]
-                        },
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "Le forfait en heures est hebdomadaire, mensuel ou annuel."
-                            }
-                          ]
-                        },
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "L'accord du salarié est obligatoire."
-                            }
-                          ]
-                        },
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "Le salarié doit signer la convention individuelle de forfait."
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "Chapitre",
-                      "children": [
-                        {
-                          "type": "element",
-                          "name": "Titre",
-                          "children": [
-                            {
-                              "type": "element",
-                              "name": "Paragraphe",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "Quels salariés sont concernés par la convention de forfait en heures ?"
-                                }
-                              ]
-                            }
-                          ]
-                        },
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "Seuls les salariés suivants peuvent conclure une convention individuelle de forfait en heures sur l'année, dans la limite du nombre d'heures fixé par l'accord collectif :"
+                              "text": "Seuls les salariés suivants peuvent conclure une convention individuelle de forfait en heures sur l'année, dans la limite du nombre d'heures fixé par l'accord collectif :"
                             }
                           ]
                         },
@@ -1760,7 +2584,42 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Tout salarié peut bénéficier d'une convention individuelle de forfait en heures prévue sur la semaine ou sur le mois."
+                              "text": "Pour trouver sa convention collective et son accord d'entreprise s'il existe, un simulateur est disponible :"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "ServiceEnLigne",
+                          "attributes": {
+                            "ID": "R60805",
+                            "URL": "https://code.travail.gouv.fr/outils/convention-collective?src_url=https://service-public.gouv.fr/particuliers/vosdroits/F78",
+                            "audience": "Particuliers",
+                            "type": "Outil de recherche"
+                          },
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Titre",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Trouver sa convention collective et son accord d'entreprise s'il existe"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Source",
+                              "attributes": {
+                                "ID": "R30661"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Ministère chargé du travail"
+                                }
+                              ]
                             }
                           ]
                         }
@@ -1780,7 +2639,7 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Quelle est la durée de travail du salarié dans le cas d'une convention de forfait en heures ?"
+                                  "text": "Comment les entreprises peuvent-elles mettre en place une convention annuelle de forfait en heures ?"
                                 }
                               ]
                             }
@@ -1792,7 +2651,284 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "La durée de travail est fixée dans la convention individuelle de forfait. Elle prévoit à l'avance un certain nombre d'heures supplémentaires travaillées et rémunérées, sans dépasser la "
+                              "text": "Les entreprises ayant conclu un "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienIntra",
+                              "attributes": {
+                                "LienID": "R57077",
+                                "type": "Définition de glossaire"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "accord collectif d'entreprise"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " ou d'"
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienIntra",
+                              "attributes": {
+                                "LienID": "R64160",
+                                "type": "Définition de glossaire"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "établissement"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " ou les entreprises soumises à "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienIntra",
+                              "attributes": {
+                                "LienID": "R59273",
+                                "type": "Définition de glossaire"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "convention"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " ou un "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienIntra",
+                              "attributes": {
+                                "LienID": "R59802",
+                                "type": "Définition de glossaire"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "accord de branche"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " le permettant peuvent conclure une convention annuelle de forfait en heures."
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "La "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienIntra",
+                              "attributes": {
+                                "LienID": "R62628",
+                                "type": "Définition de glossaire"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "convention"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " de forfait peut être insérée comme clause du contrat de travail ou bien faire l’objet d’un "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienIntra",
+                              "attributes": {
+                                "LienID": "R10829",
+                                "type": "Définition de glossaire"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "avenant"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " au contrat de travail."
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "L'accord écrit du salarié est obligatoire."
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "L'accord collectif doit mentionner les informations suivantes :"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Liste",
+                          "attributes": {
+                            "type": "puce"
+                          },
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Catégories de salariés pouvant conclure une convention individuelle de forfait"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Période de référence du forfait, qui peut être l'"
+                                    },
+                                    {
+                                      "type": "element",
+                                      "name": "LienIntra",
+                                      "attributes": {
+                                        "LienID": "R52114",
+                                        "type": "Définition de glossaire"
+                                      },
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "text": "année civile"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "text",
+                                      "text": " ou toute autre période de 12 mois consécutifs "
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Nombre de jours compris dans le forfait, dans la limite de 218 jours"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Caractéristiques principales des conventions individuelles de forfait qui doivent notamment fixer le nombre de jours compris dans le forfait"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Conditions de prise en compte, pour la rémunération des salariés, des absences ainsi que des arrivées et départs en cours de période."
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Chapitre",
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "Titre",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Quelle est la durée du travail du salarié en convention annuelle de forfait en heures ?"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "La durée de travail est fixée dans la convention individuelle de forfait qui prévoit le nombre d’heures travaillées et rémunérées, sans dépasser la "
                             },
                             {
                               "type": "element",
@@ -1821,22 +2957,25 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Si le salarié effectue des heures supplémentaires au-delà du forfait, celles-ci sont rémunérées dans les "
+                              "text": "Le salarié peut réaliser des heures dépassant le nombre d’heures prévues dans sa convention de forfait, les heures effectuées à la fin de la période de référence au-delà de 1 607 heures sont considérées comme des "
                             },
                             {
                               "type": "element",
-                              "name": "LienInterne",
+                              "name": "LienIntra",
                               "attributes": {
-                                "LienPublication": "F2391",
-                                "type": "Fiche d'information conditionnée",
-                                "audience": "Particuliers"
+                                "LienID": "R79745",
+                                "type": "Définition de glossaire"
                               },
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "conditions habituelles."
+                                  "text": "heures supplémentaires"
                                 }
                               ]
+                            },
+                            {
+                              "type": "text",
+                              "text": "."
                             }
                           ]
                         },
@@ -1846,7 +2985,17 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Le salarié continue de bénéficier des garanties légales prévues en matière de repos "
+                              "text": "Le contingent légal annuel d'heures supplémentaires ne s'applique pas aux salariés soumis à un forfait en heures sur l'année."
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Le salarié continue de bénéficier des garanties légales ou conventionnelles prévues en matière de repos "
                             },
                             {
                               "type": "element",
@@ -1921,8 +3070,22 @@
                               ]
                             },
                             {
+                              "type": "element",
+                              "name": "LienIntra",
+                              "attributes": {
+                                "LienID": "R33413",
+                                "type": "Définition de glossaire"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "chômés"
+                                }
+                              ]
+                            },
+                            {
                               "type": "text",
-                              "text": " chômés dans l'entreprise."
+                              "text": " dans l'entreprise."
                             }
                           ]
                         }
@@ -1942,7 +3105,7 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Quelle est la rémunération du salarié dans le cas d'une convention de forfait en heures ?"
+                                  "text": "Comment est décomptée la durée du travail du salarié en convention annuelle de forfait en heures ?"
                                 }
                               ]
                             }
@@ -1954,7 +3117,70 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "La rémunération du salarié ayant conclu une convention de forfait en heures est au moins égale à la rémunération minimale applicable dans l'entreprise."
+                              "text": "L’employeur doit décompter la durée du travail de ces salariés :"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Liste",
+                          "attributes": {
+                            "type": "puce"
+                          },
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Chaque jour par enregistrement, selon tous moyens, des heures de début et de fin de chaque période de travail ou par le relevé du nombre d'heures de travail accomplies"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Chaque semaine par récapitulation selon tous moyens du nombre d'heures de travail accomplies par chaque salarié."
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Chapitre",
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "Titre",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Quelle est la rémunération du salarié en convention annuelle de forfait en heures ?"
+                                }
+                              ]
                             }
                           ]
                         },
@@ -1964,7 +3190,618 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Si la convention de forfait prévoit des heures supplémentaires, des majorations sont dues."
+                              "text": "La rémunération du salarié ayant conclu une convention annuelle de forfait en heures est au moins égale à la rémunération versée dans le cadre d’une convention de forfait en heures sur une base hebdomadaire. "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienIntra",
+                              "attributes": {
+                                "LienID": "R51533",
+                                "type": "Définition de glossaire"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Des dispositions conventionnelles"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " peuvent prévoir autre chose."
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Si la convention de forfait prévoit des "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienIntra",
+                              "attributes": {
+                                "LienID": "R79745",
+                                "type": "Définition de glossaire"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "heures supplémentaires"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": ", des majorations sont dues."
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Pour trouver sa convention collective et son accord d'entreprise s'il existe, un simulateur est disponible :"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "ServiceEnLigne",
+                          "attributes": {
+                            "ID": "R60805",
+                            "URL": "https://code.travail.gouv.fr/outils/convention-collective?src_url=https://service-public.gouv.fr/particuliers/vosdroits/F78",
+                            "audience": "Particuliers",
+                            "type": "Outil de recherche"
+                          },
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Titre",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Trouver sa convention collective et son accord d'entreprise s'il existe"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Source",
+                              "attributes": {
+                                "ID": "R30661"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Ministère chargé du travail"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Situation",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Titre",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "\nForfait en heures à la semaine ou au mois"
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Condition",
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "estVrai",
+                      "attributes": {
+                        "var": "T20882"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Introduction",
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "Texte",
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Le forfait en heures sur une base hebdomadaire ou mensuelle permet de fixer dans une convention écrite un nombre d’heures de travail à effectuer par le salarié sur la semaine ou sur le mois."
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Texte",
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "Chapitre",
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "Titre",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Quels salariés peuvent conclure une convention de forfait en heures à la semaine ou au mois ?"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Tous les salariés à temps plein de l’entreprise peuvent conclure une convention de forfait en heures à la semaine ou au mois."
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Chapitre",
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "Titre",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Comment les entreprises peuvent-elles mettre en place une convention de forfait en heures à la semaine ou au mois ?"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "La "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienIntra",
+                              "attributes": {
+                                "LienID": "R62628",
+                                "type": "Définition de glossaire"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "convention"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " de forfait en heures à la semaine ou au mois est un document établi par écrit qui a pour objet de fixer un nombre d'heures de travail à effectuer sur la semaine ou le mois."
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "La convention peut être insérée comme clause du contrat de travail ou bien faire l’objet d’un "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienIntra",
+                              "attributes": {
+                                "LienID": "R10829",
+                                "type": "Définition de glossaire"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "avenant"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " au contrat de travail."
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "L’accord écrit du salarié est obligatoire."
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Chapitre",
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "Titre",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Quelle est la durée de travail du salarié en convention de forfait en heures à la semaine ou au mois ?"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "La durée de travail est fixée dans la convention individuelle de forfait."
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Le salarié peut réaliser des heures dépassant le nombre d’heures prévues dans sa convention de forfait en heures."
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Le contingent légal annuel d’"
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienIntra",
+                              "attributes": {
+                                "LienID": "R79745",
+                                "type": "Définition de glossaire"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "heures supplémentaires"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " s'applique aux salariés."
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Le salarié continue de bénéficier des garanties légales ou conventionnelles prévues en matière de repos "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienInterne",
+                              "attributes": {
+                                "LienPublication": "F990",
+                                "type": "Fiche d'information conditionnée",
+                                "audience": "Particuliers"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "quotidien"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " et "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienInterne",
+                              "attributes": {
+                                "LienPublication": "F2327",
+                                "type": "Fiche d'information conditionnée",
+                                "audience": "Particuliers"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "hebdomadaire"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": ", de "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienInterne",
+                              "attributes": {
+                                "LienPublication": "F2258",
+                                "type": "Fiche d'information conditionnée",
+                                "audience": "Particuliers"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "congés payés"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " et de "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienInterne",
+                              "attributes": {
+                                "LienPublication": "F2405",
+                                "type": "Fiche d'information conditionnée",
+                                "audience": "Particuliers"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "jours fériés"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienIntra",
+                              "attributes": {
+                                "LienID": "R33413",
+                                "type": "Définition de glossaire"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "chômés"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " dans l'entreprise."
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Chapitre",
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "Titre",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Comment est décomptée la durée du travail du salarié en convention de forfait en heures à la semaine ou au mois ?"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "L’employeur doit décompter la durée du travail de ces salariés :"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Liste",
+                          "attributes": {
+                            "type": "puce"
+                          },
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Chaque jour par enregistrement, selon tous moyens, des heures de début et de fin de chaque période de travail ou par le relevé du nombre d'heures de travail accomplies"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Chaque semaine par récapitulation selon tous moyens du nombre d'heures de travail accomplies par chaque salarié."
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Chapitre",
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "Titre",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Quelle est la rémunération du salarié en convention de forfait en heures à la semaine ou au mois ?"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "La convention de forfait doit assurer au salarié une rémunération au moins égale à la rémunération minimale applicable dans l'entreprise pour le nombre d'heures correspondant à son forfait, augmentée des majorations pour "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienIntra",
+                              "attributes": {
+                                "LienID": "R79745",
+                                "type": "Définition de glossaire"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "heures supplémentaires"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": "."
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Exemple",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Titre",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Exemple"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Un salarié effectue habituellement 39 heures par semaine."
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "La clause du salarié au forfait en heures à la semaine ou au mois peut alors prévoir : le salarié est soumis à un forfait en heures à la semaine de 39 heures 35 heures de travail effectif et 4 heures supplémentaires rémunérées avec la majoration de"
+                                },
+                                {
+                                  "type": "element",
+                                  "name": "Valeur",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": " 25  %"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "text": "prévue par la convention collective applicable dans l’entrerprise."
+                                }
+                              ]
                             }
                           ]
                         }
@@ -2001,7 +3838,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Durée du travail : dispositions communes"
+                  "text": "Durée du travail dispositions communes"
                 }
               ]
             }
@@ -2032,7 +3869,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Conventions de forfait en heures (ordre public)"
+                  "text": "Conventions de forfait en heures"
                 }
               ]
             }
@@ -2063,7 +3900,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Conventions de forfait en jours (ordre public)"
+                  "text": "Conventions de forfait en jours"
                 }
               ]
             }
@@ -2133,6 +3970,76 @@
         },
         {
           "type": "element",
+          "name": "ServiceEnLigne",
+          "attributes": {
+            "ID": "R60805",
+            "URL": "https://code.travail.gouv.fr/outils/convention-collective?src_url=https://service-public.gouv.fr/particuliers/vosdroits/F78",
+            "audience": "Particuliers",
+            "type": "Outil de recherche"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Trouver sa convention collective et son accord d'entreprise s'il existe"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Source",
+              "attributes": {
+                "ID": "R30661"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Ministère chargé du travail"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Definition",
+          "attributes": {
+            "ID": "R55489"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Semaine civile"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Texte",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Du lundi 0 heure au dimanche 24 heures"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
           "name": "Definition",
           "attributes": {
             "ID": "R57077"
@@ -2159,6 +4066,97 @@
                     {
                       "type": "text",
                       "text": "Résultat des négociations menées entre les partenaires sociaux (employeurs et salariés)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Definition",
+          "attributes": {
+            "ID": "R80022"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Cadre Dirigeant"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Texte",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Cadres auxquels sont confiées des responsabilités nécessitant une grande indépendance, habilités à prendre des décisions en autonomie et perçevant une rémunération se situant dans les niveaux les plus élevés de leur entreprise ou établissement"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Reference",
+              "attributes": {
+                "type": "Texte de référence",
+                "URL": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006902439",
+                "ID": "R39265"
+              },
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Titre",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Code du travail : article L3111-2"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Definition",
+          "attributes": {
+            "ID": "R64160"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Établissement (droit du travail)"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Texte",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Unité de production isolée géographiquement mais juridiquement dépendante de l'entreprise principale"
                     }
                   ]
                 }
@@ -2229,6 +4227,301 @@
                     {
                       "type": "text",
                       "text": "Accord collectif conclu au niveau d'une branche professionnelle qui a été étendu par le ministère du travail. Cela signifie que l'accord s'applique à toutes les entreprises qui entrent dans le champ d'application visé par l'accord."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Definition",
+          "attributes": {
+            "ID": "R62628"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Convention"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Texte",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Accord écrit qui engage juridiquement les personnes qui le signent à respecter une obligation"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Definition",
+          "attributes": {
+            "ID": "R10829"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Avenant"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Texte",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Document complémentaire du contrat constatant une modification, une adaptation ou un complément qui y sont apportés d'un commun accord entre les 2 parties"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Definition",
+          "attributes": {
+            "ID": "R52114"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Année civile"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Texte",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Du 1"
+                    },
+                    {
+                      "type": "element",
+                      "name": "Exposant",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "er"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": " janvier au 31 décembre"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Definition",
+          "attributes": {
+            "ID": "R17509"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Jour ouvré"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Texte",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Jour effectivement travaillé dans une entreprise ou une administration. On en compte 5 par semaine."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Definition",
+          "attributes": {
+            "ID": "R33413"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Jour chômé"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Texte",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Jour non travaillé"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Definition",
+          "attributes": {
+            "ID": "R79745"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Heure supplémentaire"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Texte",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Toute heure de travail effectuée au delà de la durée légale. Les heures supplémentaires se décomptent à la semaine."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Definition",
+          "attributes": {
+            "ID": "R51533"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Dispositions conventionnelles"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Texte",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Convention collective, accord collectif, accord de branche, d'entreprise ou d'établissement applicables en droit du travail. Elles fixent les obligations et les droits de l'employeur et du salarié."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Abreviation",
+          "attributes": {
+            "ID": "R31127",
+            "type": "Acronyme"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Smic"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Texte",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Salaire minimum interprofessionnel de croissance"
                     }
                   ]
                 }

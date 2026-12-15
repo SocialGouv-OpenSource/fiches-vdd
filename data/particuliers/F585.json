@@ -1731,124 +1731,42 @@
                                   "children": [
                                     {
                                       "type": "text",
-                                      "text": "Le montant de cette indemnité dépend de votre catégorie hiérarchique au jour de votre demande d'indemnisation."
+                                      "text": "Le montant de cette indemnité dépend de votre catégorie hiérarchique au jour de votre demande d'indemnisation :"
                                     }
                                   ]
                                 },
                                 {
                                   "type": "element",
-                                  "name": "Tableau",
+                                  "name": "Liste",
+                                  "attributes": {
+                                    "type": "puce"
+                                  },
                                   "children": [
                                     {
                                       "type": "element",
-                                      "name": "Titre",
-                                      "children": [
-                                        {
-                                          "type": "text",
-                                          "text": "Montant net par catégorie hiérarchique de l'indemnité par jour épargné"
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "type": "element",
-                                      "name": "Colonne",
-                                      "attributes": {
-                                        "largeur": "22",
-                                        "type": "header"
-                                      }
-                                    },
-                                    {
-                                      "type": "element",
-                                      "name": "Colonne",
-                                      "attributes": {
-                                        "largeur": "23",
-                                        "type": "normal"
-                                      }
-                                    },
-                                    {
-                                      "type": "element",
-                                      "name": "Colonne",
-                                      "attributes": {
-                                        "largeur": "23",
-                                        "type": "normal"
-                                      }
-                                    },
-                                    {
-                                      "type": "element",
-                                      "name": "Colonne",
-                                      "attributes": {
-                                        "largeur": "23",
-                                        "type": "normal"
-                                      }
-                                    },
-                                    {
-                                      "type": "element",
-                                      "name": "Rangée",
-                                      "attributes": {
-                                        "type": "header"
-                                      },
+                                      "name": "Item",
                                       "children": [
                                         {
                                           "type": "element",
-                                          "name": "Cellule",
+                                          "name": "Paragraphe",
                                           "children": [
                                             {
+                                              "type": "text",
+                                              "text": "Catégorie A : "
+                                            },
+                                            {
                                               "type": "element",
-                                              "name": "Paragraphe",
+                                              "name": "Valeur",
                                               "children": [
                                                 {
                                                   "type": "text",
-                                                  "text": "Catégories"
+                                                  "text": "150 €"
                                                 }
                                               ]
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "type": "element",
-                                          "name": "Cellule",
-                                          "children": [
+                                            },
                                             {
-                                              "type": "element",
-                                              "name": "Paragraphe",
-                                              "children": [
-                                                {
-                                                  "type": "text",
-                                                  "text": "A"
-                                                }
-                                              ]
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "type": "element",
-                                          "name": "Cellule",
-                                          "children": [
-                                            {
-                                              "type": "element",
-                                              "name": "Paragraphe",
-                                              "children": [
-                                                {
-                                                  "type": "text",
-                                                  "text": "B"
-                                                }
-                                              ]
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "type": "element",
-                                          "name": "Cellule",
-                                          "children": [
-                                            {
-                                              "type": "element",
-                                              "name": "Paragraphe",
-                                              "children": [
-                                                {
-                                                  "type": "text",
-                                                  "text": "C"
-                                                }
-                                              ]
+                                              "type": "text",
+                                              "text": " brut"
                                             }
                                           ]
                                         }
@@ -1856,90 +1774,29 @@
                                     },
                                     {
                                       "type": "element",
-                                      "name": "Rangée",
-                                      "attributes": {
-                                        "type": "normal"
-                                      },
+                                      "name": "Item",
                                       "children": [
                                         {
                                           "type": "element",
-                                          "name": "Cellule",
+                                          "name": "Paragraphe",
                                           "children": [
                                             {
+                                              "type": "text",
+                                              "text": "Catégorie B : "
+                                            },
+                                            {
                                               "type": "element",
-                                              "name": "Paragraphe",
+                                              "name": "Valeur",
                                               "children": [
                                                 {
                                                   "type": "text",
-                                                  "text": "Montant brut de l'indemnité par jour épargné"
+                                                  "text": "100 €"
                                                 }
                                               ]
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "type": "element",
-                                          "name": "Cellule",
-                                          "children": [
+                                            },
                                             {
-                                              "type": "element",
-                                              "name": "Paragraphe",
-                                              "children": [
-                                                {
-                                                  "type": "element",
-                                                  "name": "Valeur",
-                                                  "children": [
-                                                    {
-                                                      "type": "text",
-                                                      "text": "150 €"
-                                                    }
-                                                  ]
-                                                }
-                                              ]
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "type": "element",
-                                          "name": "Cellule",
-                                          "children": [
-                                            {
-                                              "type": "element",
-                                              "name": "Paragraphe",
-                                              "children": [
-                                                {
-                                                  "type": "element",
-                                                  "name": "Valeur",
-                                                  "children": [
-                                                    {
-                                                      "type": "text",
-                                                      "text": "100 €"
-                                                    }
-                                                  ]
-                                                }
-                                              ]
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "type": "element",
-                                          "name": "Cellule",
-                                          "children": [
-                                            {
-                                              "type": "element",
-                                              "name": "Paragraphe",
-                                              "children": [
-                                                {
-                                                  "type": "element",
-                                                  "name": "Valeur",
-                                                  "children": [
-                                                    {
-                                                      "type": "text",
-                                                      "text": "83 €"
-                                                    }
-                                                  ]
-                                                }
-                                              ]
+                                              "type": "text",
+                                              "text": " brut"
                                             }
                                           ]
                                         }
@@ -1947,90 +1804,29 @@
                                     },
                                     {
                                       "type": "element",
-                                      "name": "Rangée",
-                                      "attributes": {
-                                        "type": "normal"
-                                      },
+                                      "name": "Item",
                                       "children": [
                                         {
                                           "type": "element",
-                                          "name": "Cellule",
+                                          "name": "Paragraphe",
                                           "children": [
                                             {
+                                              "type": "text",
+                                              "text": "Catégoire C : "
+                                            },
+                                            {
                                               "type": "element",
-                                              "name": "Paragraphe",
+                                              "name": "Valeur",
                                               "children": [
                                                 {
                                                   "type": "text",
-                                                  "text": "Montant net"
+                                                  "text": "83 €"
                                                 }
                                               ]
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "type": "element",
-                                          "name": "Cellule",
-                                          "children": [
+                                            },
                                             {
-                                              "type": "element",
-                                              "name": "Paragraphe",
-                                              "children": [
-                                                {
-                                                  "type": "element",
-                                                  "name": "Valeur",
-                                                  "children": [
-                                                    {
-                                                      "type": "text",
-                                                      "text": "142,50 €"
-                                                    }
-                                                  ]
-                                                }
-                                              ]
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "type": "element",
-                                          "name": "Cellule",
-                                          "children": [
-                                            {
-                                              "type": "element",
-                                              "name": "Paragraphe",
-                                              "children": [
-                                                {
-                                                  "type": "element",
-                                                  "name": "Valeur",
-                                                  "children": [
-                                                    {
-                                                      "type": "text",
-                                                      "text": "95,00 €"
-                                                    }
-                                                  ]
-                                                }
-                                              ]
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "type": "element",
-                                          "name": "Cellule",
-                                          "children": [
-                                            {
-                                              "type": "element",
-                                              "name": "Paragraphe",
-                                              "children": [
-                                                {
-                                                  "type": "element",
-                                                  "name": "Valeur",
-                                                  "children": [
-                                                    {
-                                                      "type": "text",
-                                                      "text": "78,85 €"
-                                                    }
-                                                  ]
-                                                }
-                                              ]
+                                              "type": "text",
+                                              "text": " brut."
                                             }
                                           ]
                                         }

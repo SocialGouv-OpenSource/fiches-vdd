@@ -79,7 +79,7 @@
           "children": [
             {
               "type": "text",
-              "text": "modified 2026-11-12"
+              "text": "modified 2026-12-01"
             }
           ]
         },
@@ -542,6 +542,40 @@
           "type": "element",
           "name": "FicheLiee",
           "attributes": {
+            "ID": "F36777",
+            "audience": "Particuliers",
+            "type": "Fiche Question-réponse conditionnée"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Quelles sont les règles d'urbanisme à respecter pour agrandir par l’extérieur ou surélever une construction existante ?"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Dossier",
+              "attributes": {
+                "ID": "N319"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Autorisations d'urbanisme"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "FicheLiee",
+          "attributes": {
             "ID": "F36762",
             "audience": "Particuliers",
             "type": "Fiche Question-réponse conditionnée"
@@ -554,6 +588,40 @@
                 {
                   "type": "text",
                   "text": "Quelles sont les règles d’urbanisme à respecter pour changer une fenêtre, un volet et/ou une porte ?"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Dossier",
+              "attributes": {
+                "ID": "N319"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Autorisations d'urbanisme"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "FicheLiee",
+          "attributes": {
+            "ID": "F37925",
+            "audience": "Particuliers",
+            "type": "Fiche Question-réponse conditionnée"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Quelles sont les règles d’urbanisme à respecter pour construire un balcon ?"
                 }
               ]
             },
@@ -656,6 +724,40 @@
                 {
                   "type": "text",
                   "text": "Quelles sont les règles d’urbanisme à respecter pour poser des panneaux solaires sur un toit ?"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Dossier",
+              "attributes": {
+                "ID": "N319"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Autorisations d'urbanisme"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "FicheLiee",
+          "attributes": {
+            "ID": "F36779",
+            "audience": "Particuliers",
+            "type": "Fiche Question-réponse conditionnée"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Quelles sont les règles d’urbanisme à respecter pour ravaler ou repeindre une façade ?"
                 }
               ]
             },

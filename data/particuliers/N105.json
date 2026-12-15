@@ -833,26 +833,6 @@
           "type": "element",
           "name": "QuestionReponse",
           "attributes": {
-            "ID": "F12136",
-            "audience": "Particuliers"
-          },
-          "children": [
-            {
-              "type": "element",
-              "name": "Titre",
-              "children": [
-                {
-                  "type": "text",
-                  "text": "Résident européen : comment chercher du travail en France ?"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "element",
-          "name": "QuestionReponse",
-          "attributes": {
             "ID": "F34479",
             "audience": "Particuliers"
           },

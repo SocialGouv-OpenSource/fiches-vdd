@@ -1031,7 +1031,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "Une prime de partage de la valeur peut être versée"
+                      "text": "Une prime de partage de la valeur peut être versée "
                     },
                     {
                       "type": "element",
@@ -1039,21 +1039,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": " q"
-                        },
-                        {
-                          "type": "element",
-                          "name": "MiseEnEvidence"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "MiseEnEvidence",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "uel que soit l'effectif salarié de l’entreprise"
+                          "text": "quel que soit l'effectif salarié de l’entreprise"
                         }
                       ]
                     },

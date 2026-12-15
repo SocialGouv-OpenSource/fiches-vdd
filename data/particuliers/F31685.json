@@ -10,7 +10,7 @@
         "ID": "F31685",
         "type": "Fiche d'information conditionnée",
         "xsi:noNamespaceSchemaLocation": "../Schemas/3.4/Publication.xsd",
-        "dateDerniereModificationImportante": "2025-02-26T00:00:00",
+        "dateDerniereModificationImportante": "2026-12-11T00:00:00",
         "spUrl": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31685"
       },
       "children": [
@@ -80,7 +80,7 @@
           "children": [
             {
               "type": "text",
-              "text": "modified 2025-02-26"
+              "text": "modified 2026-12-11"
             }
           ]
         },
@@ -461,7 +461,43 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "L'assainissement a pour objet la collecte, l'évacuation et le traitement des eaux usées : les eaux vannes (eau des WC) et les eaux grises (eau de la cuisine, lave-linge...). Quels sont les contrôles obligatoires en cas de vente d'un logement raccordé au réseau public d'assainissement collectif ou équipé d'un système d'assainissement autonome (assainissement non collectif) ? La réglementation diffère selon le type de dispositif d'assainissement."
+                      "text": "Dans quels cas faut-il faire réaliser un diagnostic assainissement ? L'assainissement a pour objet la collecte, l'évacuation et le traitement des eaux usées, c’est-à-dire les eaux vannes (eau des WC) et les eaux grises (eau de la cuisine, lave-linge...). En cas de vente du logement, le propriétaire doit respecter des obligations spécifiques, notamment l’intégration du diagnostic assainissement au dossier de diagnostic technique (DDT). La réglementation applicable diffère selon le type de dispositif "
+                    },
+                    {
+                      "type": "element",
+                      "name": "LienIntra",
+                      "attributes": {
+                        "LienID": "R80013",
+                        "type": "Définition de glossaire"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "d'assainissement collectif"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": " et "
+                    },
+                    {
+                      "type": "element",
+                      "name": "LienIntra",
+                      "attributes": {
+                        "LienID": "R80014",
+                        "type": "Définition de glossaire"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "non collectif"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": ". Nous vous présentons les informations à connaître."
                     }
                   ]
                 }
@@ -520,83 +556,109 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Tout dépend du lieu de situation du logement."
+                              "text": "Le maire peut prendre un arrêté municipal pour imposer au "
+                            },
+                            {
+                              "type": "element",
+                              "name": "MiseEnEvidence",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "propriétaire vendeur"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " de faire contrôler le raccordement du logement au réseau public de collecte des eaux usées."
                             }
                           ]
                         },
                         {
                           "type": "element",
-                          "name": "BlocCas",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Par ailleurs, le contrôle est également obligatoire dans les communes suivantes :"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "MiseEnEvidence",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Paris (75)"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Liste",
                           "attributes": {
-                            "affichage": "onglet"
+                            "type": "puce"
                           },
                           "children": [
                             {
                               "type": "element",
-                              "name": "Cas",
+                              "name": "Item",
                               "children": [
-                                {
-                                  "type": "element",
-                                  "name": "Titre",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "\nCas général"
-                                    }
-                                  ]
-                                },
                                 {
                                   "type": "element",
                                   "name": "Paragraphe",
                                   "children": [
                                     {
                                       "type": "text",
-                                      "text": "Le maire peut prendre un arrêté municipal pour imposer au propriétaire vendeur de faire contrôler le raccordement du logement au réseau public de collecte des eaux usées. Par conséquent, en l'absence d'arrêté municipal, le contrôle n'est pas obligatoire."
+                                      "text": "Paris"
                                     }
                                   ]
-                                },
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "MiseEnEvidence",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Hauts-de-Seine (92)"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Liste",
+                          "attributes": {
+                            "type": "puce"
+                          },
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
                                 {
                                   "type": "element",
-                                  "name": "ASavoir",
+                                  "name": "Paragraphe",
                                   "children": [
                                     {
-                                      "type": "element",
-                                      "name": "Titre",
-                                      "children": [
-                                        {
-                                          "type": "text",
-                                          "text": "À savoir"
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "type": "element",
-                                      "name": "Paragraphe",
-                                      "children": [
-                                        {
-                                          "type": "text",
-                                          "text": "Si l'immeuble est en copropriété, c'est le "
-                                        },
-                                        {
-                                          "type": "element",
-                                          "name": "LienInterne",
-                                          "attributes": {
-                                            "LienPublication": "F2608",
-                                            "type": "Fiche d'information conditionnée",
-                                            "audience": "Particuliers"
-                                          },
-                                          "children": [
-                                            {
-                                              "type": "text",
-                                              "text": "syndic de copropriété"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "type": "text",
-                                          "text": " qui est chargé de faire réaliser le contrôle du raccordement de l'immeuble au réseau public de collecte des eaux usées."
-                                        }
-                                      ]
+                                      "type": "text",
+                                      "text": "Antony"
                                     }
                                   ]
                                 }
@@ -604,89 +666,1008 @@
                             },
                             {
                               "type": "element",
-                              "name": "Cas",
+                              "name": "Item",
                               "children": [
-                                {
-                                  "type": "element",
-                                  "name": "Titre",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "\nÎle-de-France"
-                                    }
-                                  ]
-                                },
                                 {
                                   "type": "element",
                                   "name": "Paragraphe",
                                   "children": [
                                     {
                                       "type": "text",
-                                      "text": "Le propriétaire vendeur doit faire contrôler le raccordement du logement au réseau public de collecte des eaux usées si le logement est situé sur "
-                                    },
-                                    {
-                                      "type": "element",
-                                      "name": "LienExterne",
-                                      "attributes": {
-                                        "URL": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000045098960"
-                                      },
-                                      "children": [
-                                        {
-                                          "type": "text",
-                                          "text": "l'un de ces territoires"
-                                        }
-                                      ]
-                                    },
+                                      "text": "Bagneux"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
                                     {
                                       "type": "text",
-                                      "text": "."
+                                      "text": "Bourg-la-Reine"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Châtenay-Malabry"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Châtillon"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Clamart"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Clichy"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Colombes"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Courbevoie"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Gennevilliers"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Issy-les-Moulineaux"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Levallois-Perret"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Malakoff"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Nanterre"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Neuilly-sur-Seine"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Puteaux"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Rueil-Malmaison"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Sceaux"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Suresnes"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Villeneuve-la-Garenne"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "MiseEnEvidence",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Seine-Saint-Denis (93)"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Liste",
+                          "attributes": {
+                            "type": "puce"
+                          },
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Aubervilliers"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Bobigny"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Drancy"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Épinay-sur-Seine"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "L'Île-Saint-Denis"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "La Courneuve"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Noisy-le-Sec"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Pantin"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Pierrefitte-sur-Seine"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Romainville"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Saint-Denis"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Saint-Ouen-sur-Seine"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Stains"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Villetaneuse"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "MiseEnEvidence",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Val-de-Marne (94)"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Liste",
+                          "attributes": {
+                            "type": "puce"
+                          },
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Ablon-sur-Seine"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Alfortville"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Arcueil"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Cachan"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Charenton-le-Pont"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Choisy-le-Roi"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Créteil"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Fresnes"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Gentilly"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Ivry-sur-Seine"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Joinville-le-Pont"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Le Kremlin-Bicêtre"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Maisons-Alfort"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Orly"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Rungis"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Saint-Mandé"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Saint-Maurice"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Thiais"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Valenton"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Villejuif"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Villeneuve-le-Roi"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Villeneuve-Saint-Georges"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Vincennes"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Vitry-sur-Seine"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "ASavoir",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Titre",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "À savoir"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Si l'immeuble est en copropriété, c'est le "
+                                },
+                                {
+                                  "type": "element",
+                                  "name": "LienInterne",
+                                  "attributes": {
+                                    "LienPublication": "F2608",
+                                    "type": "Fiche d'information conditionnée",
+                                    "audience": "Particuliers"
+                                  },
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "syndic de copropriété"
                                     }
                                   ]
                                 },
                                 {
-                                  "type": "element",
-                                  "name": "ASavoir",
-                                  "children": [
-                                    {
-                                      "type": "element",
-                                      "name": "Titre",
-                                      "children": [
-                                        {
-                                          "type": "text",
-                                          "text": "À savoir"
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "type": "element",
-                                      "name": "Paragraphe",
-                                      "children": [
-                                        {
-                                          "type": "text",
-                                          "text": "Si l'immeuble est en copropriété, c'est le "
-                                        },
-                                        {
-                                          "type": "element",
-                                          "name": "LienInterne",
-                                          "attributes": {
-                                            "LienPublication": "F2608",
-                                            "type": "Fiche d'information conditionnée",
-                                            "audience": "Particuliers"
-                                          },
-                                          "children": [
-                                            {
-                                              "type": "text",
-                                              "text": "syndic de copropriété"
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "type": "text",
-                                          "text": " qui est chargé de faire réaliser le contrôle du raccordement de l'immeuble au réseau public de collecte des eaux usées."
-                                        }
-                                      ]
-                                    }
-                                  ]
+                                  "type": "text",
+                                  "text": " qui est chargé de faire réaliser le contrôle du raccordement de l'immeuble au réseau public de collecte des eaux usées."
                                 }
                               ]
                             }
@@ -819,6 +1800,60 @@
                               }
                             }
                           ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "ASavoir",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Titre",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "À savoir"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Dans "
+                                },
+                                {
+                                  "type": "element",
+                                  "name": "MiseEnEvidence",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "certaines intercommunalités"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "text": " (établissement public de coopération intercommunale - EPCI ou établissement public territorial - EPT), le contrôle peut être réalisé par un "
+                                },
+                                {
+                                  "type": "element",
+                                  "name": "MiseEnEvidence",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "prestataire privé"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "text": " mandaté par le SPAC. Le contrôle est payant et son coût varie selon le règlement de service. Il est recommandé de se renseigner auprès de l’autorité compétente (commune, EPCI ou EPT) pour connaître les conditions applicables et le tarif en vigueur."
+                                }
+                              ]
+                            }
+                          ]
                         }
                       ]
                     },
@@ -868,8 +1903,18 @@
                                   "name": "Paragraphe",
                                   "children": [
                                     {
+                                      "type": "element",
+                                      "name": "MiseEnEvidence",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "text": "La séparation des eaux"
+                                        }
+                                      ]
+                                    },
+                                    {
                                       "type": "text",
-                                      "text": "Les eaux usées et les eaux pluviales doivent être correctement séparées. Les eaux usées doivent être raccordées au réseau d'eaux usées collectif via une boîte de branchement dédiée et accessible."
+                                      "text": " (les eaux usées et les eaux pluviales doivent être correctement séparées et les eaux usées doivent être raccordées au réseau d'eaux usées collectif via une boîte de branchement dédiée et accessible)"
                                     }
                                   ]
                                 }
@@ -884,8 +1929,18 @@
                                   "name": "Paragraphe",
                                   "children": [
                                     {
+                                      "type": "element",
+                                      "name": "MiseEnEvidence",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "text": "L’étanchéité et l’accessibilité des réseaux"
+                                        }
+                                      ]
+                                    },
+                                    {
                                       "type": "text",
-                                      "text": "Les réseaux doivent être étanches et facilement accessibles pour permettre des interventions en cas de besoin."
+                                      "text": " (les réseaux doivent être étanches et facilement accessibles pour permettre des interventions en cas de besoin)."
                                     }
                                   ]
                                 }
@@ -921,7 +1976,26 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Le diagnostic est transmis au propriétaire vendeur ou, en cas d'immeuble en copropriété, au syndicat des copropriétaires dans un délai fixé par le règlement du service d'assainissement de la commune."
+                              "text": "Le diagnostic est transmis au propriétaire vendeur ou, en cas d'immeuble en copropriété, au "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienInterne",
+                              "attributes": {
+                                "LienPublication": "F2606",
+                                "type": "Fiche d'information conditionnée",
+                                "audience": "Particuliers"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "syndicat des copropriétaires"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " dans un délai fixé par le règlement du service d'assainissement de la commune."
                             }
                           ]
                         },
@@ -945,7 +2019,7 @@
                             },
                             {
                               "type": "text",
-                              "text": " à partir de la date à laquelle le SPAC a reçu la demande de contrôle."
+                              "text": " à partir de la date de réception de la demande de contrôle par le SPAC."
                             }
                           ]
                         },
@@ -955,7 +2029,26 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Le propriétaire vendeur doit transmettre le diagnostic au futur acquéreur du logement."
+                              "text": "Le diagnostic doit être intégré au "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienInterne",
+                              "attributes": {
+                                "LienPublication": "F10798",
+                                "type": "Fiche Question-réponse conditionnée",
+                                "audience": "Particuliers"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "dossier de diagnostic technique (DDT)"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": "."
                             }
                           ]
                         },
@@ -965,7 +2058,55 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Lorsqu'il s'agit d'un immeuble en copropriété, le propriétaire doit demander au "
+                              "text": "Il doit être remis au futur acquéreur au moment de la signature de la "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienInterne",
+                              "attributes": {
+                                "LienPublication": "F2965",
+                                "type": "Fiche d'information conditionnée",
+                                "audience": "Particuliers"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "promesse de vente"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " ou de "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienInterne",
+                              "attributes": {
+                                "LienPublication": "F2962",
+                                "type": "Fiche d'information conditionnée",
+                                "audience": "Particuliers"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "l'acte authentique de vente"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": "."
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Pour un immeuble en copropriété, le propriétaire vendeur doit demander au "
                             },
                             {
                               "type": "element",
@@ -1030,61 +2171,7 @@
                             },
                             {
                               "type": "text",
-                              "text": " au moment de la signature de "
-                            },
-                            {
-                              "type": "element",
-                              "name": "LienIntra",
-                              "attributes": {
-                                "LienID": "R64602",
-                                "type": "Définition de glossaire"
-                              },
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "l'acte authentique de vente"
-                                }
-                              ]
-                            },
-                            {
-                              "type": "text",
-                              "text": "."
-                            }
-                          ]
-                        },
-                        {
-                          "type": "element",
-                          "name": "ASavoir",
-                          "children": [
-                            {
-                              "type": "element",
-                              "name": "Titre",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "À savoir"
-                                }
-                              ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "Paragraphe",
-                              "children": [
-                                {
-                                  "type": "element",
-                                  "name": "MiseEnEvidence",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "Au plus tard 1 mois"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "text": " après la signature de l'acte authentique de vente, le notaire qui a rédigé l'acte doit adresser pour information et par tous moyens, à la commune qui a réalisé le contrôle, une attestation contenant la date de la vente du bien, les informations nécessaires à l'identification du bien vendu et les nom et adresse de l'acquéreur de ce bien."
-                                }
-                              ]
+                              "text": " au moment de la signature de promesse de vente ou de l’acte authentique de vente."
                             }
                           ]
                         }
@@ -1116,24 +2203,7 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Si le logement est situé sur "
-                            },
-                            {
-                              "type": "element",
-                              "name": "LienExterne",
-                              "attributes": {
-                                "URL": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000045098960"
-                              },
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "l'un de ces territoires"
-                                }
-                              ]
-                            },
-                            {
-                              "type": "text",
-                              "text": " et en cas de problèmes constatés, le propriétaire doit faire des travaux pour mettre en conformité le raccordement du logement à l'installation d'assainissement collectif."
+                              "text": "Lorsque le contrôle est obligatoire et que des anomalies sont constatées, le propriétaire vendeur doit faire les travaux nécessaires pour mettre en conformité le raccordement du logement au réseau public de collecte des eaux usées."
                             }
                           ]
                         },
@@ -1143,7 +2213,39 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Les travaux sont à la charge du propriétaire. Ils doivent être réalisés au plus tard 2 ans à partir de la notification du diagnostic assainissement collectif."
+                              "text": "Les travaux sont à sa charge. Ils doivent être réalisés au plus tard dans un "
+                            },
+                            {
+                              "type": "element",
+                              "name": "MiseEnEvidence",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "délai de 2 ans"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " à partir de la "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienIntra",
+                              "attributes": {
+                                "LienID": "R14732",
+                                "type": "Définition de glossaire"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "notification"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " du diagnostic."
                             }
                           ]
                         }
@@ -1163,7 +2265,7 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Quelles sont les sanctions en l'absence de diagnostic assainissement collectif ?"
+                                  "text": "Quelle sanction en l'absence de diagnostic assainissement collectif ?"
                                 }
                               ]
                             }
@@ -1175,106 +2277,39 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Les sanctions varient selon les personnes impliquées."
+                              "text": "Si le diagnostic n’est pas remis à l’acquéreur, le propriétaire vendeur peut engager sa responsabilité pour vices cachés. L’acquéreur qui invoque l’existence d’un vice caché doit établir que le défaut existait au moment de la vente."
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Chapitre",
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "Titre",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "En résumé"
+                                }
+                              ]
                             }
                           ]
                         },
                         {
                           "type": "element",
-                          "name": "BlocCas",
-                          "attributes": {
-                            "affichage": "radio"
-                          },
+                          "name": "Paragraphe",
                           "children": [
                             {
-                              "type": "element",
-                              "name": "Cas",
-                              "children": [
-                                {
-                                  "type": "element",
-                                  "name": "Titre",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "\nPour le propriétaire vendeur"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "Paragraphe",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "Le propriétaire vendeur peut engager sa responsabilité pour "
-                                    },
-                                    {
-                                      "type": "element",
-                                      "name": "LienInterne",
-                                      "attributes": {
-                                        "LienPublication": "F11007",
-                                        "type": "Fiche d'information conditionnée",
-                                        "audience": "Particuliers"
-                                      },
-                                      "children": [
-                                        {
-                                          "type": "text",
-                                          "text": "vice caché"
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "type": "text",
-                                      "text": " s'il ne transmet pas le diagnostic assainissement collectif en cours de validité au futur acquéreur."
-                                    }
-                                  ]
-                                }
-                              ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "Cas",
-                              "children": [
-                                {
-                                  "type": "element",
-                                  "name": "Titre",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "\nPour le notaire"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "Paragraphe",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "La "
-                                    },
-                                    {
-                                      "type": "element",
-                                      "name": "LienInterne",
-                                      "attributes": {
-                                        "LienPublication": "F14725",
-                                        "type": "Fiche Question-réponse conditionnée",
-                                        "audience": "Particuliers"
-                                      },
-                                      "children": [
-                                        {
-                                          "type": "text",
-                                          "text": "responsabilité du notaire peut être engagée"
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "type": "text",
-                                      "text": " s'il a validé la vente en l'absence du diagnostic assainissement collectif ou en ayant connaissance d'informations mensongères induisant l'acquéreur en erreur."
-                                    }
-                                  ]
-                                }
-                              ]
+                              "type": "text",
+                              "text": "En cas de vente d’un logement situé dans une commune où le contrôle du raccordement au réseau public de collecte des eaux usées est obligatoire, un diagnostic doit être réalisé et intégré au dossier de diagnostic technique (DDT). En cas d’anomalie, le propriétaire vendeur doit réaliser les travaux de mise en conformité."
                             }
                           ]
                         }
@@ -1348,121 +2383,6 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "En quoi consiste le contrôle de l'installation d'assainissement non collectif ?"
-                                }
-                              ]
-                            }
-                          ]
-                        },
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "La mission de contrôle consiste à :"
-                            }
-                          ]
-                        },
-                        {
-                          "type": "element",
-                          "name": "Liste",
-                          "attributes": {
-                            "type": "puce"
-                          },
-                          "children": [
-                            {
-                              "type": "element",
-                              "name": "Item",
-                              "children": [
-                                {
-                                  "type": "element",
-                                  "name": "Paragraphe",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "Vérifier l'existence de l'installation"
-                                    }
-                                  ]
-                                }
-                              ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "Item",
-                              "children": [
-                                {
-                                  "type": "element",
-                                  "name": "Paragraphe",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "Vérifier le bon fonctionnement et l'entretien de l'installation"
-                                    }
-                                  ]
-                                }
-                              ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "Item",
-                              "children": [
-                                {
-                                  "type": "element",
-                                  "name": "Paragraphe",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "Évaluer les dangers pour la santé des personnes ou les risques avérés de pollution de l'environnement"
-                                    }
-                                  ]
-                                }
-                              ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "Item",
-                              "children": [
-                                {
-                                  "type": "element",
-                                  "name": "Paragraphe",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "Évaluer une éventuelle non-conformité de l'installation."
-                                    }
-                                  ]
-                                }
-                              ]
-                            }
-                          ]
-                        },
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "La commune demande au propriétaire, en amont du contrôle, de préparer tout élément permettant de vérifier l'existence de l'installation d'assainissement non collectif."
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "Chapitre",
-                      "children": [
-                        {
-                          "type": "element",
-                          "name": "Titre",
-                          "children": [
-                            {
-                              "type": "element",
-                              "name": "Paragraphe",
-                              "children": [
-                                {
-                                  "type": "text",
                                   "text": "Qui contrôle l'installation d'assainissement non collectif ?"
                                 }
                               ]
@@ -1485,7 +2405,21 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Chaque commune définie la fréquence des contrôles des installations dans son règlement de service. Cette fréquence ne peut pas dépasser 10 ans."
+                              "text": "Chaque commune définit la fréquence des contrôles dans son règlement de service. Cette fréquence "
+                            },
+                            {
+                              "type": "element",
+                              "name": "MiseEnEvidence",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "ne peut pas dépasser 10 ans"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": "."
                             }
                           ]
                         },
@@ -1553,7 +2487,136 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Un agent du SPANC réalise un rapport. Ce rapport est remis au propriétaire vendeur. Il fait office de diagnostic assainissement non collectif."
+                              "text": "Un agent du SPANC réalise un rapport. Ce rapport est remis au propriétaire vendeur. Il "
+                            },
+                            {
+                              "type": "element",
+                              "name": "MiseEnEvidence",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "fait office de diagnostic assainissement non collectif"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": "."
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Chapitre",
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "Titre",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "En quoi consiste le contrôle de l'installation d'assainissement non collectif ?"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "La mission de contrôle consiste à :"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Liste",
+                          "attributes": {
+                            "type": "puce"
+                          },
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Vérifier l'existence de l'installation"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Contrôler le bon fonctionnement et l'entretien de l'installation"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Évaluer les dangers pour la santé des personnes ou les risques avérés de pollution de l'environnement"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Évaluer une éventuelle non-conformité de l'installation."
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "La commune demande au propriétaire, en amont du contrôle, de préparer tout élément permettant de vérifier l'existence de l'installation d'assainissement non collectif."
                             }
                           ]
                         }
@@ -1585,26 +2648,20 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Le propriétaire vendeur doit intégrer le diagnostic assainissement non collectif aux différents diagnostics immobiliers compris dans le "
+                              "text": "Le diagnostic doit être intégré au "
                             },
                             {
                               "type": "element",
-                              "name": "MiseEnEvidence",
+                              "name": "LienInterne",
+                              "attributes": {
+                                "LienPublication": "F10798",
+                                "type": "Fiche Question-réponse conditionnée",
+                                "audience": "Particuliers"
+                              },
                               "children": [
                                 {
-                                  "type": "element",
-                                  "name": "LienInterne",
-                                  "attributes": {
-                                    "LienPublication": "F10798",
-                                    "type": "Fiche Question-réponse conditionnée",
-                                    "audience": "Particuliers"
-                                  },
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "dossier de diagnostic technique (DDT) en cas de vente"
-                                    }
-                                  ]
+                                  "type": "text",
+                                  "text": "dossier de diagnostic technique (DDT)"
                                 }
                               ]
                             },
@@ -1620,21 +2677,45 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Il doit remettre le DDT au "
+                              "text": "Il doit être remis au futur acquéreur au moment de la signature de la "
                             },
                             {
                               "type": "element",
-                              "name": "MiseEnEvidence",
+                              "name": "LienInterne",
+                              "attributes": {
+                                "LienPublication": "F2965",
+                                "type": "Fiche d'information conditionnée",
+                                "audience": "Particuliers"
+                              },
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "futur acquéreur"
+                                  "text": "promesse de vente"
                                 }
                               ]
                             },
                             {
                               "type": "text",
-                              "text": " du logement au moment de la signature de l'acte authentique de vente."
+                              "text": " ou de "
+                            },
+                            {
+                              "type": "element",
+                              "name": "LienInterne",
+                              "attributes": {
+                                "LienPublication": "F2962",
+                                "type": "Fiche d'information conditionnée",
+                                "audience": "Particuliers"
+                              },
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "l'acte authentique de vente"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": "."
                             }
                           ]
                         }
@@ -1666,7 +2747,7 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Le diagnostic assainissement non collectif doit dater de "
+                              "text": "Le diagnostic doit dater de "
                             },
                             {
                               "type": "element",
@@ -1680,7 +2761,7 @@
                             },
                             {
                               "type": "text",
-                              "text": " au moment de la signature de l'acte authentique de vente."
+                              "text": " à la date de la promesse de vente ou de l’acte authentique de vente."
                             }
                           ]
                         }
@@ -1700,7 +2781,7 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Que se passe-t-il si le diagnostic assainissement non collectif détecte une anomalie ?"
+                                  "text": "Que se passe-t-il si le diagnostic assainissement non collectif détecte des anomalies ?"
                                 }
                               ]
                             }
@@ -1712,56 +2793,21 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "En cas de problèmes constatés, le propriétaire vendeur doit faire des travaux de mise en conformité de son installation."
-                            }
-                          ]
-                        },
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "Ces travaux sont à sa charge. Ils doivent être réalisés au plus tard 1 an après la signature de "
+                              "text": "En cas de non-conformité de l'installation d'assainissement non collectif lors de la signature de l'acte authentique de vente, l'acquéreur fait procéder aux travaux de mise en conformité dans un "
                             },
                             {
                               "type": "element",
-                              "name": "LienInterne",
-                              "attributes": {
-                                "LienPublication": "F2962",
-                                "type": "Fiche d'information conditionnée",
-                                "audience": "Particuliers"
-                              },
+                              "name": "MiseEnEvidence",
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "l'acte authentique de vente"
+                                  "text": "délai de 1 an"
                                 }
                               ]
                             },
                             {
                               "type": "text",
-                              "text": "."
-                            }
-                          ]
-                        },
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "Ces travaux peuvent être assurés par la commune avec l'accord du propriétaire vendeur."
-                            }
-                          ]
-                        },
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "Le propriétaire vendeur peut néanmoins décider de ne pas réaliser les travaux. Dans ce cas, il doit en informer le futur acquéreur qui décidera ou non d'acquérir le bien en l'état. Les travaux peuvent alors faire partie de la négociation financière. L'acquéreur devra alors mettre en conformité l'installation au plus tard 1 an après la signature de l'acte authentique de vente."
+                              "text": " après l'acte de vente."
                             }
                           ]
                         },
@@ -1822,7 +2868,7 @@
                               "children": [
                                 {
                                   "type": "text",
-                                  "text": "Quelles sont les sanctions en l'absence de diagnostic assainissement non collectif ?"
+                                  "text": "Quelle sanction en l'absence de diagnostic assainissement non collectif ?"
                                 }
                               ]
                             }
@@ -1834,106 +2880,39 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Les sanctions varient selon les personnes impliquées."
+                              "text": "Si le diagnostic n’est pas remis à l’acquéreur, le propriétaire vendeur peut engager sa responsabilité pour vices cachés. L’acquéreur qui invoque l’existence d’un vice caché doit établir que le défaut existait au moment de la vente."
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Chapitre",
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "Titre",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "En résumé"
+                                }
+                              ]
                             }
                           ]
                         },
                         {
                           "type": "element",
-                          "name": "BlocCas",
-                          "attributes": {
-                            "affichage": "radio"
-                          },
+                          "name": "Paragraphe",
                           "children": [
                             {
-                              "type": "element",
-                              "name": "Cas",
-                              "children": [
-                                {
-                                  "type": "element",
-                                  "name": "Titre",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "\nPour le propriétaire vendeur"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "Paragraphe",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "Le propriétaire vendeur peut engager sa responsabilité pour "
-                                    },
-                                    {
-                                      "type": "element",
-                                      "name": "LienInterne",
-                                      "attributes": {
-                                        "LienPublication": "F11007",
-                                        "type": "Fiche d'information conditionnée",
-                                        "audience": "Particuliers"
-                                      },
-                                      "children": [
-                                        {
-                                          "type": "text",
-                                          "text": "vice caché"
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "type": "text",
-                                      "text": " s'il ne transmet pas le diagnostic assainissement non collectif en cours de validité au futur acquéreur."
-                                    }
-                                  ]
-                                }
-                              ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "Cas",
-                              "children": [
-                                {
-                                  "type": "element",
-                                  "name": "Titre",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "\nPour le notaire"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "Paragraphe",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "La "
-                                    },
-                                    {
-                                      "type": "element",
-                                      "name": "LienInterne",
-                                      "attributes": {
-                                        "LienPublication": "F14725",
-                                        "type": "Fiche Question-réponse conditionnée",
-                                        "audience": "Particuliers"
-                                      },
-                                      "children": [
-                                        {
-                                          "type": "text",
-                                          "text": "responsabilité du notaire peut être engagée"
-                                        }
-                                      ]
-                                    },
-                                    {
-                                      "type": "text",
-                                      "text": " s'il a validé la vente en l'absence du diagnostic assainissement non collectif ou en ayant connaissance d'informations mensongères induisant l'acquéreur en erreur."
-                                    }
-                                  ]
-                                }
-                              ]
+                              "type": "text",
+                              "text": "En cas de vente d’un logement non raccordé au réseau public de collecte des eaux usées, un diagnostic doit être remis à l’acquéreur et intégré au dossier de diagnostic technique (DDT). En cas de non-conformité, l’acquéreur doit réaliser les travaux de mise en conformité dans l'année suivant la vente."
                             }
                           ]
                         }
@@ -2350,7 +3329,7 @@
           "type": "element",
           "name": "Definition",
           "attributes": {
-            "ID": "R64602"
+            "ID": "R80013"
           },
           "children": [
             {
@@ -2359,7 +3338,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "Acte authentique (notarié)"
+                  "text": "Assainissement collectif"
                 }
               ]
             },
@@ -2373,7 +3352,77 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "Acte rédigé et signé en présence d'un notaire dans sa mission d'autorité publique."
+                      "text": "Système dans lequel les eaux usées sont collectées et traitées par le réseau public"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Definition",
+          "attributes": {
+            "ID": "R80014"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Assainissement non collectif"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Texte",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Système dans lequel les eaux usées sont collectées et traitées par une installation individuelle, sans raccordement au réseau public"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Definition",
+          "attributes": {
+            "ID": "R14732"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Notification"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Texte",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Formalité par laquelle un acte de procédure ou une décision est porté à la connaissance d’une personne"
                     }
                   ]
                 }

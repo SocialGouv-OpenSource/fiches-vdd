@@ -19,7 +19,7 @@
           "children": [
             {
               "type": "text",
-              "text": "L'époux survivant peut-il réclamer une pension alimentaire aux héritiers ?"
+              "text": "L'époux survivant peut-il réclamer une pension alimentaire aux héritiers ?"
             }
           ]
         },
@@ -79,7 +79,7 @@
           "children": [
             {
               "type": "text",
-              "text": "modified 2025-01-20"
+              "text": "modified 2026-12-11"
             }
           ]
         },
@@ -246,7 +246,7 @@
               "children": [
                 {
                   "type": "text",
-                  "text": "L'époux survivant peut-il réclamer une pension alimentaire aux héritiers ?"
+                  "text": "L'époux survivant peut-il réclamer une pension alimentaire aux héritiers ?"
                 }
               ]
             }
@@ -342,8 +342,18 @@
                   "name": "Paragraphe",
                   "children": [
                     {
+                      "type": "element",
+                      "name": "MiseEnEvidence",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Oui"
+                        }
+                      ]
+                    },
+                    {
                       "type": "text",
-                      "text": "Si votre époux ou épouse décède et que vous êtes dans le besoin, vous pouvez, sous conditions, demander une pension alimentaire aux "
+                      "text": ". Si votre époux ou épouse décède et que vous êtes dans le besoin, vous pouvez, sous conditions, demander une pension alimentaire aux "
                     },
                     {
                       "type": "element",
@@ -361,7 +371,7 @@
                     },
                     {
                       "type": "text",
-                      "text": " de sa succession. Si ces derniers refusent de vous l'attribuer, vous pouvez saisir le tribunal judiciaire. La pension alimentaire est prélevée sur la succession du défunt."
+                      "text": " de sa succession. Si ces derniers refusent de vous l'attribuer, vous pouvez saisir le tribunal judiciaire. La pension alimentaire est prélevée sur la succession du défunt. Voici les informations à connaître."
                     }
                   ]
                 }
@@ -387,7 +397,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Quelles sont les conditions pour que l'époux survivant obtienne une pension alimentaire des héritiers ?"
+                          "text": "Quelles sont les conditions pour que l'époux survivant obtienne une pension alimentaire des héritiers ?"
                         }
                       ]
                     }
@@ -413,7 +423,7 @@
                     },
                     {
                       "type": "text",
-                      "text": " suivantes :"
+                      "text": " suivantes :"
                     }
                   ]
                 },
@@ -480,7 +490,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "Le besoin financier ne correspond pas au maintien de votre niveau de vie. Vous devez justifier de réelles"
+                      "text": "Le besoin financier ne correspond pas au maintien de votre niveau de vie. Vous devez justifier de "
                     },
                     {
                       "type": "element",
@@ -488,9 +498,13 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": " difficultés financières."
+                          "text": "réelles difficultés financières"
                         }
                       ]
+                    },
+                    {
+                      "type": "text",
+                      "text": "."
                     }
                   ]
                 },
@@ -514,7 +528,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "si le besoin financier intervient après le décès, vous ne pouvez pas obtenir une pension alimentaire."
+                          "text": "Si le besoin financier intervient après le décès, vous ne pouvez pas obtenir une pension alimentaire."
                         }
                       ]
                     }
@@ -536,9 +550,19 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Comment l'époux survivant doit-il faire pour obtenir une pension alimentaire des héritiers ?"
+                          "text": "Comment l'époux survivant doit-il faire pour obtenir une pension alimentaire ?"
                         }
                       ]
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Vous devez réclamer la pension alimentaire aux héritiers du défunt."
                     }
                   ]
                 },
@@ -572,7 +596,70 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "Vous devez donc réclamer la pension alimentaire aux héritiers du défunt."
+                      "text": "Vous pouvez demander conseil auprès du notaire en charge de la succession."
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "OuSAdresser",
+                  "attributes": {
+                    "ID": "R18478",
+                    "sve": "non",
+                    "type": "Local"
+                  },
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "Titre",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Notaire"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "RessourceWeb",
+                      "attributes": {
+                        "URL": "https://www.notaires.fr/fr/directory"
+                      }
+                    },
+                    {
+                      "type": "element",
+                      "name": "Source",
+                      "attributes": {
+                        "ID": "R64485"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Conseil supérieur du notariat"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Chapitre",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Titre",
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Dans quels délais l'époux survivant peut-il demander une pension alimentaire aux héritiers ?"
+                        }
+                      ]
                     }
                   ]
                 },
@@ -582,7 +669,95 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "La pension alimentaire peut être  :"
+                      "text": "Le délai pour demander la pension est "
+                    },
+                    {
+                      "type": "element",
+                      "name": "MiseEnEvidence",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "d'1 an à partir de la date du décès"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": "."
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "En cas "
+                    },
+                    {
+                      "type": "element",
+                      "name": "LienIntra",
+                      "attributes": {
+                        "LienID": "R12717",
+                        "type": "Définition de glossaire"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "d'indivision"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": " avec les héritiers, le délai se prolonge "
+                    },
+                    {
+                      "type": "element",
+                      "name": "MiseEnEvidence",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "jusqu'à ce que les biens de la succession soient partagés"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": "."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Chapitre",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Titre",
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Le montant de la pension alimentaire versée par les héritiers à l’époux survivant peut-il évoluer ?"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Oui. La pension alimentaire peut être  :"
                     }
                   ]
                 },
@@ -659,96 +834,6 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Dans quels délais l'époux survivant peut-il demander une pension alimentaire aux héritiers ?"
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Le délai pour demander la pension est "
-                    },
-                    {
-                      "type": "element",
-                      "name": "MiseEnEvidence",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "d'1 an à partir de la date du décès."
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Si les héritiers arrêtent de vous verser la pension alimentaire, la demande de reprise du versement doit se faire dans le délai d'1 an à partir de l'interruption."
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "En cas "
-                    },
-                    {
-                      "type": "element",
-                      "name": "LienIntra",
-                      "attributes": {
-                        "LienID": "R12717",
-                        "type": "Définition de glossaire"
-                      },
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "d'indivision"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "text",
-                      "text": " avec les héritiers, le délai se prolonge "
-                    },
-                    {
-                      "type": "element",
-                      "name": "MiseEnEvidence",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "jusqu'à ce que les biens de la succession soient partagés."
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "element",
-              "name": "Chapitre",
-              "children": [
-                {
-                  "type": "element",
-                  "name": "Titre",
-                  "children": [
-                    {
-                      "type": "element",
-                      "name": "Paragraphe",
-                      "children": [
-                        {
-                          "type": "text",
                           "text": "Quel recours a l'époux survivant si les héritiers refusent de lui verser une pension alimentaire ?"
                         }
                       ]
@@ -761,7 +846,26 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "Vous pouvez saisir le tribunal judiciaire de votre lieu de résidence. Le tribunal décidera de vous attribuer ou non une pension et en fixera le montant."
+                      "text": "Vous pouvez "
+                    },
+                    {
+                      "type": "element",
+                      "name": "LienInterne",
+                      "attributes": {
+                        "LienPublication": "F20851",
+                        "type": "Fiche d'information conditionnée",
+                        "audience": "Particuliers"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "saisir le tribunal judiciaire"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": " de votre lieu de résidence. Le tribunal décidera de vous attribuer ou non une pension et en fixera le montant."
                     }
                   ]
                 },
@@ -772,6 +876,32 @@
                     {
                       "type": "text",
                       "text": "Vous n'êtes pas obligé de prendre un avocat."
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "ASavoir",
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "Titre",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "À savoir"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Si les héritiers arrêtent de vous verser la pension alimentaire, la demande de reprise du versement doit se faire dans le délai d'1 an à partir de l'interruption."
+                        }
+                      ]
                     }
                   ]
                 },
@@ -987,6 +1117,57 @@
         },
         {
           "type": "element",
+          "name": "QuiPeutMAider",
+          "attributes": {
+            "ID": "R18478",
+            "sve": "non",
+            "type": "Local"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Notaire"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Complement",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Pour obtenir des informations sur la demande de pension alimentaire aux héritiers"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "RessourceWeb",
+              "attributes": {
+                "URL": "https://www.notaires.fr/fr/directory"
+              }
+            },
+            {
+              "type": "element",
+              "name": "Source",
+              "attributes": {
+                "ID": "R64485"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Conseil supérieur du notariat"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
           "name": "Reference",
           "attributes": {
             "type": "Texte de référence",
@@ -1001,6 +1182,41 @@
                 {
                   "type": "text",
                   "text": "Code civil : article 767"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "PourEnSavoirPlus",
+          "attributes": {
+            "type": "Information pratique",
+            "ID": "R79178",
+            "URL": "https://paris.notaires.fr/fr/actualites/succession-le-droit-du-conjoint-survivant-une-pension-alimentaire",
+            "audience": "Particuliers"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Succession : le droit du conjoint survivant à une pension alimentaire"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Source",
+              "attributes": {
+                "ID": "R30793"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Chambre des Notaires du Grand Paris"
                 }
               ]
             }

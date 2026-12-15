@@ -2932,7 +2932,63 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "Seuils fixés par la Commission européenne à partir desquels les acheteurs publics doivent utiliser une procédure formalisée : 140 000 € pour les marchés de fournitures et services passés par une autorité publique centrale, 216 000 € pour les marchés de fournitures et services passés par les collectivités territoriales et autres acheteurs, 432 000 € pour les marchés passés par une entité adjudicatrice et 5 404 000 € pour les marchés de travaux et concession."
+                      "text": "Seuils fixés par la Commission européenne à partir desquels les acheteurs publics doivent utiliser une procédure formalisée : "
+                    },
+                    {
+                      "type": "element",
+                      "name": "Valeur",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "140 000 €"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": " HT pour les marchés de fournitures et services passés par une autorité publique centrale, "
+                    },
+                    {
+                      "type": "element",
+                      "name": "Valeur",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "216 000 €"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": " HT pour les marchés de fournitures et services passés par les collectivités territoriales et autres acheteurs, "
+                    },
+                    {
+                      "type": "element",
+                      "name": "Valeur",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "432 000 €"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": " HT pour les marchés passés par une entité adjudicatrice et "
+                    },
+                    {
+                      "type": "element",
+                      "name": "Valeur",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "5 404 000 €"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": " HT pour les marchés de travaux et concession."
                     }
                   ]
                 }

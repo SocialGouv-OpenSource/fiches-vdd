@@ -10,7 +10,7 @@
         "ID": "F36151",
         "type": "Fiche Question-réponse conditionnée",
         "xsi:noNamespaceSchemaLocation": "../Schemas/3.4/Publication.xsd",
-        "dateDerniereModificationImportante": "2025-12-31T00:00:00",
+        "dateDerniereModificationImportante": "2026-12-11T00:00:00",
         "spUrl": "https://www.service-public.gouv.fr/particuliers/vosdroits/F36151"
       },
       "children": [
@@ -80,7 +80,7 @@
           "children": [
             {
               "type": "text",
-              "text": "modified 2026-12-04"
+              "text": "modified 2026-12-11"
             }
           ]
         },
@@ -1062,7 +1062,7 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Votre dossier médical partagé (données liées à la prévention, à la santé et à votre suivi médical, documents ajoutés par vous-même ou envoyés par un professionnel ou un établissement de santé, données liées aux médicaments contenues dans le "
+                              "text": "Votre dossier médical partagé (exemples : données liées à la prévention, à la santé et à votre suivi médical, documents ajoutés par vous-même, données liées aux médicaments contenues dans le "
                             },
                             {
                               "type": "element",
@@ -1100,17 +1100,7 @@
                             },
                             {
                               "type": "text",
-                              "text": "...)"
-                            }
-                          ]
-                        },
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "Ce profil est utile en cas de suivi d'un parcours de soins, lors de la prise en charge par un nouveau praticien ou encore en cas d'urgence."
+                              "text": ", volet lié à la santé au travail). Ce profil est utile en cas de suivi d'un parcours de soins, lors de la prise en charge par un nouveau praticien ou encore en cas d'urgence."
                             }
                           ]
                         }
@@ -1733,6 +1723,32 @@
                         {
                           "type": "text",
                           "text": "Vous-même et les professionnels auxquels vous avez autorisé l'accès et les membres de votre équipe de soins peuvent accéder à votre DMP."
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "ASavoir",
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "Titre",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "À savoir"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Le médecin du travail chargé du suivi de votre état de santé peut accéder à votre DMP et l'alimenter avec votre accord explicite (sous la forme d’une validation dans votre espace numérique de santé)."
+                            }
+                          ]
                         }
                       ]
                     },

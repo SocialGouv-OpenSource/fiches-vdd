@@ -12,7 +12,7 @@
         "xsi:noNamespaceSchemaLocation": "../Schemas/3.4/Publication.xsd",
         "dateDerniereModificationImportante": "2024-03-12T00:00:00",
         "spUrl": "https://entreprendre.service-public.gouv.fr/vosdroits/F32189",
-        "profilsPro": "tout"
+        "profilsPro": "tout,societe"
       },
       "children": [
         {
@@ -51,7 +51,7 @@
           "children": [
             {
               "type": "text",
-              "text": "Vous manipulez des denrées alimentaires dans votre activité professionnelle ? On vous explique les règles d'hygiène strictes que vous devez respecter."
+              "text": "Tout professionnel qui manipule des denrées alimentaires dans le cadre de son activité professionnelle doit respecter des règles d'hygiène strictes."
             }
           ]
         },
@@ -121,7 +121,7 @@
           "children": [
             {
               "type": "text",
-              "text": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:32002R0178&from=FR, https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:02004R0852-20090420&qid=1449674405114&from=FRA, https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32004R0853, https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000041985019/, https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000022657498/, https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006071367/LEGISCTA000024266818/#LEGISCTA000035416348, https://www.legifrance.gouv.fr/loda/id/LEGITEXT000021676844/, https://www.legifrance.gouv.fr/loda/id/JORFTEXT000028081402/, https://www.legifrance.gouv.fr/loda/id/JORFTEXT000033203836/, https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049171606, https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049010414"
+              "text": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:32002R0178&from=FR, https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:02004R0852-20090420&qid=1449674405114&from=FRA, https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32004R0853, https://eur-lex.europa.eu/eli/dir/2020/2184/oj?locale=fr, https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000041985019/, https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000022657498/, https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006071367/LEGISCTA000024266818/#LEGISCTA000035416348, https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006071367/LEGISCTA000006183815/#LEGISCTA000021547403, https://www.legifrance.gouv.fr/loda/id/LEGITEXT000021676844/, https://www.legifrance.gouv.fr/loda/id/JORFTEXT000028081402/, https://www.legifrance.gouv.fr/loda/id/JORFTEXT000033203836/, https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049171606, https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049010414"
             }
           ]
         },
@@ -516,7 +516,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "Vous manipulez des denrées alimentaires dans votre activité professionnelle ? On vous explique les règles d'hygiène strictes que vous devez respecter."
+                      "text": "Tout professionnel qui manipule des denrées alimentaires dans le cadre de son activité professionnelle doit respecter des règles d'hygiène strictes."
                     }
                   ]
                 }
@@ -528,6 +528,59 @@
           "type": "element",
           "name": "Texte",
           "children": [
+            {
+              "type": "element",
+              "name": "Paragraphe",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Les règles concernant l’hygiène des acteurs de la branche professionnelle alimentaire sont nombreuses. Elles sont consultables dans les "
+                },
+                {
+                  "type": "element",
+                  "name": "MiseEnEvidence",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "guides"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": " des bonnes pratiques d’hygiène (GBPH) propres à chaque activité. Ces guides sont "
+                },
+                {
+                  "type": "element",
+                  "name": "LienInterne",
+                  "attributes": {
+                    "LienPublication": "R58949",
+                    "type": "Outil de recherche",
+                    "audience": "Professionnels"
+                  },
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "téléchargeables gratuitement"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Paragraphe",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Nous vous présentons ici quelques-unes des principales règles à respecter."
+                }
+              ]
+            },
             {
               "type": "element",
               "name": "Chapitre",
@@ -542,23 +595,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Local, matériel et équipement"
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "TitreFlottant",
-                  "children": [
-                    {
-                      "type": "element",
-                      "name": "Paragraphe",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "Agencement des locaux"
+                          "text": "Guides officiels des bonnes pratiques d'hygiène (GBPH)"
                         }
                       ]
                     }
@@ -570,134 +607,91 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "Vous devez agencer vos locaux en respectant les pratiques suivantes :"
+                      "text": "Des guides officiels sont rédigés par les opérateurs d'une branche professionnelle et sont validés par l'État."
                     }
                   ]
                 },
                 {
                   "type": "element",
-                  "name": "Liste",
-                  "attributes": {
-                    "type": "puce"
-                  },
+                  "name": "Paragraphe",
                   "children": [
                     {
+                      "type": "text",
+                      "text": "Il est "
+                    },
+                    {
                       "type": "element",
-                      "name": "Item",
+                      "name": "MiseEnEvidence",
                       "children": [
                         {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "Séparer les zones de travail sales (plonge, poubelles) et les zones propres (élaboration et stockage)"
-                            }
-                          ]
+                          "type": "text",
+                          "text": "recommandé"
                         }
                       ]
                     },
                     {
+                      "type": "text",
+                      "text": " de consulter le "
+                    },
+                    {
                       "type": "element",
-                      "name": "Item",
+                      "name": "MiseEnEvidence",
                       "children": [
                         {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "Agencer les locaux de manière à faciliter l'entretien régulier"
-                            }
-                          ]
+                          "type": "text",
+                          "text": "guide officiel portant sur les pratiques d'hygiène (GBPH)"
                         }
                       ]
                     },
                     {
-                      "type": "element",
-                      "name": "Item",
-                      "children": [
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "Ne pas avoir à traverser les cuisines ou le commerce pour accéder au local poubelle"
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "Item",
-                      "children": [
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "Prévoir des sanitaires pour le personnel et des sanitaires pour les clients"
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "Item",
-                      "children": [
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "Les sanitaires ne doivent pas donner sur les locaux où sont cuisinés ou stockés les aliments"
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "Item",
-                      "children": [
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "Stocker les produits de nettoyage séparément (placard, local)"
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "Item",
-                      "children": [
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "En cas de vestiaires, les situer à proximité du poste de travail des employés"
-                            }
-                          ]
-                        }
-                      ]
+                      "type": "text",
+                      "text": " correspondant à sa branche professionnelle."
                     }
                   ]
                 },
                 {
                   "type": "element",
-                  "name": "ANoter",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "En effet, des règles spécifiques et des dérogations peuvent s'appliquer à certains secteurs particuliers."
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Ils sont accessibles "
+                    },
+                    {
+                      "type": "element",
+                      "name": "MiseEnEvidence",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "gratuitement"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": " en ligne :"
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "ServiceEnLigne",
+                  "attributes": {
+                    "ID": "R58949",
+                    "URL": "https://agriculture.gouv.fr/liste-des-guides-de-bonnes-pratiques-dhygiene-accessibles-en-ligne",
+                    "audience": "Professionnels",
+                    "type": "Outil de recherche"
+                  },
                   "children": [
                     {
                       "type": "element",
@@ -705,52 +699,20 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "À noter"
+                          "text": "Consulter un guide de bonnes pratiques d'hygiène (GBPH)"
                         }
                       ]
                     },
                     {
                       "type": "element",
-                      "name": "Paragraphe",
+                      "name": "Source",
+                      "attributes": {
+                        "ID": "R54776"
+                      },
                       "children": [
                         {
                           "type": "text",
-                          "text": "Si au moins 25 salariés déjeunent sur le lieu de travail, un "
-                        },
-                        {
-                          "type": "element",
-                          "name": "LienInterne",
-                          "attributes": {
-                            "LienPublication": "F1731",
-                            "type": "Fiche Question-réponse conditionnée",
-                            "audience": "Professionnels"
-                          },
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "local de restauration"
-                            }
-                          ]
-                        },
-                        {
-                          "type": "text",
-                          "text": " doit être mis à leur disposition, avec tables et sièges en quantité suffisante, robinet d'eau potable et frigo."
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "TitreFlottant",
-                  "children": [
-                    {
-                      "type": "element",
-                      "name": "Paragraphe",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "Matériel"
+                          "text": "Ministère chargé de l'agriculture"
                         }
                       ]
                     }
@@ -762,426 +724,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "Les obligations concernant le matériel sont les suivantes :"
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Liste",
-                  "attributes": {
-                    "type": "puce"
-                  },
-                  "children": [
-                    {
-                      "type": "element",
-                      "name": "Item",
-                      "children": [
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "Un bac à graisse est obligatoire."
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "Item",
-                      "children": [
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "Le matériel doit porter l'avis de conformité LERPAC ou NF hygiène alimentaire."
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "Item",
-                      "children": [
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "Il faut privilégier les ustensiles et matériels en inox ou en émail."
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "Item",
-                      "children": [
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "Il faut privilégier le séchage des mains avec du papier jetable (les torchons sont sources à microbes)."
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "Item",
-                      "children": [
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "Les poubelles doivent être fermées avec un couvercle et s'ouvrir avec une pédale."
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Attention",
-                  "children": [
-                    {
-                      "type": "element",
-                      "name": "Titre",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "Attention"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "Paragraphe",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "Les ustensiles et matériel en bois brut sont interdits."
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "TitreFlottant",
-                  "children": [
-                    {
-                      "type": "element",
-                      "name": "Paragraphe",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "Équipement"
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Votre commerce doit être muni des équipements suivants :"
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Liste",
-                  "attributes": {
-                    "type": "puce"
-                  },
-                  "children": [
-                    {
-                      "type": "element",
-                      "name": "Item",
-                      "children": [
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "Système de ventilation qui ne mélange pas l'air des zones propres et celui des zones sales"
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "Item",
-                      "children": [
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "Sanitaires avec cuvette et chasse d'eau, lavabo et savon"
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "Item",
-                      "children": [
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "En cuisine, des lavabos différents pour les mains et pour les légumes"
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "Item",
-                      "children": [
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "Lavabos avec commande non-manuelle (avec détecteur de présence ou commande par la jambe ou le pied)"
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "Item",
-                      "children": [
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "Sèche-mains soit avec air pulsé, soit avec papier jetable"
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "Item",
-                      "children": [
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "Syphon de sol pour évacuer les eaux de lavage"
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "Item",
-                      "children": [
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "Éclairage suffisant"
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "Item",
-                      "children": [
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "Chambre froide avec thermomètre et régulation des températures"
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "Item",
-                      "children": [
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "Vestiaire pour les employés si le travail nécessite une tenue spécifique"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "ANoter",
-                  "children": [
-                    {
-                      "type": "element",
-                      "name": "Titre",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "À noter"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "Paragraphe",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "Des actions de dératisation doivent être régulièrement menées."
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "TitreFlottant",
-                  "children": [
-                    {
-                      "type": "element",
-                      "name": "Paragraphe",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "Règles d'usage du matériel"
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Vous devez respecter les pratiques suivantes liées au matériel :"
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Liste",
-                  "attributes": {
-                    "type": "puce"
-                  },
-                  "children": [
-                    {
-                      "type": "element",
-                      "name": "Item",
-                      "children": [
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "Laver les plans de travail et les ustensiles à chaque service en fin de journée"
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "Item",
-                      "children": [
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "Ne pas poser les marchandises alimentaires à même le sol"
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "Item",
-                      "children": [
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "Ne pas poser d'objet personnel sur les plans de travail (exemple : téléphone)"
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "Item",
-                      "children": [
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "Utiliser des pinces pour le service d'aliments en vrac aux clients"
-                            }
-                          ]
-                        }
-                      ]
+                      "text": "Vous y trouverez par exemple le guide d’hygiène complet pour les restaurateurs traditionnels, celui pour la restauration rapide ainsi que celui pour la livraison de repas."
                     }
                   ]
                 }
@@ -1201,7 +744,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Hygiène alimentaire et hygiène du personnel"
+                          "text": "Hygiène alimentaire : formation obligatoire"
                         }
                       ]
                     }
@@ -1875,7 +1418,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Elle est délivrée par un organisme agréé par le Ministère chargé de l’agriculture."
+                          "text": "Elle est délivrée par un organisme agréé par le ministère chargé de l’agriculture."
                         }
                       ]
                     },
@@ -1956,28 +1499,49 @@
                     },
                     {
                       "type": "element",
-                      "name": "Paragraphe",
+                      "name": "Lien",
                       "children": [
                         {
-                          "type": "text",
-                          "text": "Vous pouvez aussi trouver la liste des organismes dispensant cette formation dans votre région sur le "
+                          "type": "element",
+                          "name": "Titre",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Référence : Code rural et de la pêche maritime : article L233-4"
+                            }
+                          ]
                         },
                         {
                           "type": "element",
                           "name": "LienExterne",
                           "attributes": {
-                            "URL": "https://chlorofil.fr/"
-                          },
+                            "type": "Texte de référence",
+                            "URL": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000022657498/"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Lien",
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "Titre",
                           "children": [
                             {
                               "type": "text",
-                              "text": "site des professionnels de l'enseignement agricole, chlorofil.fr"
+                              "text": "Référence : Arrêté du 12 février 2024 relatif au cahier des charges de la formation spécifique en matière d'hygiène alimentaire adaptée à l'activité des établissements de restauration commerciale"
                             }
                           ]
                         },
                         {
-                          "type": "text",
-                          "text": "."
+                          "type": "element",
+                          "name": "LienExterne",
+                          "attributes": {
+                            "type": "Texte de référence",
+                            "URL": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049171606"
+                          }
                         }
                       ]
                     }
@@ -1997,7 +1561,7 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "La formation HACCP et le « paquet hygiène »"
+                              "text": "Formation HACCP et « paquet hygiène »"
                             }
                           ]
                         }
@@ -2070,16 +1634,6 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Elle s'adresse à toute la filière agroalimentaire."
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "Paragraphe",
-                      "children": [
-                        {
-                          "type": "text",
                           "text": "L'appellation HACCP signifie en anglais "
                         },
                         {
@@ -2107,7 +1661,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Toute personne manipulant des denrées alimentaires doit avoir suivi cette formation."
+                          "text": "Elle s'adresse à toute la filière agroalimentaire. Toute personne manipulant des denrées alimentaires doit avoir suivi cette formation."
                         }
                       ]
                     },
@@ -2163,7 +1717,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Pour vous aider, il est recommandé de consulter un "
+                          "text": "Pour vous aider à organiser une telle formation dans votre établissement, il est recommandé de consulter un "
                         },
                         {
                           "type": "element",
@@ -2177,7 +1731,7 @@
                         },
                         {
                           "type": "text",
-                          "text": ", validé par le ministère chargé de l'agriculture, en vigueur dans votre secteur d'activité. Il est élaboré par des professionnels de votre branche."
+                          "text": ", validé par le ministère chargé de l'Agriculture, en vigueur dans votre secteur d'activité. Il est élaboré par des professionnels de votre branche."
                         }
                       ]
                     },
@@ -2260,258 +1814,10 @@
                           ]
                         }
                       ]
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "SousChapitre",
-                  "children": [
-                    {
-                      "type": "element",
-                      "name": "Titre",
-                      "children": [
-                        {
-                          "type": "element",
-                          "name": "Paragraphe",
-                          "children": [
-                            {
-                              "type": "text",
-                              "text": "Hygiène du personnel"
-                            }
-                          ]
-                        }
-                      ]
                     },
                     {
                       "type": "element",
-                      "name": "Paragraphe",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "Toute personne travaillant en contact avec des aliments doit respecter les pratiques suivantes :"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "Liste",
-                      "attributes": {
-                        "type": "puce"
-                      },
-                      "children": [
-                        {
-                          "type": "element",
-                          "name": "Item",
-                          "children": [
-                            {
-                              "type": "element",
-                              "name": "Paragraphe",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "Porter des vêtements propres"
-                                }
-                              ]
-                            }
-                          ]
-                        },
-                        {
-                          "type": "element",
-                          "name": "Item",
-                          "children": [
-                            {
-                              "type": "element",
-                              "name": "Paragraphe",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "Porter une "
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "MiseEnEvidence",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "coiffe"
-                                    }
-                                  ]
-                                }
-                              ]
-                            }
-                          ]
-                        },
-                        {
-                          "type": "element",
-                          "name": "Item",
-                          "children": [
-                            {
-                              "type": "element",
-                              "name": "Paragraphe",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "Porter des "
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "MiseEnEvidence",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "gants"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "text": " lors de la préparation ou du service des aliments"
-                                }
-                              ]
-                            }
-                          ]
-                        },
-                        {
-                          "type": "element",
-                          "name": "Item",
-                          "children": [
-                            {
-                              "type": "element",
-                              "name": "Paragraphe",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "Jeter et changer souvent de gants"
-                                }
-                              ]
-                            }
-                          ]
-                        },
-                        {
-                          "type": "element",
-                          "name": "Item",
-                          "children": [
-                            {
-                              "type": "element",
-                              "name": "Paragraphe",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "Se "
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "MiseEnEvidence",
-                                  "children": [
-                                    {
-                                      "type": "text",
-                                      "text": "laver les mains"
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "text",
-                                  "text": " est obligatoire dans les cas suivants :"
-                                }
-                              ]
-                            },
-                            {
-                              "type": "element",
-                              "name": "Liste",
-                              "attributes": {
-                                "type": "puce"
-                              },
-                              "children": [
-                                {
-                                  "type": "element",
-                                  "name": "Item",
-                                  "children": [
-                                    {
-                                      "type": "element",
-                                      "name": "Paragraphe",
-                                      "children": [
-                                        {
-                                          "type": "text",
-                                          "text": "Reprise du travail"
-                                        }
-                                      ]
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "Item",
-                                  "children": [
-                                    {
-                                      "type": "element",
-                                      "name": "Paragraphe",
-                                      "children": [
-                                        {
-                                          "type": "text",
-                                          "text": "Sortie des sanitaires"
-                                        }
-                                      ]
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "Item",
-                                  "children": [
-                                    {
-                                      "type": "element",
-                                      "name": "Paragraphe",
-                                      "children": [
-                                        {
-                                          "type": "text",
-                                          "text": "Après manipulation des déchets"
-                                        }
-                                      ]
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "Item",
-                                  "children": [
-                                    {
-                                      "type": "element",
-                                      "name": "Paragraphe",
-                                      "children": [
-                                        {
-                                          "type": "text",
-                                          "text": "Après manipulation de matières premières"
-                                        }
-                                      ]
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "element",
-                                  "name": "Item",
-                                  "children": [
-                                    {
-                                      "type": "element",
-                                      "name": "Paragraphe",
-                                      "children": [
-                                        {
-                                          "type": "text",
-                                          "text": "Avant manipulation de produits laitiers (mayonnaise, beurre, fromage, crème fraîche, etc.)"
-                                        }
-                                      ]
-                                    }
-                                  ]
-                                }
-                              ]
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "Attention",
+                      "name": "Lien",
                       "children": [
                         {
                           "type": "element",
@@ -2519,33 +1825,65 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Attention"
+                              "text": "Référence : Règlement européen n°178/2002 du 28 janvier 2002 sur les prescriptions de la législation alimentaire, l'Autorité européenne de sécurité des aliments, les procédures de sécurité des denrées"
                             }
                           ]
                         },
                         {
                           "type": "element",
-                          "name": "Paragraphe",
+                          "name": "LienExterne",
+                          "attributes": {
+                            "type": "Texte de référence",
+                            "URL": "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:32002R0178&from=FR"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Lien",
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "Titre",
                           "children": [
                             {
                               "type": "text",
-                              "text": "Un employé "
-                            },
-                            {
-                              "type": "element",
-                              "name": "MiseEnEvidence",
-                              "children": [
-                                {
-                                  "type": "text",
-                                  "text": "malade"
-                                }
-                              ]
-                            },
-                            {
-                              "type": "text",
-                              "text": " (grippe ou gastro-entérite) ou blessé avec une plaie n'est pas autorisé à manipuler des denrées alimentaires."
+                              "text": "Référence : Règlement (CE) n°852/2004 du 29 avril 2004 relatif à l'hygiène des denrées alimentaires"
                             }
                           ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "LienExterne",
+                          "attributes": {
+                            "type": "Texte de référence",
+                            "URL": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:02004R0852-20090420&qid=1449674405114&from=FRA"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Lien",
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "Titre",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Référence : Code rural et de la pêche maritime : articles D233-11 à D233-13"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "LienExterne",
+                          "attributes": {
+                            "type": "Texte de référence",
+                            "URL": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006071367/LEGISCTA000024266818/#LEGISCTA000035416348"
+                          }
                         }
                       ]
                     }
@@ -2567,7 +1905,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Alimentation en eau potable"
+                          "text": "Hygiène du personnel"
                         }
                       ]
                     }
@@ -2579,249 +1917,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "L'alimentation en eau potable doit être en quantité suffisante."
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "L'eau non potable ne doit pas être raccordée aux systèmes d'eau potable, ni pouvoir refluer dans ces systèmes."
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "La glace qui entre en contact avec les denrées alimentaires doit être fabriquée à partir d'eau potable."
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Si la glace est destinée à réfrigérer les produits de la mer (entiers), elle doit être fabriquée à partir d'eau propre."
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "La vapeur d'eau pour cuire les aliments doit être issue d'eau propre."
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "element",
-              "name": "Chapitre",
-              "children": [
-                {
-                  "type": "element",
-                  "name": "Titre",
-                  "children": [
-                    {
-                      "type": "element",
-                      "name": "Paragraphe",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "Stockage et conservation des aliments"
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "TitreFlottant",
-                  "children": [
-                    {
-                      "type": "element",
-                      "name": "Paragraphe",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "Chaîne du chaud et du froid"
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "La chaîne du froid (conservation entre 0° et 3°) ne doit jamais être rompue."
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "La température dans les frigos et les chambres froides doit être contrôlée en permanence."
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Le respect de la chaîne du chaud s'impose également : pour la cuisson, les aliments doivent atteindre "
-                    },
-                    {
-                      "type": "element",
-                      "name": "MiseEnEvidence",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "rapidement 63°"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "text",
-                      "text": ". Cette température doit être maintenue stable pendant la cuisson."
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Le refroidissement doit se faire le plus rapidement possible pour atteindre la "
-                    },
-                    {
-                      "type": "element",
-                      "name": "MiseEnEvidence",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "température de 3°"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "text",
-                      "text": "."
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Après refroidissement, les aliments doivent être mis au frigo dès que possible."
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Les matières premières et les produits transformés doivent être conservés dans des frigos différents."
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "TitreFlottant",
-                  "children": [
-                    {
-                      "type": "element",
-                      "name": "Paragraphe",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "Emballage"
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Les matériaux d'emballage doivent être désinfectés."
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Les matières premières doivent être conservées dans des récipients hermétiques."
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "TitreFlottant",
-                  "children": [
-                    {
-                      "type": "element",
-                      "name": "Paragraphe",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "Congélation"
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Les pratiques suivantes sont "
-                    },
-                    {
-                      "type": "element",
-                      "name": "MiseEnEvidence",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "interdites"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "text",
-                      "text": " :"
+                      "text": "Toute personne travaillant en contact avec des aliments doit respecter les pratiques suivantes :"
                     }
                   ]
                 },
@@ -2842,7 +1938,7 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Recongeler un produit déjà décongelé une fois"
+                              "text": "Porter des vêtements propres"
                             }
                           ]
                         }
@@ -2858,7 +1954,17 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Décongeler un produit à l'air libre (il faut le décongeler au frigo)"
+                              "text": "Porter une "
+                            },
+                            {
+                              "type": "element",
+                              "name": "MiseEnEvidence",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "coiffe"
+                                }
+                              ]
                             }
                           ]
                         }
@@ -2874,174 +1980,158 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Congeler une matière première, des restes (en restauration), des produits préemballés à conserver à température positive"
+                              "text": "Porter des "
+                            },
+                            {
+                              "type": "element",
+                              "name": "MiseEnEvidence",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "gants"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " lors de la préparation ou du service des aliments"
                             }
                           ]
                         }
                       ]
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "ANoter",
-                  "children": [
+                    },
                     {
                       "type": "element",
-                      "name": "Titre",
+                      "name": "Item",
                       "children": [
                         {
-                          "type": "text",
-                          "text": "À noter"
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Jeter et changer souvent de gants"
+                            }
+                          ]
                         }
                       ]
                     },
                     {
                       "type": "element",
-                      "name": "Paragraphe",
+                      "name": "Item",
                       "children": [
                         {
-                          "type": "text",
-                          "text": "Les produits venant directement de l'abattoir et les produits frais de la pêche peuvent être congelés."
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "element",
-              "name": "Chapitre",
-              "children": [
-                {
-                  "type": "element",
-                  "name": "Titre",
-                  "children": [
-                    {
-                      "type": "element",
-                      "name": "Paragraphe",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "Déchets"
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Il est "
-                    },
-                    {
-                      "type": "element",
-                      "name": "MiseEnEvidence",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "interdit de détruire des invendus alimentaires"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "text",
-                      "text": ". Ils doivent être valorisés. La réglementation est expliquée dans la "
-                    },
-                    {
-                      "type": "element",
-                      "name": "LienInterne",
-                      "attributes": {
-                        "LienPublication": "F37829",
-                        "type": "Fiche d'information conditionnée",
-                        "audience": "Professionnels"
-                      },
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "fiche dédiée à la gestion des invendus"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "text",
-                      "text": "."
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Les déchets alimentaires doivent être "
-                    },
-                    {
-                      "type": "element",
-                      "name": "LienInterne",
-                      "attributes": {
-                        "LienPublication": "F37782",
-                        "type": "Fiche d'information conditionnée",
-                        "audience": "Professionnels"
-                      },
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "triés à la source en tant que biodéchets"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "text",
-                      "text": "."
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "ASavoir",
-                  "children": [
-                    {
-                      "type": "element",
-                      "name": "Titre",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "À savoir"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "Paragraphe",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "Les entreprises de la restauration et les commerces alimentaires sont soumis à la réglementation générale sur la "
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Se "
+                            },
+                            {
+                              "type": "element",
+                              "name": "MiseEnEvidence",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "laver les mains"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "text": " est obligatoire dans les cas suivants :"
+                            }
+                          ]
                         },
                         {
                           "type": "element",
-                          "name": "LienInterne",
+                          "name": "Liste",
                           "attributes": {
-                            "LienPublication": "F37825",
-                            "type": "Fiche d'information conditionnée",
-                            "audience": "Professionnels"
+                            "type": "puce"
                           },
                           "children": [
                             {
-                              "type": "text",
-                              "text": "gestion des déchets des entreprises"
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Reprise du travail"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Sortie des sanitaires"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Après manipulation des déchets"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Après manipulation de matières premières"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Item",
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Paragraphe",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Avant manipulation de produits laitiers (mayonnaise, beurre, fromage, crème fraîche, etc.)"
+                                    }
+                                  ]
+                                }
+                              ]
                             }
                           ]
-                        },
-                        {
-                          "type": "text",
-                          "text": "."
                         }
                       ]
                     }
@@ -3049,133 +2139,7 @@
                 },
                 {
                   "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Les déchets alimentaires ne doivent pas s'accumuler."
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Les poubelles doivent être vidées très régulièrement."
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Elles doivent comporter un couvercle et s'ouvrir avec une pédale."
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Elles doivent être lavées régulièrement."
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Le "
-                    },
-                    {
-                      "type": "element",
-                      "name": "MiseEnEvidence",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "local"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "text",
-                      "text": " à poubelles doit être "
-                    },
-                    {
-                      "type": "element",
-                      "name": "MiseEnEvidence",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "indépendant"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "text",
-                      "text": " du reste du magasin."
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Le personnel ne doit pas traverser les cuisines ou la salle de service pour aller au local à poubelles."
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Le personnel doit porter un équipement adapté ("
-                    },
-                    {
-                      "type": "element",
-                      "name": "MiseEnEvidence",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "bottes"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "text",
-                      "text": " de sécurité, "
-                    },
-                    {
-                      "type": "element",
-                      "name": "MiseEnEvidence",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "gants"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "text",
-                      "text": ") pour s'y rendre."
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "ANoter",
+                  "name": "Attention",
                   "children": [
                     {
                       "type": "element",
@@ -3183,7 +2147,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "À noter"
+                          "text": "Attention"
                         }
                       ]
                     },
@@ -3193,7 +2157,21 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Les boucheries doivent faire appel à un équarrisseur pour éliminer les déchets issus de la préparation des viandes, les huiles de fritures doivent être collectées par un organisme agréé."
+                          "text": "Un employé "
+                        },
+                        {
+                          "type": "element",
+                          "name": "MiseEnEvidence",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "malade"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": " (grippe ou gastro-entérite) ou blessé avec une plaie n'est pas autorisé à manipuler des denrées alimentaires."
                         }
                       ]
                     }
@@ -3215,7 +2193,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Déclaration sanitaire obligatoire"
+                          "text": "Déclaration sanitaire obligatoire pour les denrées animales"
                         }
                       ]
                     }
@@ -3654,6 +2632,1506 @@
                       "children": [
                         {
                           "type": "text",
+                          "text": "Local, matériel et équipement"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "SousChapitre",
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "Titre",
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Agencement des locaux"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Les locaux doivent respecter les agencements suivants :"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Liste",
+                      "attributes": {
+                        "type": "puce"
+                      },
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "Item",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Séparer les zones de travail sales (plonge, poubelles) et les zones propres (élaboration et stockage)"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Item",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Agencer les locaux de manière à faciliter l'entretien régulier"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Item",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Prévoir des sols, murs et plafonds faciles à nettoyer et à désinfecter"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Item",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Ne pas avoir à traverser les cuisines ou le commerce pour accéder au local poubelle"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Item",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Prévoir des sanitaires pour le personnel et des sanitaires pour les clients"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Item",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Les sanitaires ne doivent pas donner sur les locaux où sont cuisinés ou stockés les aliments"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Item",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Stocker les produits de nettoyage séparément (placard, local)"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Item",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "En cas de vestiaires, les situer à proximité du poste de travail des employés."
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "SousChapitre",
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "Titre",
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Matériel"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Les obligations concernant le matériel sont les suivantes :"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Liste",
+                      "attributes": {
+                        "type": "puce"
+                      },
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "Item",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Un bac à graisse est obligatoire"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Item",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Le matériel doit porter l'avis de conformité LERPAC ou NF hygiène alimentaire"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Item",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Il faut privilégier les ustensiles et matériels en inox ou en émail"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Item",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Il faut privilégier le séchage des mains avec du papier jetable"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Item",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Les poubelles doivent être fermées avec un couvercle et s'ouvrir avec une pédale."
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "ASavoir",
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "Titre",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "À savoir"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Les ustensiles et matériel en bois brut sont interdits."
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "SousChapitre",
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "Titre",
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Règles d'usage du matériel"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Les pratiques suivantes liées au matériel doivent être respectées :"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Liste",
+                      "attributes": {
+                        "type": "puce"
+                      },
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "Item",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Laver les plans de travail et les ustensiles à chaque fin de service"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Item",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Ne pas poser les marchandises alimentaires à même le sol"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Item",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Ne pas poser d'objet personnel sur les plans de travail (exemple : téléphone)"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Item",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Utiliser des pinces pour le service d'aliments en vrac."
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "SousChapitre",
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "Titre",
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Équipement"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Le lieu de travail doit être muni des équipements suivants :"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Liste",
+                      "attributes": {
+                        "type": "puce"
+                      },
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "Item",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Système de ventilation qui ne mélange pas l'air des zones propres et celui des zones sales"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Item",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Sanitaires avec cuvette et chasse d'eau, lavabo et savon"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Item",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "En cuisine, des lavabos différents pour les mains et pour les légumes"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Item",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Lavabos avec commande non-manuelle (avec détecteur de présence ou commande par la jambe ou le pied)"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Item",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Sèche-mains soit avec air pulsé, soit avec papier jetable"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Item",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Syphon de sol pour évacuer les eaux de lavage"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Item",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Éclairage suffisant"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Item",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Chambre froide avec thermomètre et régulation des températures."
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Chapitre",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Titre",
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Alimentation en eau potable"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "L'alimentation en eau potable doit être en quantité suffisante."
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "L'eau non potable ne doit pas être raccordée aux systèmes d'eau potable, ni pouvoir refluer dans ces systèmes."
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "La glace qui entre en contact avec les denrées alimentaires doit être fabriquée à partir d'eau potable."
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Si la glace est destinée à réfrigérer les produits de la mer (entiers), elle doit être fabriquée à partir d'"
+                    },
+                    {
+                      "type": "element",
+                      "name": "LienIntra",
+                      "attributes": {
+                        "LienID": "R75262",
+                        "type": "Définition de glossaire"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "eau propre"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": "."
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "La vapeur d'eau pour cuire les aliments doit être issue d'eau propre."
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Lien",
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "Titre",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Référence : Directive 2020/2184/UE du Parlement européen et du Conseil du 16 décembre 2020 relative à la qualité des eaux destinées à la consommation humaine (refonte)"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "LienExterne",
+                      "attributes": {
+                        "type": "Texte de référence",
+                        "URL": "https://eur-lex.europa.eu/eli/dir/2020/2184/oj?locale=fr"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Lien",
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "Titre",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Référence : Décret n° 2024-33 du 24 janvier 2024 relatif aux eaux réutilisées dans les entreprises du secteur alimentaire et portant diverses dispositions relatives à la sécurité sanitaire des eaux destinées à la consommation humaine"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "LienExterne",
+                      "attributes": {
+                        "type": "Texte de référence",
+                        "URL": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049010414"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Chapitre",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Titre",
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Stockage et conservation des aliments"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "SousChapitre",
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "Titre",
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Chaîne du chaud et du froid"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "La chaîne du froid (conservation entre 0° et 3°) ne doit jamais être rompue."
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "La température dans les frigos et les chambres froides doit être contrôlée en permanence."
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Le respect de la chaîne du chaud s'impose également : pour la cuisson, les aliments doivent atteindre "
+                        },
+                        {
+                          "type": "element",
+                          "name": "MiseEnEvidence",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "rapidement 63°"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": ". Cette température doit être maintenue stable pendant la cuisson."
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Le refroidissement doit se faire le plus rapidement possible pour atteindre la "
+                        },
+                        {
+                          "type": "element",
+                          "name": "MiseEnEvidence",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "température de 3°"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": "."
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Après refroidissement, les aliments doivent être mis au frigo dès que possible."
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Les matières premières et les produits transformés doivent être conservés dans des frigos différents."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "SousChapitre",
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "Titre",
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Congélation"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Les pratiques suivantes sont "
+                        },
+                        {
+                          "type": "element",
+                          "name": "MiseEnEvidence",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "interdites"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": " :"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Liste",
+                      "attributes": {
+                        "type": "puce"
+                      },
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "Item",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Recongeler un produit déjà décongelé une fois"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Item",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Décongeler un produit à l'air libre (il faut le décongeler au frigo)"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Item",
+                          "children": [
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Congeler une matière première, des restes (en restauration), des produits préemballés à conserver à température positive"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "ANoter",
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "Titre",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "À noter"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Les produits venant directement de l'abattoir et les produits frais de la pêche peuvent être congelés."
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Pour en savoir plus sur la "
+                        },
+                        {
+                          "type": "element",
+                          "name": "MiseEnEvidence",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "réglementation"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": " de la chaîne du "
+                        },
+                        {
+                          "type": "element",
+                          "name": "MiseEnEvidence",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "froid"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": " il est possible de consulter la page suivante du ministère de l’agriculture :"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "PourEnSavoirPlus",
+                      "attributes": {
+                        "type": "Information pratique",
+                        "ID": "R75271",
+                        "URL": "https://agriculture.gouv.fr/securite-sanitaire-des-aliments-tout-sur-la-chaine-du-froid",
+                        "audience": "Professionnels"
+                      },
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "Titre",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Sécurité sanitaire des aliments : tout sur la chaîne du froid"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "element",
+                          "name": "Source",
+                          "attributes": {
+                            "ID": "R54776"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Ministère chargé de l'agriculture"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "SousChapitre",
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "Titre",
+                      "children": [
+                        {
+                          "type": "element",
+                          "name": "Paragraphe",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Emballage"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Les matériaux d'emballage doivent être désinfectés."
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Les matières premières doivent être conservées dans des récipients hermétiques."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Chapitre",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Titre",
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Déchets"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Il est "
+                    },
+                    {
+                      "type": "element",
+                      "name": "MiseEnEvidence",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "interdit de détruire des invendus alimentaires"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": ". Ils doivent être "
+                    },
+                    {
+                      "type": "element",
+                      "name": "MiseEnEvidence",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "valorisés"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": "."
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Pour en savoir plus sur cette obligation, il est possible de consulter notre page dédiée à la "
+                    },
+                    {
+                      "type": "element",
+                      "name": "LienInterne",
+                      "attributes": {
+                        "LienPublication": "F37829",
+                        "type": "Fiche d'information conditionnée",
+                        "audience": "Professionnels"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "gestion des invendus"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": "."
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Les déchets alimentaires doivent être "
+                    },
+                    {
+                      "type": "element",
+                      "name": "MiseEnEvidence",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "triés à la source"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": " en tant que "
+                    },
+                    {
+                      "type": "element",
+                      "name": "LienIntra",
+                      "attributes": {
+                        "LienID": "R67003",
+                        "type": "Définition de glossaire"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "biodéchets"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": ". De même, il est possible de consulter notre contenu dédié "
+                    },
+                    {
+                      "type": "element",
+                      "name": "LienInterne",
+                      "attributes": {
+                        "LienPublication": "F37782",
+                        "type": "Fiche d'information conditionnée",
+                        "audience": "Professionnels"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "au tri à la source"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": "."
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Les déchets alimentaires ne doivent pas s'accumuler."
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Les "
+                    },
+                    {
+                      "type": "element",
+                      "name": "MiseEnEvidence",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "poubelles"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": " doivent être vidées très régulièrement. Elles doivent comporter un couvercle et s'ouvrir avec une pédale. Elles doivent être lavées régulièrement."
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Le "
+                    },
+                    {
+                      "type": "element",
+                      "name": "MiseEnEvidence",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "local"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": " à poubelles doit être "
+                    },
+                    {
+                      "type": "element",
+                      "name": "MiseEnEvidence",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "indépendant"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": " du reste de l’établissement. Le personnel ne doit pas traverser les cuisines ou la salle de service pour aller au local à poubelles. Il doit porter un équipement adapté ("
+                    },
+                    {
+                      "type": "element",
+                      "name": "MiseEnEvidence",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "bottes"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": " de sécurité, "
+                    },
+                    {
+                      "type": "element",
+                      "name": "MiseEnEvidence",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "gants"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": ") pour s'y rendre."
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "ANoter",
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "Titre",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "À noter"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Les boucheries doivent faire appel à un équarrisseur pour éliminer les déchets issus de la préparation des viandes. Les huiles de fritures doivent être collectées par un organisme agréé."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Les entreprises de la restauration et les commerces alimentaires sont soumis à la réglementation générale sur la gestion des déchets des entreprises. On vous explique dans notre "
+                    },
+                    {
+                      "type": "element",
+                      "name": "LienInterne",
+                      "attributes": {
+                        "LienPublication": "F37825",
+                        "type": "Fiche d'information conditionnée",
+                        "audience": "Professionnels"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "page dédiée, tout ce qu’il faut savoir pour"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "LienInterne",
+                      "attributes": {
+                        "LienPublication": "F37825",
+                        "type": "Fiche d'information conditionnée",
+                        "audience": "Professionnels"
+                      },
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "mettre en place la gestion des déchets."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Lien",
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "Titre",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Référence : Code rural et de la pêche maritime : articles L226-1 à L226-9"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "LienExterne",
+                      "attributes": {
+                        "type": "Texte de référence",
+                        "URL": "https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006152404"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Lien",
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "Titre",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Référence : Code de l'environnement : article L541-2"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "LienExterne",
+                      "attributes": {
+                        "type": "Texte de référence",
+                        "URL": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000023268608"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Chapitre",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Titre",
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "Paragraphe",
+                      "children": [
+                        {
+                          "type": "text",
                           "text": "Visite de contrôle sanitaire"
                         }
                       ]
@@ -3732,7 +4210,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "text": "En cas de contrôle sanitaire, vous devez pouvoir présenter tous les "
+                      "text": "En cas de contrôle sanitaire, le gérant doit pouvoir présenter tous les "
                     },
                     {
                       "type": "element",
@@ -3943,7 +4421,7 @@
                           "children": [
                             {
                               "type": "text",
-                              "text": "Fiches d'actions de corrections des problèmes (quoi, quand, comment ?)"
+                              "text": "Fiches d'actions de corrections des problèmes (quoi, quand, comment ?)."
                             }
                           ]
                         }
@@ -3953,7 +4431,17 @@
                 },
                 {
                   "type": "element",
-                  "name": "Attention",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "En cas d'infraction aux règles d'hygiène constatée lors d'un contrôle, les sanctions vont de l'avertissement (infraction bénigne), jusqu'au procès-verbal et à la fermeture de l'établissement (mise en danger de la santé des consommateurs)."
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "ANoter",
                   "children": [
                     {
                       "type": "element",
@@ -3961,7 +4449,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Attention"
+                          "text": "À noter"
                         }
                       ]
                     },
@@ -3971,9 +4459,66 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "En cas d'infraction aux règles d'hygiène constatée lors d'un contrôle, les sanctions vont de l'avertissement (infraction bénigne), jusqu'au procès-verbal et à la fermeture de l'établissement (mise en danger de la santé des consommateurs)."
+                          "text": "La base de données "
+                        },
+                        {
+                          "type": "element",
+                          "name": "LienInterne",
+                          "attributes": {
+                            "LienPublication": "F34201",
+                            "type": "Fiche Question-réponse conditionnée",
+                            "audience": "Particuliers"
+                          },
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": "Alim'confiance"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": " donne les résultats des"
+                        },
+                        {
+                          "type": "element",
+                          "name": "MiseEnEvidence",
+                          "children": [
+                            {
+                              "type": "text",
+                              "text": " contrôles sanitaires"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "text": " du secteur alimentaire (restaurants, boucheries, etc.)."
                         }
                       ]
+                    }
+                  ]
+                },
+                {
+                  "type": "element",
+                  "name": "Lien",
+                  "children": [
+                    {
+                      "type": "element",
+                      "name": "Titre",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Référence : Code rural et de la pêche maritime : articles R231-1-1 à D231-3-7"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "element",
+                      "name": "LienExterne",
+                      "attributes": {
+                        "type": "Texte de référence",
+                        "URL": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006071367/LEGISCTA000006183815/#LEGISCTA000021547403"
+                      }
                     }
                   ]
                 }
@@ -4055,145 +4600,6 @@
                     {
                       "type": "text",
                       "text": " et peut régler le problème avant un éventuel contrôle sanitaire."
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "element",
-              "name": "Chapitre",
-              "children": [
-                {
-                  "type": "element",
-                  "name": "Titre",
-                  "children": [
-                    {
-                      "type": "element",
-                      "name": "Paragraphe",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "Guides officiels des bonnes pratiques d'hygiène (GBPH)"
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Des guides officiels sont rédigés par les opérateurs d'une branche professionnelle et sont validés par l'État."
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Il est "
-                    },
-                    {
-                      "type": "element",
-                      "name": "MiseEnEvidence",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "recommandé"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "text",
-                      "text": " de consulter le "
-                    },
-                    {
-                      "type": "element",
-                      "name": "MiseEnEvidence",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "guide officiel portant sur les pratiques d'hygiène (GBPH)"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "text",
-                      "text": " correspondant à votre branche professionnelle."
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "En effet, des règles spécifiques et des dérogations peuvent s'appliquer à certains secteurs particuliers."
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "Paragraphe",
-                  "children": [
-                    {
-                      "type": "text",
-                      "text": "Vous pouvez y accéder "
-                    },
-                    {
-                      "type": "element",
-                      "name": "MiseEnEvidence",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "gratuitement"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "text",
-                      "text": " en ligne :"
-                    }
-                  ]
-                },
-                {
-                  "type": "element",
-                  "name": "ServiceEnLigne",
-                  "attributes": {
-                    "ID": "R58949",
-                    "URL": "https://agriculture.gouv.fr/liste-des-guides-de-bonnes-pratiques-dhygiene-accessibles-en-ligne",
-                    "audience": "Professionnels",
-                    "type": "Outil de recherche"
-                  },
-                  "children": [
-                    {
-                      "type": "element",
-                      "name": "Titre",
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "Consulter un guide de bonnes pratiques d'hygiène (GBPH)"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "element",
-                      "name": "Source",
-                      "attributes": {
-                        "ID": "R54776"
-                      },
-                      "children": [
-                        {
-                          "type": "text",
-                          "text": "Ministère chargé de l'agriculture"
-                        }
-                      ]
                     }
                   ]
                 }
@@ -4491,6 +4897,27 @@
           "name": "Reference",
           "attributes": {
             "type": "Texte de référence",
+            "URL": "https://eur-lex.europa.eu/eli/dir/2020/2184/oj?locale=fr",
+            "ID": "R75266"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Directive 2020/2184/UE du Parlement européen et du Conseil du 16 décembre 2020 relative à la qualité des eaux destinées à la consommation humaine (refonte)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Reference",
+          "attributes": {
+            "type": "Texte de référence",
             "URL": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000041985019/",
             "ID": "R43936"
           },
@@ -4574,6 +5001,37 @@
                 {
                   "type": "text",
                   "text": "Formation hygiène alimentaire dans la restauration commerciale"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Reference",
+          "attributes": {
+            "type": "Texte de référence",
+            "URL": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006071367/LEGISCTA000006183815/#LEGISCTA000021547403",
+            "ID": "R75270"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Code rural et de la pêche maritime : articles R231-1-1 à D231-3-7"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Complement",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Contrôle sanitaire"
                 }
               ]
             }
@@ -4973,6 +5431,41 @@
           "name": "PourEnSavoirPlus",
           "attributes": {
             "type": "Information pratique",
+            "ID": "R75271",
+            "URL": "https://agriculture.gouv.fr/securite-sanitaire-des-aliments-tout-sur-la-chaine-du-froid",
+            "audience": "Professionnels"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Sécurité sanitaire des aliments : tout sur la chaîne du froid"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Source",
+              "attributes": {
+                "ID": "R54776"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Ministère chargé de l'agriculture"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "PourEnSavoirPlus",
+          "attributes": {
+            "type": "Information pratique",
             "ID": "R68139",
             "URL": "https://chlorofil.fr/",
             "audience": "Professionnels"
@@ -5005,6 +5498,76 @@
         },
         {
           "type": "element",
+          "name": "Definition",
+          "attributes": {
+            "ID": "R75262"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Eau propre"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Texte",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Eau de mer propre et eau douce d'une qualité similaire"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "Definition",
+          "attributes": {
+            "ID": "R67003"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Biodéchets"
+                }
+              ]
+            },
+            {
+              "type": "element",
+              "name": "Texte",
+              "children": [
+                {
+                  "type": "element",
+                  "name": "Paragraphe",
+                  "children": [
+                    {
+                      "type": "text",
+                      "text": "Déchets non dangereux biodégradables de jardin ou de parc, les déchets alimentaires ou de cuisine provenant des ménages, des bureaux, des restaurants, du commerce de gros, des cantines, des traiteurs ou des magasins de vente au détail, ainsi que les déchets comparables provenant des usines de transformation de denrées alimentaires."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
           "name": "QuestionReponse",
           "attributes": {
             "ID": "F34201",
@@ -5018,6 +5581,26 @@
                 {
                   "type": "text",
                   "text": "Où consulter les résultats des contrôles sanitaires des établissements alimentaires ?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "element",
+          "name": "QuestionReponse",
+          "attributes": {
+            "ID": "F1731",
+            "audience": "Professionnels"
+          },
+          "children": [
+            {
+              "type": "element",
+              "name": "Titre",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Un employeur doit-il aménager un espace pour la pause déjeuner des salariés ?"
                 }
               ]
             }

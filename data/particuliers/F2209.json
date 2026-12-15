@@ -3118,6 +3118,51 @@
                                   ]
                                 }
                               ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Vous pouvez utiliser un simulateur pour vérifier si vos documents étrangers doivent être légalisés ou apostillés :"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "ServiceEnLigne",
+                              "attributes": {
+                                "ID": "R79743",
+                                "URL": "https://www.service-public.gouv.fr/simulateur/calcul/documentAuthentifieParLegalisationOuApostille",
+                                "audience": "Particuliers",
+                                "type": "Simulateur"
+                              },
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Titre",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Vérifier si un document étranger doit être authentifié par une légalisation ou une apostille"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "element",
+                                  "name": "Source",
+                                  "attributes": {
+                                    "ID": "R30608"
+                                  },
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Direction de l'information légale et administrative (Dila) - Premier ministre"
+                                    }
+                                  ]
+                                }
+                              ]
                             }
                           ]
                         },
@@ -3857,6 +3902,9 @@
                     {
                       "type": "element",
                       "name": "Chapitre",
+                      "attributes": {
+                        "type": "important"
+                      },
                       "children": [
                         {
                           "type": "element",
@@ -4717,6 +4765,9 @@
                         {
                           "type": "element",
                           "name": "SousChapitre",
+                          "attributes": {
+                            "type": "important"
+                          },
                           "children": [
                             {
                               "type": "element",
@@ -5574,6 +5625,51 @@
                                   ]
                                 }
                               ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Vous pouvez utiliser un simulateur pour vérifier si vos documents étrangers doivent être légalisés ou apostillés :"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "ServiceEnLigne",
+                              "attributes": {
+                                "ID": "R79743",
+                                "URL": "https://www.service-public.gouv.fr/simulateur/calcul/documentAuthentifieParLegalisationOuApostille",
+                                "audience": "Particuliers",
+                                "type": "Simulateur"
+                              },
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Titre",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Vérifier si un document étranger doit être authentifié par une légalisation ou une apostille"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "element",
+                                  "name": "Source",
+                                  "attributes": {
+                                    "ID": "R30608"
+                                  },
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Direction de l'information légale et administrative (Dila) - Premier ministre"
+                                    }
+                                  ]
+                                }
+                              ]
                             }
                           ]
                         },
@@ -6313,6 +6409,9 @@
                     {
                       "type": "element",
                       "name": "Chapitre",
+                      "attributes": {
+                        "type": "important"
+                      },
                       "children": [
                         {
                           "type": "element",
@@ -8886,6 +8985,51 @@
                                   ]
                                 }
                               ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Vous pouvez utiliser un simulateur pour vérifier si vos documents étrangers doivent être légalisés ou apostillés :"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "ServiceEnLigne",
+                              "attributes": {
+                                "ID": "R79743",
+                                "URL": "https://www.service-public.gouv.fr/simulateur/calcul/documentAuthentifieParLegalisationOuApostille",
+                                "audience": "Particuliers",
+                                "type": "Simulateur"
+                              },
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Titre",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Vérifier si un document étranger doit être authentifié par une légalisation ou une apostille"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "element",
+                                  "name": "Source",
+                                  "attributes": {
+                                    "ID": "R30608"
+                                  },
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Direction de l'information légale et administrative (Dila) - Premier ministre"
+                                    }
+                                  ]
+                                }
+                              ]
                             }
                           ]
                         },
@@ -9351,6 +9495,9 @@
                     {
                       "type": "element",
                       "name": "Chapitre",
+                      "attributes": {
+                        "type": "important"
+                      },
                       "children": [
                         {
                           "type": "element",
@@ -10189,6 +10336,9 @@
                         {
                           "type": "element",
                           "name": "SousChapitre",
+                          "attributes": {
+                            "type": "important"
+                          },
                           "children": [
                             {
                               "type": "element",
@@ -10723,6 +10873,51 @@
                                     {
                                       "type": "text",
                                       "text": "."
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Vous pouvez utiliser un simulateur pour vérifier si vos documents étrangers doivent être légalisés ou apostillés :"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "ServiceEnLigne",
+                              "attributes": {
+                                "ID": "R79743",
+                                "URL": "https://www.service-public.gouv.fr/simulateur/calcul/documentAuthentifieParLegalisationOuApostille",
+                                "audience": "Particuliers",
+                                "type": "Simulateur"
+                              },
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Titre",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Vérifier si un document étranger doit être authentifié par une légalisation ou une apostille"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "element",
+                                  "name": "Source",
+                                  "attributes": {
+                                    "ID": "R30608"
+                                  },
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Direction de l'information légale et administrative (Dila) - Premier ministre"
                                     }
                                   ]
                                 }
@@ -11437,6 +11632,9 @@
                     {
                       "type": "element",
                       "name": "Chapitre",
+                      "attributes": {
+                        "type": "important"
+                      },
                       "children": [
                         {
                           "type": "element",
@@ -13390,6 +13588,9 @@
                         {
                           "type": "element",
                           "name": "SousChapitre",
+                          "attributes": {
+                            "type": "important"
+                          },
                           "children": [
                             {
                               "type": "element",
@@ -14396,6 +14597,51 @@
                                   ]
                                 }
                               ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Vous pouvez utiliser un simulateur pour vérifier si vos documents étrangers doivent être légalisés ou apostillés :"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "ServiceEnLigne",
+                              "attributes": {
+                                "ID": "R79743",
+                                "URL": "https://www.service-public.gouv.fr/simulateur/calcul/documentAuthentifieParLegalisationOuApostille",
+                                "audience": "Particuliers",
+                                "type": "Simulateur"
+                              },
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Titre",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Vérifier si un document étranger doit être authentifié par une légalisation ou une apostille"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "element",
+                                  "name": "Source",
+                                  "attributes": {
+                                    "ID": "R30608"
+                                  },
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Direction de l'information légale et administrative (Dila) - Premier ministre"
+                                    }
+                                  ]
+                                }
+                              ]
                             }
                           ]
                         },
@@ -15051,6 +15297,9 @@
                     {
                       "type": "element",
                       "name": "Chapitre",
+                      "attributes": {
+                        "type": "important"
+                      },
                       "children": [
                         {
                           "type": "element",
@@ -16067,6 +16316,9 @@
                         {
                           "type": "element",
                           "name": "SousChapitre",
+                          "attributes": {
+                            "type": "important"
+                          },
                           "children": [
                             {
                               "type": "element",
@@ -16521,6 +16773,51 @@
                                     {
                                       "type": "text",
                                       "text": "."
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Vous pouvez utiliser un simulateur pour vérifier si vos documents étrangers doivent être légalisés ou apostillés :"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "ServiceEnLigne",
+                              "attributes": {
+                                "ID": "R79743",
+                                "URL": "https://www.service-public.gouv.fr/simulateur/calcul/documentAuthentifieParLegalisationOuApostille",
+                                "audience": "Particuliers",
+                                "type": "Simulateur"
+                              },
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Titre",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Vérifier si un document étranger doit être authentifié par une légalisation ou une apostille"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "element",
+                                  "name": "Source",
+                                  "attributes": {
+                                    "ID": "R30608"
+                                  },
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Direction de l'information légale et administrative (Dila) - Premier ministre"
                                     }
                                   ]
                                 }
@@ -17180,6 +17477,9 @@
                     {
                       "type": "element",
                       "name": "Chapitre",
+                      "attributes": {
+                        "type": "important"
+                      },
                       "children": [
                         {
                           "type": "element",
@@ -17458,6 +17758,9 @@
                     {
                       "type": "element",
                       "name": "Chapitre",
+                      "attributes": {
+                        "type": "important"
+                      },
                       "children": [
                         {
                           "type": "element",
@@ -19342,6 +19645,51 @@
                                   ]
                                 }
                               ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Vous pouvez utiliser un simulateur pour vérifier si vos documents étrangers doivent être légalisés ou apostillés :"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "ServiceEnLigne",
+                              "attributes": {
+                                "ID": "R79743",
+                                "URL": "https://www.service-public.gouv.fr/simulateur/calcul/documentAuthentifieParLegalisationOuApostille",
+                                "audience": "Particuliers",
+                                "type": "Simulateur"
+                              },
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Titre",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Vérifier si un document étranger doit être authentifié par une légalisation ou une apostille"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "element",
+                                  "name": "Source",
+                                  "attributes": {
+                                    "ID": "R30608"
+                                  },
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Direction de l'information légale et administrative (Dila) - Premier ministre"
+                                    }
+                                  ]
+                                }
+                              ]
                             }
                           ]
                         },
@@ -20106,6 +20454,9 @@
                     {
                       "type": "element",
                       "name": "Chapitre",
+                      "attributes": {
+                        "type": "important"
+                      },
                       "children": [
                         {
                           "type": "element",
@@ -21095,6 +21446,9 @@
                         {
                           "type": "element",
                           "name": "SousChapitre",
+                          "attributes": {
+                            "type": "important"
+                          },
                           "children": [
                             {
                               "type": "element",
@@ -21744,6 +22098,51 @@
                                   ]
                                 }
                               ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Vous pouvez utiliser un simulateur pour vérifier si vos documents étrangers doivent être légalisés ou apostillés :"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "ServiceEnLigne",
+                              "attributes": {
+                                "ID": "R79743",
+                                "URL": "https://www.service-public.gouv.fr/simulateur/calcul/documentAuthentifieParLegalisationOuApostille",
+                                "audience": "Particuliers",
+                                "type": "Simulateur"
+                              },
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Titre",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Vérifier si un document étranger doit être authentifié par une légalisation ou une apostille"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "element",
+                                  "name": "Source",
+                                  "attributes": {
+                                    "ID": "R30608"
+                                  },
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Direction de l'information légale et administrative (Dila) - Premier ministre"
+                                    }
+                                  ]
+                                }
+                              ]
                             }
                           ]
                         },
@@ -22213,6 +22612,9 @@
                     {
                       "type": "element",
                       "name": "Chapitre",
+                      "attributes": {
+                        "type": "important"
+                      },
                       "children": [
                         {
                           "type": "element",
@@ -23243,6 +23645,9 @@
                         {
                           "type": "element",
                           "name": "SousChapitre",
+                          "attributes": {
+                            "type": "important"
+                          },
                           "children": [
                             {
                               "type": "element",
@@ -23755,6 +24160,51 @@
                                   ]
                                 }
                               ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Vous pouvez utiliser un simulateur pour vérifier si vos documents étrangers doivent être légalisés ou apostillés :"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "ServiceEnLigne",
+                              "attributes": {
+                                "ID": "R79743",
+                                "URL": "https://www.service-public.gouv.fr/simulateur/calcul/documentAuthentifieParLegalisationOuApostille",
+                                "audience": "Particuliers",
+                                "type": "Simulateur"
+                              },
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Titre",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Vérifier si un document étranger doit être authentifié par une légalisation ou une apostille"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "element",
+                                  "name": "Source",
+                                  "attributes": {
+                                    "ID": "R30608"
+                                  },
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Direction de l'information légale et administrative (Dila) - Premier ministre"
+                                    }
+                                  ]
+                                }
+                              ]
                             }
                           ]
                         },
@@ -24259,6 +24709,9 @@
                     {
                       "type": "element",
                       "name": "Chapitre",
+                      "attributes": {
+                        "type": "important"
+                      },
                       "children": [
                         {
                           "type": "element",
@@ -25339,6 +25792,9 @@
                         {
                           "type": "element",
                           "name": "SousChapitre",
+                          "attributes": {
+                            "type": "important"
+                          },
                           "children": [
                             {
                               "type": "element",
@@ -26302,6 +26758,51 @@
                                   ]
                                 }
                               ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Vous pouvez utiliser un simulateur pour vérifier si vos documents étrangers doivent être légalisés ou apostillés :"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "ServiceEnLigne",
+                              "attributes": {
+                                "ID": "R79743",
+                                "URL": "https://www.service-public.gouv.fr/simulateur/calcul/documentAuthentifieParLegalisationOuApostille",
+                                "audience": "Particuliers",
+                                "type": "Simulateur"
+                              },
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Titre",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Vérifier si un document étranger doit être authentifié par une légalisation ou une apostille"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "element",
+                                  "name": "Source",
+                                  "attributes": {
+                                    "ID": "R30608"
+                                  },
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Direction de l'information légale et administrative (Dila) - Premier ministre"
+                                    }
+                                  ]
+                                }
+                              ]
                             }
                           ]
                         },
@@ -27041,6 +27542,9 @@
                     {
                       "type": "element",
                       "name": "Chapitre",
+                      "attributes": {
+                        "type": "important"
+                      },
                       "children": [
                         {
                           "type": "element",
@@ -28014,6 +28518,9 @@
                         {
                           "type": "element",
                           "name": "SousChapitre",
+                          "attributes": {
+                            "type": "important"
+                          },
                           "children": [
                             {
                               "type": "element",
@@ -29152,6 +29659,51 @@
                                   ]
                                 }
                               ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Vous pouvez utiliser un simulateur pour vérifier si vos documents étrangers doivent être légalisés ou apostillés :"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "ServiceEnLigne",
+                              "attributes": {
+                                "ID": "R79743",
+                                "URL": "https://www.service-public.gouv.fr/simulateur/calcul/documentAuthentifieParLegalisationOuApostille",
+                                "audience": "Particuliers",
+                                "type": "Simulateur"
+                              },
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Titre",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Vérifier si un document étranger doit être authentifié par une légalisation ou une apostille"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "element",
+                                  "name": "Source",
+                                  "attributes": {
+                                    "ID": "R30608"
+                                  },
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Direction de l'information légale et administrative (Dila) - Premier ministre"
+                                    }
+                                  ]
+                                }
+                              ]
                             }
                           ]
                         },
@@ -29891,6 +30443,9 @@
                     {
                       "type": "element",
                       "name": "Chapitre",
+                      "attributes": {
+                        "type": "important"
+                      },
                       "children": [
                         {
                           "type": "element",
@@ -32157,6 +32712,51 @@
                                   ]
                                 }
                               ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Vous pouvez utiliser un simulateur pour vérifier si vos documents étrangers doivent être légalisés ou apostillés :"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "ServiceEnLigne",
+                              "attributes": {
+                                "ID": "R79743",
+                                "URL": "https://www.service-public.gouv.fr/simulateur/calcul/documentAuthentifieParLegalisationOuApostille",
+                                "audience": "Particuliers",
+                                "type": "Simulateur"
+                              },
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Titre",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Vérifier si un document étranger doit être authentifié par une légalisation ou une apostille"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "element",
+                                  "name": "Source",
+                                  "attributes": {
+                                    "ID": "R30608"
+                                  },
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Direction de l'information légale et administrative (Dila) - Premier ministre"
+                                    }
+                                  ]
+                                }
+                              ]
                             }
                           ]
                         },
@@ -32812,6 +33412,9 @@
                     {
                       "type": "element",
                       "name": "Chapitre",
+                      "attributes": {
+                        "type": "important"
+                      },
                       "children": [
                         {
                           "type": "element",
@@ -33732,6 +34335,9 @@
                         {
                           "type": "element",
                           "name": "SousChapitre",
+                          "attributes": {
+                            "type": "important"
+                          },
                           "children": [
                             {
                               "type": "element",
@@ -35256,6 +35862,9 @@
                     {
                       "type": "element",
                       "name": "Chapitre",
+                      "attributes": {
+                        "type": "important"
+                      },
                       "children": [
                         {
                           "type": "element",
@@ -36654,6 +37263,9 @@
                         {
                           "type": "element",
                           "name": "SousChapitre",
+                          "attributes": {
+                            "type": "important"
+                          },
                           "children": [
                             {
                               "type": "element",
@@ -37612,6 +38224,51 @@
                                   ]
                                 }
                               ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Vous pouvez utiliser un simulateur pour vérifier si vos documents étrangers doivent être légalisés ou apostillés :"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "ServiceEnLigne",
+                              "attributes": {
+                                "ID": "R79743",
+                                "URL": "https://www.service-public.gouv.fr/simulateur/calcul/documentAuthentifieParLegalisationOuApostille",
+                                "audience": "Particuliers",
+                                "type": "Simulateur"
+                              },
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Titre",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Vérifier si un document étranger doit être authentifié par une légalisation ou une apostille"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "element",
+                                  "name": "Source",
+                                  "attributes": {
+                                    "ID": "R30608"
+                                  },
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Direction de l'information légale et administrative (Dila) - Premier ministre"
+                                    }
+                                  ]
+                                }
+                              ]
                             }
                           ]
                         },
@@ -38267,6 +38924,9 @@
                     {
                       "type": "element",
                       "name": "Chapitre",
+                      "attributes": {
+                        "type": "important"
+                      },
                       "children": [
                         {
                           "type": "element",
@@ -39203,6 +39863,9 @@
                         {
                           "type": "element",
                           "name": "SousChapitre",
+                          "attributes": {
+                            "type": "important"
+                          },
                           "children": [
                             {
                               "type": "element",
@@ -40417,6 +41080,9 @@
                     {
                       "type": "element",
                       "name": "Chapitre",
+                      "attributes": {
+                        "type": "important"
+                      },
                       "children": [
                         {
                           "type": "element",
@@ -41702,6 +42368,51 @@
                                   ]
                                 }
                               ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Vous pouvez utiliser un simulateur pour vérifier si vos documents étrangers doivent être légalisés ou apostillés :"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "ServiceEnLigne",
+                              "attributes": {
+                                "ID": "R79743",
+                                "URL": "https://www.service-public.gouv.fr/simulateur/calcul/documentAuthentifieParLegalisationOuApostille",
+                                "audience": "Particuliers",
+                                "type": "Simulateur"
+                              },
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Titre",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Vérifier si un document étranger doit être authentifié par une légalisation ou une apostille"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "element",
+                                  "name": "Source",
+                                  "attributes": {
+                                    "ID": "R30608"
+                                  },
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Direction de l'information légale et administrative (Dila) - Premier ministre"
+                                    }
+                                  ]
+                                }
+                              ]
                             }
                           ]
                         },
@@ -42614,6 +43325,9 @@
                     {
                       "type": "element",
                       "name": "Chapitre",
+                      "attributes": {
+                        "type": "important"
+                      },
                       "children": [
                         {
                           "type": "element",
@@ -43745,6 +44459,9 @@
                         {
                           "type": "element",
                           "name": "SousChapitre",
+                          "attributes": {
+                            "type": "important"
+                          },
                           "children": [
                             {
                               "type": "element",
@@ -44559,6 +45276,51 @@
                                   ]
                                 }
                               ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Vous pouvez utiliser un simulateur pour vérifier si vos documents étrangers doivent être légalisés ou apostillés :"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "ServiceEnLigne",
+                              "attributes": {
+                                "ID": "R79743",
+                                "URL": "https://www.service-public.gouv.fr/simulateur/calcul/documentAuthentifieParLegalisationOuApostille",
+                                "audience": "Particuliers",
+                                "type": "Simulateur"
+                              },
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Titre",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Vérifier si un document étranger doit être authentifié par une légalisation ou une apostille"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "element",
+                                  "name": "Source",
+                                  "attributes": {
+                                    "ID": "R30608"
+                                  },
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Direction de l'information légale et administrative (Dila) - Premier ministre"
+                                    }
+                                  ]
+                                }
+                              ]
                             }
                           ]
                         },
@@ -45220,6 +45982,9 @@
                     {
                       "type": "element",
                       "name": "Chapitre",
+                      "attributes": {
+                        "type": "important"
+                      },
                       "children": [
                         {
                           "type": "element",
@@ -46351,6 +47116,9 @@
                         {
                           "type": "element",
                           "name": "SousChapitre",
+                          "attributes": {
+                            "type": "important"
+                          },
                           "children": [
                             {
                               "type": "element",
@@ -47052,6 +47820,51 @@
                                     {
                                       "type": "text",
                                       "text": "."
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "Paragraphe",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "text": "Vous pouvez utiliser un simulateur pour vérifier si vos documents étrangers doivent être légalisés ou apostillés :"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "element",
+                              "name": "ServiceEnLigne",
+                              "attributes": {
+                                "ID": "R79743",
+                                "URL": "https://www.service-public.gouv.fr/simulateur/calcul/documentAuthentifieParLegalisationOuApostille",
+                                "audience": "Particuliers",
+                                "type": "Simulateur"
+                              },
+                              "children": [
+                                {
+                                  "type": "element",
+                                  "name": "Titre",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Vérifier si un document étranger doit être authentifié par une légalisation ou une apostille"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "element",
+                                  "name": "Source",
+                                  "attributes": {
+                                    "ID": "R30608"
+                                  },
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "text": "Direction de l'information légale et administrative (Dila) - Premier ministre"
                                     }
                                   ]
                                 }
